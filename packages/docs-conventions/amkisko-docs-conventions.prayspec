@@ -1,11 +1,12 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/docs-conventions"
-  spec.version = "3.8.0"
+  spec.version = "3.9.0"
   spec.summary = "Repository documentation layout, headings, and note templates"
   spec.files = [
     "README.md",
     "exports/docs-conventions.md",
     "templates/note/issue.md",
+    "templates/note/issue-investigation.md",
     "templates/note/plan.md",
     "templates/note/review.md",
     "templates/note/changelog.md",
@@ -21,7 +22,7 @@ Package::Specification.new do |spec|
     "note" => {
       type: "folder",
       path: "templates/note",
-      summary: "Blank docs note skeletons for plans, issues, reviews, changelogs, meetings, and dependencies"
+      summary: "Docs note skeletons for plans, issues, issue investigations, reviews, changelogs, meetings, and dependencies"
     }
   }
 end

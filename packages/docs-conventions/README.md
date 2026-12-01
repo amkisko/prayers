@@ -14,7 +14,7 @@ plans: uncertain future. Design-only notes before work is committed. One file pe
 
 issues: certain current. Live work still in play. Contract, findings, open next. One file per episode. The open queue stays here.
 
-reviews: one review episode. Session or CI scope, coverage, recommendations, and outcome. Open implementation work after the review goes to issues. What shipped goes to changelogs.
+reviews: one review episode. Record scope, coverage, findings with evidence, recommendations, and outcome. Open implementation work after the review goes to issues. What shipped goes to changelogs.
 
 changelogs: factual past. Engineering record of what shipped. Feeds `CHANGELOG.md`.
 
@@ -32,7 +32,7 @@ usr/support: product and customer support console scripts that mutate or write. 
 
 usr/migrate: schema and data migration scripts for manual running. Paste or run in a live console when the new code is not on the process yet. Later the framework schema migrate is schema-only and idempotent.
 
-usr/templates/note: blank note skeletons provisioned from this package. Copy a file into the matching `docs/` timestamp tree, replace `{{title}}`, fill sections that apply, and omit empty sections. Do not hand-edit the provisioned skeletons; bump the package and re-apply.
+usr/templates/note: note skeletons provisioned from this package. Copy a file into the matching `docs/` timestamp tree, replace `{{title}}` and any prompts, and omit empty sections other than Participants. Do not hand-edit the provisioned skeletons; bump the package and re-apply.
 
 ## Consumer sync
 
@@ -40,15 +40,17 @@ Compose the fragment for always-on guidance. Tree the `note` folder export so sk
 
 ```prayfile
 compose "AGENTS.md" do
-  pray "amkisko/docs-conventions", "~> 3.7"
+  pray "amkisko/docs-conventions", "~> 3.9"
 end
 
 tree "usr/templates" do
-  pray "amkisko/docs-conventions", "~> 3.7"
+  pray "amkisko/docs-conventions", "~> 3.9"
 end
 ```
 
-`pray install && pray plan && pray apply` writes `usr/templates/note/{plan,issue,review,changelog,meeting,dependency}.md`. The folder export destination name is the last path segment (`note`), so the tree root must be `usr/templates`, not `usr/templates/note`.
+`pray install && pray plan && pray apply` writes `usr/templates/note/{plan,issue,issue-investigation,review,changelog,meeting,dependency}.md`. The folder export destination name is the last path segment (`note`), so the tree root must be `usr/templates`, not `usr/templates/note`.
+
+For an existing installation, use a constraint that allows 3.9.0 and run `pray update amkisko/docs-conventions` once the version is available in your catalog. Run `pray plan && pray apply && pray verify` to check and materialize the updated templates.
 
 ## Template: plans, issues, reviews, changelogs, meetings
 
@@ -94,6 +96,14 @@ List other humans who decided or reported in the episode when known. Do not list
 Omit other empty sections (not Participants). Git history is the edit log. Add an explicit note only when a later pass changes meaning.
 
 Prefer `Intent:` near the title on changelog notes. A standalone `## Intent` heading is legacy-compatible when Decisions and Effects are absent, but new notes keep the five findable headings.
+
+## Template: issue investigations
+
+Use `issue.md` for ordinary live work. Use [`issue-investigation.md`](templates/note/issue-investigation.md) in `docs/issues/` when the sequence of events, competing explanations, or the risk of a fix matters. The template uses the shared headings with optional subsections under Decisions and Effects.
+
+During an open investigation, state what the evidence establishes, what remains uncertain, and what check would resolve the uncertainty. Include an investigation log when the sequence helps explain the finding. Include risks when they affect the choice or timing of a fix. Use Next for the immediate check or decision. Keep private logs and other sensitive evidence out of the note.
+
+Use `review.md` for the review episode and link the live-work issue when implementation begins. Use `dependency.md` to document an upstream defect and link any related live work.
 
 ## Template: dependencies
 

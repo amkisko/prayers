@@ -188,10 +188,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/docs-conventions"
-version = "3.8.0"
+version = "3.9.0"
 path = "./packages/docs-conventions"
-tree_hash = "sha256:8fd6c4862a16e84f7d9cc4252aa280bc10437fa65b6e82a77681cf4a0a527f9e"
-artifact_hash = "sha256:8fd6c4862a16e84f7d9cc4252aa280bc10437fa65b6e82a77681cf4a0a527f9e"
+tree_hash = "sha256:67a6bbd890e3e18cf0b99d2ea9570d28a146c74db8822edae0af6b5351466b6f"
+artifact_hash = "sha256:67a6bbd890e3e18cf0b99d2ea9570d28a146c74db8822edae0af6b5351466b6f"
 artifact = "path:./packages/docs-conventions"
 exports = [
     "docs-conventions",
@@ -512,7 +512,7 @@ close_line = 82
 ideal_checksum = "sha256:bdc75787ee3db6d70dee68eafc84207aac4b71558d086a096f6a1bb0c01e9380"
 package = "amkisko/docs-conventions"
 export = "docs-conventions"
-source_checksum = "sha256:8fd6c4862a16e84f7d9cc4252aa280bc10437fa65b6e82a77681cf4a0a527f9e"
+source_checksum = "sha256:67a6bbd890e3e18cf0b99d2ea9570d28a146c74db8822edae0af6b5351466b6f"
 silenced = false
 
 [[managed_span]]
@@ -1148,6 +1148,12 @@ export = "note"
 [[provisioned]]
 path = "usr/templates/note/dependency.md"
 content_hash = "sha256:5b85f1825e46af88ffc32ed67697934beeafd072832dc7163aeed5d8cae0a49c"
+package = "amkisko/docs-conventions"
+export = "note"
+
+[[provisioned]]
+path = "usr/templates/note/issue-investigation.md"
+content_hash = "sha256:082db8709f70601f10ca7acc0b2cc0e35fce7ef940041c0ba74d62ffe69ea1a1"
 package = "amkisko/docs-conventions"
 export = "note"
 

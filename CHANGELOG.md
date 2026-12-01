@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add an optional issue investigation template in `docs-conventions` 3.9.0 to trace symptoms, evidence, and causes through to a verifiable fix plan.
+
 ## 1.42.0 (2026-12-01)
 
 - Name repository-wide penetration, infiltration, and exfiltration test requests in the `amkisko/security-audit` 0.1.4 description. Require the run owner to review findings that still need validation and mark the run incomplete when the independent checker cannot finish.
