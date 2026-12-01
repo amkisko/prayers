@@ -8,10 +8,10 @@ To change shared guidance, update `Prayfile` and run `pray install`.
 <!-- pray:ae5d334a -->
 ## Shared instructions
 
-- package sources in this repository are shared prayers: fragments under `exports/`, skill bodies, prompt templates, and files under `prayers/` follow the same prose and formatting rules as `writing-prose` and `docs-conventions`; agents and humans authoring them must not treat prayer text as exempt from plain-prose discipline;
-- plain prose readable without a rendered preview: no markdown tables, bold, italic, or other styling; use headings, bullet lists, backticks for technical names, YAML frontmatter, and code fences when the contract needs them; prefer labeled bullets over tables for multi-field rows;
-- prefer characters typed from a normal keyboard; no special Unicode punctuation or symbols for structure (arrows, em dashes, ellipsis characters, not-equal signs, curly quotes, section signs); use ASCII (`->`, `-`, `...`, `!=`, straight quotes) or plain words; pipelines and flow diagrams are numbered or bulleted lists, or ASCII-only `text` fences;
-- investigation and skill deliverable templates must teach the same plain-prose shape; do not ship emphasis, table scaffolding, or inaccessible glyphs that consumers will copy into `docs/` notes or reports;
+- package sources here are shared prayers (`exports/`, skills, prompts, `prayers/`): follow `writing-prose` and `docs-conventions`; prayer text is not exempt;
+- plain prose without a rendered preview: headings, lists, backticks, YAML frontmatter, code fences when needed; no tables or styling; labeled bullets over tables for multi-field rows;
+- normal keyboard characters; ASCII for structure (`->`, `-`, `...`, `!=`, straight quotes); pipelines as lists or ASCII-only `text` fences;
+- investigation and skill deliverable templates must teach the same plain-prose shape; no emphasis, table scaffolding, or inaccessible glyphs for `docs/` consumers;
 <!-- pray:ae5d334a -->
 
 <!-- pray:9068e4a2 -->
@@ -69,7 +69,7 @@ Related: `engineering-audit` security mode asks whether a parameter establishes 
 - `usr/reports/` holds read-only analysis and investigation console scripts; no mutations;
 - `usr/support/` holds product and customer support console scripts that mutate or write; a person pastes or runs them after review; programmable agents do not run them against a live process;
 - `usr/migrate/` holds schema and data migration scripts for manual running before new code is on the process; later schema migrate is schema-only and idempotent;
-- six `docs/` timestamp trees, no README index, filename `YYYYMMDDHHMMSS_<kebab-case-title>.md`: `plans` (uncertain future: design-only notes before work is committed), `issues` (certain current: live work in play; contract, findings, open next; the open queue stays here), `reviews` (one review episode: session or CI scope, coverage, recommendations, outcome), `changelogs` (factual past: what shipped), `meetings` (one sitting: who was there and what they agreed), `dependencies` (upstream defects from real work);
+- six `docs/` timestamp trees, no README index, filename `YYYYMMDDHHMMSS_<kebab-case-title>.md`: `plans` (uncertain future: design-only notes before work is committed), `issues` (certain current: live work in play; contract, findings, open next; the open queue stays here), `reviews` (one review episode: session or CI scope, coverage, recommendations, outcome), `changelogs` (factual past: what shipped), `meetings` (one sitting: who was there and what they agreed), `dependencies` (upstream defects from real work; not proactive graph audits);
 - plans, issues, reviews, changelogs, and meetings make five things findable with `##` headings or equivalent: Participants (humans), Decisions (what was agreed), Effects (done, failed, recovered, rolled back), Next (todo, planned, open questions), Source (links upstream and downstream); plans stay design-only until an issue opens;
 - always name the current human operator under Participants; that person is present for every note; solo sessions still get one Participants line; do not omit Participants;
 - take the operator name from the session display name or that person's confirmation; do not invent a name from git configuration, commit history, filesystem paths, OS accounts, or login names;
@@ -138,10 +138,10 @@ Related: `security` owns secrets in issues and session notices for confidential 
 <!-- pray:48e8a6b3 -->
 ## Collaboration workflow
 
-- record durable project value in the live-work queue, including improvements to shared guidance or a skill;
+- record durable project value in the live-work queue, including shared guidance or skill improvements;
 - keep only decision-bearing material; omit generic notes, copied chat, and filler;
-- use the lightest trace that preserves context; design-only work needs no branch unless implementation starts; put that exploration under `docs/plans`;
-- follow docs-conventions for `docs/` and `usr/`; when encoding how this tree writes, use infer-conventions.
+- use the lightest trace that preserves context; design-only work needs no branch unless implementation starts; put exploration under `docs/plans`;
+- follow docs-conventions for `docs/` and `usr/`; use infer-conventions when encoding how this tree writes.
 <!-- pray:48e8a6b3 -->
 
 
@@ -163,9 +163,20 @@ Stop until one of these applies before adding a dependency:
 - an installed transitive dependency already covers it without a second library for the same job;
 - the feature needs a new package and tests will prove behavior.
 
-Run dependency-audit for direct dependency changes, graph audits, releases with hot-path package changes, and plausible dependency vulnerability or exploitation signals found during ordinary work. Keep the evidence and assessment in the live-work or dependency record.
+Run dependency-audit for direct dependency changes, graph audits, releases with hot-path package changes, and plausible dependency vulnerability or exploitation signals found during ordinary work. Keep the evidence and assessment in the live-work or dependency record. Full audit and upgrade/remove/replace/absorb asks use the skill disposition sweep, record contract, and hardening handoff.
 
 On resolved lockfile graph or runtime-pin upgrades (automated or human), map upstream changelog or release notes to this tree's usage, then gather before/after resource samples for install or graph storage, resident memory, CPU or a stated proxy, and shipped bundle or image size when the product ships bytes. Use isolated checkouts and the same consumer-owned measure commands on both revisions. Report the comparison; write to a change request only when authorized. Cheaper or smaller without comparable samples is inference. Absolute ship-path ceilings stay in `delivery-budgets`. When measured load shows a dependency no longer meets named requirements, reassess replace, remove, or narrow first-party work through dependency-audit before custom code.
 
 Related: `dependency-issues` records upstream defects found during real work; `minimal-implementation` covers YAGNI before adding deps and before custom replacement; `engineering-audit` covers code and pipeline review; `delivery-budgets` owns continuous size and build-timing gates; `pressure-benchmarking` owns load ladders and ceiling ratchet episodes, not one-change upgrade deltas.
 <!-- pray:3ac5d6ce -->
+
+<!-- pray:b0255184 -->
+## Efficiency priorities
+
+After correctness, security, and required tests:
+1. hot-path performance budgets (measure before claiming faster);
+2. lowest resource use that still meets the requirement;
+3. less code when it does not worsen (1) or (2).
+
+Unmeasured faster, cheaper, or smaller claims stay inference.
+<!-- pray:b0255184 -->

@@ -20,7 +20,7 @@ changelogs: factual past. Engineering record of what shipped. Feeds `CHANGELOG.m
 
 meetings: one sitting. Who was there and what they agreed that day. Open work after the sitting goes to issues. What shipped goes to changelogs.
 
-dependencies: an upstream package misbehaved during real work. Use the headings below. Record graph audits with the dependency-audit skill.
+dependencies: an upstream package misbehaved during real work. Use the headings below. Record proactive graph audits and disposition sweeps with the dependency-audit skill under `docs/issues/` while work is open, or `docs/reviews/` when the audit episode is finished with no open implementation. Do not store proactive graph audits under `docs/dependencies/`. Pressure episode samples and first-party findings stay under `docs/issues/` until shipped outcomes move to `docs/changelogs/`.
 
 usr: the workshop. Working tools and operational material.
 

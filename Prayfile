@@ -10,6 +10,7 @@ publish "prayers", path: "prayers"
 compose "AGENTS.md" do
   pray ".agents/project.md"
   pray "amkisko/working-rules", path: "packages/working-rules"
+  pray "amkisko/efficiency-priorities", path: "packages/efficiency-priorities"
   pray "amkisko/security", path: "packages/security"
   pray "amkisko/docs-conventions", path: "packages/docs-conventions"
   pray "amkisko/dependency-policy", path: "packages/dependency-policy"
@@ -18,6 +19,7 @@ compose "AGENTS.md" do
   pray "amkisko/publish-checks", path: "packages/publish-checks"
   pray "amkisko/collaboration-workflow", path: "packages/collaboration-workflow"
 end
+
 
 tree "usr/templates" do
   pray "amkisko/docs-conventions", path: "packages/docs-conventions"

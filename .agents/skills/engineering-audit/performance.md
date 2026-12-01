@@ -2,7 +2,7 @@
 
 Run this mode when serving latency, payload size, or person-perceived delay is in scope. Skip for a pure specification or data file, and state that reason. Keep the same finding fields.
 
-Hot-path shape (Big-O, N+1, repeated scans) stays in the core dimensions. This mode records named measurements against a named budget.
+Hot-path shape (Big-O, N+1, repeated scans) stays in the core dimensions. This mode records named measurements against a named budget. Under `efficiency-priorities`, named performance budgets lead resource and code-size efficiency work after correctness and security.
 
 ## Two tracks
 

@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Add `amkisko/efficiency-priorities` 1.0.0: always-on authoring order after correctness and security is hot-path performance budgets, then lowest resource use that meets the requirement, then less code; unmeasured faster, cheaper, or smaller claims stay inference.
+- Publish `amkisko/engineering-audit` 2.20.0: same efficiency order for review ranking after danger and certainty; wire performance and resource modes to the fragment.
+- Publish `amkisko/minimal-implementation` 1.7.0: smallest correct change stays under that order; measured budgets beat code size.
+- Publish `amkisko/collaboration-workflow` 2.5.1: shorten the always-on fragment for the pre-inference byte budget.
+- Publish `amkisko/dependency-policy` 4.4.0: disposition sweep (keep, upgrade, remove, replace, absorb, fitness-reassess) with record contract and hardening-episode handoff on full audits and upgrade/remove/replace/absorb requests.
+- Publish `amkisko/pressure-benchmarking` 1.2.0: own the hardening episode sequence after dependency dispositions (engineering-audit read-only, cooker from candidates, record routing).
+- Publish `amkisko/engineering-audit` 2.21.0: trigger after dependency dispositions for ranked candidates before pressure-benchmarking; keep audit read-only in a hardening episode.
+- Publish `amkisko/docs-conventions` 3.8.0: note that `docs/dependencies/` is for upstream defects, not proactive graph audits (routing detail stays in dependency-audit and pressure-benchmarking skills).
+
 ## 1.41.0 (2026-11-19)
 
 - Require a failing executable check before fixing an audit finding after a separate fix request; keep audits report-only and iterative; lead with replicated findings while still listing high-potential theories as needing validation (`amkisko/working-rules` 2.8.0, `amkisko/engineering-audit` 2.19.0, `amkisko/security-audit` 0.1.3).

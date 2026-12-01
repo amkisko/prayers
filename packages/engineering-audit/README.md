@@ -6,6 +6,6 @@ Learned-systems mode separates selectors available before inference from instruc
 
 Stay on concepts. Tool and framework names belong in the consumer repository, not in this skill.
 
-Related: `amkisko/delivery-budgets` owns continuous ship-path size and timing gates; `amkisko/dependency-policy` upgrade resource compare produces before/after deltas; `amkisko/minimal-implementation` calibrates on real hardware; `amkisko/keep-the-work` covers the place after a refusal.
+Related: `amkisko/efficiency-priorities` owns the always-on order performance then resources then less code; `amkisko/delivery-budgets` owns continuous ship-path size and timing gates; `amkisko/dependency-policy` upgrade resource compare produces before/after deltas; `amkisko/pressure-benchmarking` hardening episode consumes this skill's ranked candidates after dependency dispositions; `amkisko/minimal-implementation` calibrates on real hardware under that order; `amkisko/keep-the-work` covers the place after a refusal.
 
 Use `amkisko/api-contract-migration` for a per-surface migration between published API request and response contracts. It keeps equivalence, serving work, request behavior, and interface behavior as separate evidence planes.

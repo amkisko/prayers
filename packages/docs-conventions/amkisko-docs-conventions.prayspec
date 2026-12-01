@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/docs-conventions"
-  spec.version = "3.7.0"
+  spec.version = "3.8.0"
   spec.summary = "Repository documentation layout, headings, and note templates"
   spec.files = [
     "README.md",

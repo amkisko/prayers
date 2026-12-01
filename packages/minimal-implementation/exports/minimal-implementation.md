@@ -1,6 +1,6 @@
 ## Minimal implementation
 
-Efficient means the smallest correct change.
+Efficient means the smallest correct change that still respects `efficiency-priorities`: measured hot-path performance and resource budgets beat code size.
 
 Before writing code, stop at each step until one applies:
 - does the feature need to exist at all (YAGNI)?
@@ -25,7 +25,7 @@ Rules:
 - no boilerplate the task did not ask for;
 - deletion over addition; boring over clever; fewest files that stay readable;
 - when a request sounds overbuilt, ask whether a simpler existing path already covers it;
-- when two stdlib approaches are the same size, pick the edge-case-correct one; less code is not an excuse for a flimsier algorithm;
+- when two stdlib approaches are the same size, pick the edge-case-correct one; less code is not an excuse for a flimsier algorithm or a missed performance or resource budget;
 - document deliberate shortcuts with an intent comment: name the known ceiling (global lock, O(n^2) scan, naive heuristic) and the upgrade path when that ceiling matters.
 
 Not optional even when minimizing scope:
@@ -36,4 +36,4 @@ Not optional even when minimizing scope:
 - anything explicitly requested in the task or ticket;
 - tests for non-trivial behavior per @spec/README.md; trivial one-liners need no new spec.
 
-Related: `preferred-stack` covers native-first language choice and proximity when no tree language owns the path yet; `keep-the-work` covers the failed place after a refusal; `dependency-policy` covers third-party registry packages, upgrade impact, and fitness reassessment before custom replacement; `infer-conventions` encodes how this tree writes as checks.
+Related: `efficiency-priorities` owns the always-on order performance then resources then less code; `preferred-stack` covers native-first language choice and proximity when no tree language owns the path yet; `keep-the-work` covers the failed place after a refusal; `dependency-policy` covers third-party registry packages, upgrade impact, and fitness reassessment before custom replacement; `infer-conventions` encodes how this tree writes as checks.

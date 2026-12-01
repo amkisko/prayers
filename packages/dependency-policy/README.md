@@ -5,7 +5,7 @@ Language- and platform-neutral stop-gate for third-party packages, plus an audit
 Exports:
 
 - `dependency-policy` - AGENTS fragment: terminology, stop-before-add, and ordinary-work security triggers
-- `dependency-audit` skill - selection/alteration rules, target-scoped vulnerability assessments, recon/OSINT, freshness lag (libyears or equivalent), upgrade impact (changelog mapped to usage), isolated base/head upgrade resource compare (CPU, memory, storage, bundle or image size), and fitness reassessment when a dependency no longer meets named requirements
+- `dependency-audit` skill - selection/alteration rules, target-scoped vulnerability assessments, recon/OSINT, freshness lag (libyears or equivalent), upgrade impact (changelog mapped to usage), isolated base/head upgrade resource compare (CPU, memory, storage, bundle or image size), disposition sweep (keep, upgrade, remove, replace, absorb, fitness-reassess) with record and hardening handoff, and fitness reassessment when a dependency no longer meets named requirements
 
 Compose and tree this package together. Selection heuristics, upgrade impact, and the upgrade resource procedure live in the skill.
 

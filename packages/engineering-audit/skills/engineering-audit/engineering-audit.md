@@ -168,6 +168,16 @@ When the person separately requests a fix: before product code changes, add or u
 
 Order work by danger, then certainty (replicated over theory), then impact, then fix cost. Present the smallest real fix first.
 
+## Efficiency priorities
+
+After correctness, security, and required tests, rank efficiency work in this order:
+
+1. hot-path performance against a named budget (measure before claiming faster);
+2. resource use at the lowest numbers that still meet the requirement;
+3. less code when it does not worsen (1) or (2).
+
+Unmeasured faster, cheaper, or smaller claims stay inference. The always-on authoring fragment is `efficiency-priorities`. `minimal-implementation` owns smallest correct change under this order. Ship-path size ceilings stay in `delivery-budgets`. Load ladders stay in `pressure-benchmarking`.
+
 ## Subsystem and hot-path mode
 
 When inspecting a subsystem for hot paths:

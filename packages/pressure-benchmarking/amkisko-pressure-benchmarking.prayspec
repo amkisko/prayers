@@ -1,12 +1,13 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/pressure-benchmarking"
-  spec.version = "1.1.0"
+  spec.version = "1.2.0"
   spec.summary = "Calibrate meters, raise load, ratchet resource ceilings, and pressure-cook optimize/prove cycles"
   spec.files = [
     "README.md",
     "skills/pressure-benchmarking/SKILL.md",
     "skills/pressure-benchmarking/references/pressure-loop.md",
-    "skills/pressure-benchmarking/references/known-practices.md"
+    "skills/pressure-benchmarking/references/known-practices.md",
+    "skills/pressure-benchmarking/references/hardening-episode.md"
   ]
   spec.exports = {
     "skill" => {

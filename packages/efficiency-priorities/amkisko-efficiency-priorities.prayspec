@@ -1,0 +1,19 @@
+Package::Specification.new do |spec|
+  spec.name = "amkisko/efficiency-priorities"
+  spec.version = "1.0.0"
+  spec.summary = "Authoring efficiency order: performance, resources, then less code"
+  spec.files = ["README.md", "exports/efficiency-priorities.md"]
+  spec.exports = {
+    "efficiency-priorities" => {
+      type: "fragment",
+      path: "exports/efficiency-priorities.md",
+      summary: "Performance then resources then less code"
+    }
+  }
+  spec.related = [
+    "amkisko/engineering-audit",
+    "amkisko/minimal-implementation",
+    "amkisko/delivery-budgets",
+    "amkisko/pressure-benchmarking"
+  ]
+end
