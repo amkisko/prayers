@@ -20,11 +20,12 @@ Use the ordinary issue template for short work. Keep review findings in the revi
 
 ## Next
 
-Include `docs-conventions` 3.9.0 in the next package catalog release.
+Deliver `v1.43.0` after `trunk/1.43.0` merges to `main`.
 
 ## Source
 
 - [Earlier note template decision](20261111181328_docs-note-templates.md)
 - [Investigation template](../../packages/docs-conventions/templates/note/issue-investigation.md)
 - [Template selection and consumer update](../../packages/docs-conventions/README.md#template-issue-investigations)
-- [Unreleased change](../../CHANGELOG.md#unreleased)
+- [prayers 1.43.0 cut notes](../changelogs/20261201120605_prayers-1-43-0.md)
+- [CHANGELOG 1.43.0](../../CHANGELOG.md#1430-2026-12-01)

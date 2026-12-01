@@ -1101,6 +1101,66 @@
         "character_count": 11190,
         "token_count": 512
       }
+    },
+    {
+      "version": "3.9.0",
+      "artifact": "v1/artifacts/amkisko/docs-conventions/3.9.0/amkisko-docs-conventions-3.9.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "docs-conventions",
+        "note"
+      ],
+      "artifact_hash": "sha256:823d70db78308c6d7d4ae3b5392272f6b93dc402347417e37e0dfaaeaa34a52f",
+      "tree_hash": "sha256:67a6bbd890e3e18cf0b99d2ea9570d28a146c74db8822edae0af6b5351466b6f",
+      "signer": "local",
+      "published_at": 1796119553,
+      "signature": "sha256:402e5673fc3556cf6455a0de3d1a601a1d6dad330f5b771abd5a39c9859bc5aa",
+      "derived_metadata": {
+        "summary": "Repository documentation layout, headings, and note templates - docs timestamp trees, usr scripts reports support migrate, purpose, and heading templates",
+        "topics": [
+          "repository",
+          "documentation",
+          "layout",
+          "headings",
+          "note"
+        ],
+        "categories": [
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              32,
+              36,
+              30,
+              28,
+              49,
+              25,
+              40,
+              28,
+              10,
+              52,
+              25,
+              40,
+              41,
+              23,
+              35,
+              18
+            ]
+          }
+        ],
+        "file_count": 9,
+        "character_count": 13796,
+        "token_count": 512
+      }
     }
   ]
 }

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.43.0 (2026-12-01)
+
 - Add an optional issue investigation template in `docs-conventions` 3.9.0 to trace symptoms, evidence, and causes through to a verifiable fix plan.
 
 ## 1.42.0 (2026-12-01)

@@ -56,7 +56,7 @@ compose "AGENTS.md" do
   pray "amkisko/working-rules", "~> 2.8"
   pray "amkisko/efficiency-priorities", "~> 1.0"
   pray "amkisko/security", "~> 1.5"
-  pray "amkisko/docs-conventions", "~> 3.8"
+  pray "amkisko/docs-conventions", "~> 3.9"
   pray "amkisko/dependency-issues", "~> 3.2"
   pray "amkisko/dependency-policy", "~> 4.4"
   pray "amkisko/ruby-conventions", "~> 1.5"
@@ -79,7 +79,7 @@ compose "AGENTS.md" do
 end
 
 tree "usr/templates" do
-  pray "amkisko/docs-conventions", "~> 3.8"
+  pray "amkisko/docs-conventions", "~> 3.9"
 end
 
 tree ".agents/skills" do
