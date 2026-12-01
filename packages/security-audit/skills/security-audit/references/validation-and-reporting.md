@@ -16,6 +16,14 @@ Try to falsify in this order:
 
 The validator may reduce scope, impact, likelihood, severity, or confidence. It may reject the candidate. It does not raise severity beyond demonstrated impact.
 
+## When the independent checker cannot complete the review
+
+The run owner must attempt the checks above in order for every finding marked `needs_validation` before writing `findings.json`. If a finding claims that the lower-trust principal can reach a named entry point, use the trigger, route, or access-control configuration that governs entry to assess that claim. Update the verdict if the evidence supports a different one.
+
+For each finding that remains `needs_validation`, record what prevented validation in `blockers`. In `validation_plan`, list the completed checks or state that you could not complete any. List the checks that remain.
+
+Mark the run `incomplete`. In `incomplete_reason`, state why the reserved independent review did not complete and include the assigned checker's ID if available.
+
 ## Report
 
 Lead with run status and scope. Then report confirmed findings in descending severity, impact, confidence, and fix cost. Replicated confirmed findings lead; theoretical suggestions are secondary. Keep findings needing validation separate from confirmed work. Still output `needs_validation` records whose potential impact is high or critical, with blockers and an exact validation plan. Low-interest theories may be summarized or omitted. Summarize rejected candidates only when retaining them avoids repeated work.

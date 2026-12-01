@@ -3,9 +3,10 @@ name: security-audit
 description: >-
   Run a full security audit of a repository with reconnaissance, explicit
   attack-class coverage, bounded parallel hunting, independent validation,
-  and machine-checked evidence artifacts. Use when asked for a repository-wide
-  security audit or vulnerability assessment. Do not use for one diff, one
-  package advisory, public blackbox recon, or supervision of a live agent run.
+  and machine-checked evidence artifacts. Use for repository-wide source audits,
+  including requests framed as vulnerability assessments, penetration tests
+  (pentests), infiltration tests, or exfiltration tests. Do not use for one diff,
+  one package advisory, public blackbox recon, or supervision of a live agent run.
 ---
 
 # Security audit
@@ -39,7 +40,7 @@ Do not modify the audited product during the audit. Report fixes; implement them
 3. Create `run-metadata.json` and a sorted `coverage-ledger.json`. Assign every in-scope attack class before hunting.
 4. Hunt by attack class iteratively. Record a finding when its own evidence supports the verdict; do not wait for full-ledger completion or a drafted regression guard. Prefer proof budget on bounded replication that can promote a candidate. Each worker owns disjoint coverage units and writes evidence only below `agents/<agent-id>/artifacts/`.
 5. Reserve at least one invocation for a checker that did not discover the candidate. A malformed worker result gets at most one bounded retry; otherwise mark the run incomplete.
-6. Validate every candidate against source and bounded evidence. Set the verdict to `confirmed`, `needs_validation`, or `rejected`.
+6. Validate every candidate against source and bounded evidence. Set the verdict to `confirmed`, `needs_validation`, or `rejected`. If the reserved independent checker cannot complete the review, the run owner must follow `references/validation-and-reporting.md` for every finding marked `needs_validation` before writing `findings.json`.
 7. Write sorted `findings.json`, then the human report. Validate the complete run with:
 
 ```sh

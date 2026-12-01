@@ -411,10 +411,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/security-audit"
-version = "0.1.3"
+version = "0.1.4"
 path = "./packages/security-audit"
-tree_hash = "sha256:38d818e07ab4c2e8feea19dd8d55a38cef00ad64294d06bbadde09d85a26029f"
-artifact_hash = "sha256:38d818e07ab4c2e8feea19dd8d55a38cef00ad64294d06bbadde09d85a26029f"
+tree_hash = "sha256:52503b57b1e5ba0ca9a84d29367349567d6bd1b9b3444a007720bf3e5dd11339"
+artifact_hash = "sha256:52503b57b1e5ba0ca9a84d29367349567d6bd1b9b3444a007720bf3e5dd11339"
 artifact = "path:./packages/security-audit"
 exports = ["skill"]
 dependencies = []
@@ -1033,7 +1033,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/security-audit/SKILL.md"
-content_hash = "sha256:a8cdaf2f93721c3ca73dd6e622f8b70a25e3fc86316decbaef1d33668feeb089"
+content_hash = "sha256:ac9634b3f06a053386057123e40efee9c752777bca88ad84c9f7f27acb5d1421"
 package = "amkisko/security-audit"
 export = "skill"
 
@@ -1069,7 +1069,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/security-audit/references/validation-and-reporting.md"
-content_hash = "sha256:817902638a5dba14c52ff45da9e6dc2c9ce4daabbf394cd498ca81c59f52a05e"
+content_hash = "sha256:2ebc13185e6f223c20b98828cc03f44afe428342f953bc32c7197527349e2c7e"
 package = "amkisko/security-audit"
 export = "skill"
 

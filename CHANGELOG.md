@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Name repository-wide penetration, infiltration, and exfiltration test requests in the `amkisko/security-audit` 0.1.4 description. Require the run owner to review findings that still need validation and mark the run incomplete when the independent checker cannot finish.
 - Add `amkisko/efficiency-priorities` 1.0.0: always-on authoring order after correctness and security is hot-path performance budgets, then lowest resource use that meets the requirement, then less code; unmeasured faster, cheaper, or smaller claims stay inference.
 - Publish `amkisko/engineering-audit` 2.20.0: same efficiency order for review ranking after danger and certainty; wire performance and resource modes to the fragment.
 - Publish `amkisko/minimal-implementation` 1.7.0: smallest correct change stays under that order; measured budgets beat code size.

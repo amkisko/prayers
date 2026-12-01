@@ -34,6 +34,8 @@ Published security-audit 0.1.2 in the package source after an engineering-audit 
 
 Consumers tree `amkisko/security-audit ~> 0.1` beside `amkisko/engineering-audit ~> 2.14`, then run `pray install`. Keep the run contract at 0.x until real audits have exercised schema evolution and cross-platform path behavior.
 
+See `docs/issues/20261201094610_security-audit-routing-and-validation-degradation.md` for the request wording and incomplete validation workflow in `amkisko/security-audit` 0.1.4.
+
 ## Source
 
 Upstream research: https://github.com/cloudflare/security-audit-skill
