@@ -20,7 +20,7 @@ Use the ordinary issue template for short work. Keep review findings in the revi
 
 ## Next
 
-Deliver `v1.43.0` after `trunk/1.43.0` merges to `main`.
+None. Shipped in prayers 1.43.0 (`v1.43.0`).
 
 ## Source
 
@@ -29,3 +29,5 @@ Deliver `v1.43.0` after `trunk/1.43.0` merges to `main`.
 - [Template selection and consumer update](../../packages/docs-conventions/README.md#template-issue-investigations)
 - [prayers 1.43.0 cut notes](../changelogs/20261201120605_prayers-1-43-0.md)
 - [CHANGELOG 1.43.0](../../CHANGELOG.md#1430-2026-12-01)
+- Tag `v1.43.0`; GitHub release https://github.com/amkisko/prayers/releases/tag/v1.43.0
+
