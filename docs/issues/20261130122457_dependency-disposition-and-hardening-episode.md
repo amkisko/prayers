@@ -41,7 +41,7 @@ first-party; custom stays last under existing minimal-implementation gates.
 
 ## Next
 
-- Collected into distribution release 1.42.0 on `trunk/1.42.0` (catalog published). Merge, tag `v1.42.0`, and GitHub release remain.
+None. Shipped in prayers 1.42.0 (`v1.42.0`).
 
 ## Source
 

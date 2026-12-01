@@ -34,10 +34,9 @@ distribution release.
 
 ## Next
 
-- Collected into distribution release 1.42.0 on `trunk/1.42.0` (catalog
-  published at 0.1.4). Merge, tag `v1.42.0`, and GitHub release remain.
-- After deliver, run `pray update amkisko/security-audit` in consumer projects
-  with a compatible constraint and an older locked version.
+- Shipped in prayers 1.42.0 (`v1.42.0`, catalog at 0.1.4).
+- Run `pray update amkisko/security-audit` in consumer projects with a
+  compatible constraint and an older locked version.
 
 ## Source
 

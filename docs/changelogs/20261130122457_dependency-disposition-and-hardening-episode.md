@@ -22,7 +22,7 @@ cut: dependency-policy 4.4.0, pressure-benchmarking 1.2.0, engineering-audit
 
 ## Next
 
-- Collected into distribution release 1.42.0 on `trunk/1.42.0`. Merge, tag, and GitHub release remain.
+None. Shipped in prayers 1.42.0 (`v1.42.0`).
 
 ## Source
 
