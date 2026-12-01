@@ -4,13 +4,13 @@
     {
       "version": "1.0.0",
       "artifact": "v1/artifacts/amkisko/collaboration-workflow/1.0.0/amkisko-collaboration-workflow-1.0.0.praypkg",
-      "artifact_hash": "sha256:c8be5639d9ded6e74f74a731ade0d50687823a60e3e1e61c5e809c599a7a5ce9",
-      "tree_hash": "sha256:b3da0e8a59eabcd0f9cfdd8f1cfa011fb7ec7967dd0413b48c75bbd664c2250a",
       "yanked": false,
       "targets": [],
       "exports": [
         "collaboration-workflow"
       ],
+      "artifact_hash": "sha256:c8be5639d9ded6e74f74a731ade0d50687823a60e3e1e61c5e809c599a7a5ce9",
+      "tree_hash": "sha256:b3da0e8a59eabcd0f9cfdd8f1cfa011fb7ec7967dd0413b48c75bbd664c2250a",
       "signer": "amkisko",
       "published_at": 1783404609,
       "signature": "sha256:b3b25fccf894079f39180aba5e50c72131db72ad9a335d722dd255b6eaa6d15c",
@@ -61,13 +61,13 @@
     {
       "version": "2.0.0",
       "artifact": "v1/artifacts/amkisko/collaboration-workflow/2.0.0/amkisko-collaboration-workflow-2.0.0.praypkg",
-      "artifact_hash": "sha256:5b6b88070bef1fe4a430a3f275ef1a60e4850ff7571c318da12583db018a8735",
-      "tree_hash": "sha256:36bbcc1bd056616ea0cf2504486ab014ba2940230eaa6c0d3bb4e004ea7a0f95",
       "yanked": false,
       "targets": [],
       "exports": [
         "collaboration-workflow"
       ],
+      "artifact_hash": "sha256:5b6b88070bef1fe4a430a3f275ef1a60e4850ff7571c318da12583db018a8735",
+      "tree_hash": "sha256:36bbcc1bd056616ea0cf2504486ab014ba2940230eaa6c0d3bb4e004ea7a0f95",
       "signer": "amkisko",
       "published_at": 1785128733,
       "signature": "sha256:06c60f6192dfecc6b0eb7256991a54920fe44dfdb8fa5cc3ffd7595d1e78599a",
@@ -118,13 +118,13 @@
     {
       "version": "2.1.0",
       "artifact": "v1/artifacts/amkisko/collaboration-workflow/2.1.0/amkisko-collaboration-workflow-2.1.0.praypkg",
-      "artifact_hash": "sha256:385148c741b4fe4433813d112140938132aaaf86f67dbce83991f2ddf86ddae4",
-      "tree_hash": "sha256:f12fa3ba5d786c3b32e8fc25e071ea9d34bb3e1d6236561e50c7b202269b40dd",
       "yanked": false,
       "targets": [],
       "exports": [
         "collaboration-workflow"
       ],
+      "artifact_hash": "sha256:385148c741b4fe4433813d112140938132aaaf86f67dbce83991f2ddf86ddae4",
+      "tree_hash": "sha256:f12fa3ba5d786c3b32e8fc25e071ea9d34bb3e1d6236561e50c7b202269b40dd",
       "signer": "amkisko",
       "published_at": 1787991251,
       "signature": "sha256:82c1d8550e9f5e46ef994cf6036667f93c8ef11f4ab632a8468b8dec0c510db7",
@@ -175,13 +175,13 @@
     {
       "version": "2.2.0",
       "artifact": "v1/artifacts/amkisko/collaboration-workflow/2.2.0/amkisko-collaboration-workflow-2.2.0.praypkg",
-      "artifact_hash": "sha256:f6a664e7a37d704d8e9551ffe979c8c43bcdc901e2b72d1a4f166449dd96cdb4",
-      "tree_hash": "sha256:b9d6efb001a131f038089fb2565f1671fa3c5045c39dae75108580c17e943b7c",
       "yanked": false,
       "targets": [],
       "exports": [
         "collaboration-workflow"
       ],
+      "artifact_hash": "sha256:f6a664e7a37d704d8e9551ffe979c8c43bcdc901e2b72d1a4f166449dd96cdb4",
+      "tree_hash": "sha256:b9d6efb001a131f038089fb2565f1671fa3c5045c39dae75108580c17e943b7c",
       "signer": "amkisko",
       "published_at": 1788761992,
       "signature": "sha256:2cfd1e35ebb869e878280ca5f06642ed7512d93f2bc3c079b6893808e24d26ca",
@@ -232,13 +232,13 @@
     {
       "version": "2.3.0",
       "artifact": "v1/artifacts/amkisko/collaboration-workflow/2.3.0/amkisko-collaboration-workflow-2.3.0.praypkg",
-      "artifact_hash": "sha256:21c89e9a76bd06ec4ab19677b064289711776c223fa33b704c69e688ea477bd1",
-      "tree_hash": "sha256:b9e0e0dcbcf014968019707ea2aa2f42389b6d745a43234fba5dac395352bea3",
       "yanked": false,
       "targets": [],
       "exports": [
         "collaboration-workflow"
       ],
+      "artifact_hash": "sha256:21c89e9a76bd06ec4ab19677b064289711776c223fa33b704c69e688ea477bd1",
+      "tree_hash": "sha256:b9e0e0dcbcf014968019707ea2aa2f42389b6d745a43234fba5dac395352bea3",
       "signer": "amkisko",
       "published_at": 1789394555,
       "signature": "sha256:85c3004a235fa5c75456d948f92f62e61869563e38ebfc116bf19e43404f8a43",
@@ -292,13 +292,13 @@
     {
       "version": "2.4.0",
       "artifact": "v1/artifacts/amkisko/collaboration-workflow/2.4.0/amkisko-collaboration-workflow-2.4.0.praypkg",
-      "artifact_hash": "sha256:09a95f92b01d5ab7bb9ccf12984535b4f55481e9c1448ce8a199ad7a45d198d3",
-      "tree_hash": "sha256:f0bcacf099badac4e3ba11d047ecdbe6d6fe56b61a80eded2badec43bd8b9b76",
       "yanked": false,
       "targets": [],
       "exports": [
         "collaboration-workflow"
       ],
+      "artifact_hash": "sha256:09a95f92b01d5ab7bb9ccf12984535b4f55481e9c1448ce8a199ad7a45d198d3",
+      "tree_hash": "sha256:f0bcacf099badac4e3ba11d047ecdbe6d6fe56b61a80eded2badec43bd8b9b76",
       "signer": "amkisko",
       "published_at": 1790079659,
       "signature": "sha256:4975999b29d40c18baffde88540700c0316bdd2a1d46f6cd46afd87e728ff641",
@@ -352,13 +352,13 @@
     {
       "version": "2.5.0",
       "artifact": "v1/artifacts/amkisko/collaboration-workflow/2.5.0/amkisko-collaboration-workflow-2.5.0.praypkg",
-      "artifact_hash": "sha256:479bbaeb95ea0648f56b736af74edec7165134072702ffa2cd29e6d1e89cd1d0",
-      "tree_hash": "sha256:58fcc1d83807e85194c4fe79cbb54e0ca1a8828b3560f039126c4b72ffeb65fc",
       "yanked": false,
       "targets": [],
       "exports": [
         "collaboration-workflow"
       ],
+      "artifact_hash": "sha256:479bbaeb95ea0648f56b736af74edec7165134072702ffa2cd29e6d1e89cd1d0",
+      "tree_hash": "sha256:58fcc1d83807e85194c4fe79cbb54e0ca1a8828b3560f039126c4b72ffeb65fc",
       "signer": "amkisko",
       "published_at": 1792590449,
       "signature": "sha256:3118519c041360c89589c609872e2f3432465e485911e591d3eeca841055f20c",
@@ -407,6 +407,66 @@
         "file_count": 2,
         "character_count": 745,
         "token_count": 82
+      }
+    },
+    {
+      "version": "2.5.1",
+      "artifact": "v1/artifacts/amkisko/collaboration-workflow/2.5.1/amkisko-collaboration-workflow-2.5.1.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "collaboration-workflow"
+      ],
+      "artifact_hash": "sha256:090ee9f42420ee6f02db612257e6b79b92bddb38c01b0c00f18666340b94e076",
+      "tree_hash": "sha256:343af47dc00164afb29a9fbf62df4e17dfb4c16eb41e91a22ff261c62e6f3c84",
+      "signer": "local",
+      "published_at": 1796111765,
+      "signature": "sha256:6673f17d717f16dfef2937c235f3f683268da0ac8499af93343c24c2d1b82180",
+      "derived_metadata": {
+        "summary": "Collaboration and durable context workflow - Collaboration workflow",
+        "topics": [
+          "collaboration",
+          "durable",
+          "context",
+          "workflow"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              9,
+              1,
+              6,
+              7,
+              13,
+              2,
+              9,
+              4,
+              4,
+              8,
+              7,
+              2,
+              9,
+              9,
+              3,
+              0
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 873,
+        "token_count": 93
       }
     }
   ]

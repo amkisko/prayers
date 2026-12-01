@@ -21,8 +21,7 @@ Wire the same order into `engineering-audit` ranking and into performance and re
 
 ## Next
 
-- Publish package artifacts on the next release cut (`make release` or publish path).
-- Catalog `.praypkg` artifacts for new and bumped packages are not in `prayers/v1/` until publish.
+- Collected into distribution release 1.42.0 on `trunk/1.42.0` (catalog published). Merge, tag `v1.42.0`, and GitHub release remain.
 
 ## Source
 

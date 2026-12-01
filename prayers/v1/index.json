@@ -22,6 +22,7 @@
     "amkisko/derivation-audit",
     "amkisko/docs-conventions",
     "amkisko/durable-cache",
+    "amkisko/efficiency-priorities",
     "amkisko/elixir-conventions",
     "amkisko/engineering-audit",
     "amkisko/finite-state-machines",

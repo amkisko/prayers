@@ -41,8 +41,7 @@ first-party; custom stays last under existing minimal-implementation gates.
 
 ## Next
 
-- `make publish` when authorized (catalog `.praypkg` archives; needs approval)
-- Collect into a distribution release when ready
+- Collected into distribution release 1.42.0 on `trunk/1.42.0` (catalog published). Merge, tag `v1.42.0`, and GitHub release remain.
 
 ## Source
 

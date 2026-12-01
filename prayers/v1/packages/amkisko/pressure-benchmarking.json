@@ -118,6 +118,65 @@
         "character_count": 15044,
         "token_count": 512
       }
+    },
+    {
+      "version": "1.2.0",
+      "artifact": "v1/artifacts/amkisko/pressure-benchmarking/1.2.0/amkisko-pressure-benchmarking-1.2.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "artifact_hash": "sha256:ee740646b442e489d21c858b6492e62c21c0dac390be74c9fc56f5cace26ec3d",
+      "tree_hash": "sha256:6f5412e909b7315de2b0e89c2018d4417f335b0c462cfb6dc234dd763bfa0cb0",
+      "signer": "local",
+      "published_at": 1796111765,
+      "signature": "sha256:37a94ce34788247e688f318c32378a50083675d40026afa2550be2a0a216c08a",
+      "derived_metadata": {
+        "summary": "Calibrate meters, raise load, ratchet resource ceilings, and pressure-cook optimize/prove cycles - Pressure benchmarking procedure with calibrate and cooker loop",
+        "topics": [
+          "calibrate",
+          "meters",
+          "raise",
+          "load",
+          "ratchet"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              40,
+              12,
+              41,
+              21,
+              29,
+              25,
+              43,
+              24,
+              29,
+              22,
+              40,
+              21,
+              53,
+              43,
+              42,
+              27
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 19169,
+        "token_count": 512
+      }
     }
   ]
 }

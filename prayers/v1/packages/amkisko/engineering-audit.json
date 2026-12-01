@@ -1464,6 +1464,67 @@
         "character_count": 72306,
         "token_count": 512
       }
+    },
+    {
+      "version": "2.21.0",
+      "artifact": "v1/artifacts/amkisko/engineering-audit/2.21.0/amkisko-engineering-audit-2.21.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "artifact_hash": "sha256:f5b53075e781f29a871d083d985c84d639566725748ec895a29ac889dd8fb2bd",
+      "tree_hash": "sha256:69272233063d8e730472cca994f5c262ed46805c64d21ea0c22ff098f8a3f4c4",
+      "signer": "local",
+      "published_at": 1796111765,
+      "signature": "sha256:e1d3b17348ce87b8c17113b800e34576b11ea163314ba0d3dee786948742e37e",
+      "derived_metadata": {
+        "summary": "Language-agnostic pipeline engineering audit with optional product-surface, privacy, performance, observability, securit - Engineering audit skill: pipeline core plus skippable product modes; no named framework required",
+        "topics": [
+          "language",
+          "agnostic",
+          "pipeline",
+          "engineering",
+          "audit"
+        ],
+        "categories": [
+          "automation",
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              31,
+              28,
+              31,
+              45,
+              23,
+              25,
+              43,
+              28,
+              31,
+              28,
+              35,
+              23,
+              40,
+              43,
+              34,
+              24
+            ]
+          }
+        ],
+        "file_count": 22,
+        "character_count": 74056,
+        "token_count": 512
+      }
     }
   ]
 }

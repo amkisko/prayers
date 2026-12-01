@@ -22,8 +22,7 @@ cut: dependency-policy 4.4.0, pressure-benchmarking 1.2.0, engineering-audit
 
 ## Next
 
-- Catalog publish when authorized
-- Distribution release cut when ready
+- Collected into distribution release 1.42.0 on `trunk/1.42.0`. Merge, tag, and GitHub release remain.
 
 ## Source
 

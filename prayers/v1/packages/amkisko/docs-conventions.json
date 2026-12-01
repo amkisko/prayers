@@ -4,13 +4,13 @@
     {
       "version": "1.0.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/1.0.0/amkisko-docs-conventions-1.0.0.praypkg",
-      "artifact_hash": "sha256:790a6ab90971ed5550e2a6c244ae95387451ed01d602fd2dd63896147dc1d7dd",
-      "tree_hash": "sha256:ca07b8e948ffe3e227d1ddfb7d9258eab9e5e5584a2817f72d3a7bdee652b754",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:790a6ab90971ed5550e2a6c244ae95387451ed01d602fd2dd63896147dc1d7dd",
+      "tree_hash": "sha256:ca07b8e948ffe3e227d1ddfb7d9258eab9e5e5584a2817f72d3a7bdee652b754",
       "signer": "amkisko",
       "published_at": 1783404609,
       "signature": "sha256:5263c0d709574e58ff746c7a6508e6fd71676cc64c98ba5b59019e319a74393e",
@@ -60,13 +60,13 @@
     {
       "version": "2.0.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/2.0.0/amkisko-docs-conventions-2.0.0.praypkg",
-      "artifact_hash": "sha256:53c2b7f583a0f608b0aa2b4e1f2857c3596268359f38e6e7ae0362cfc7b6b6a0",
-      "tree_hash": "sha256:b648be82362d372c820ffaa8719c5cf6b90ba223fa34fc6e209aaec393c6a7ac",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:53c2b7f583a0f608b0aa2b4e1f2857c3596268359f38e6e7ae0362cfc7b6b6a0",
+      "tree_hash": "sha256:b648be82362d372c820ffaa8719c5cf6b90ba223fa34fc6e209aaec393c6a7ac",
       "signer": "amkisko",
       "published_at": 1785088499,
       "signature": "sha256:5cf6268b7b94c3eb04cdba33fcbc56c7caa8512c6d0136eca69d1af83617e11b",
@@ -118,13 +118,13 @@
     {
       "version": "2.1.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/2.1.0/amkisko-docs-conventions-2.1.0.praypkg",
-      "artifact_hash": "sha256:9fee46fe5232196b64bfaf82efa37d77ffacdc8c1a89dee71e8cc43a03f33186",
-      "tree_hash": "sha256:0aeeaf477e8a7b66ad5184fd17e68ba8d64866404d50bb7936d1a59b306b5166",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:9fee46fe5232196b64bfaf82efa37d77ffacdc8c1a89dee71e8cc43a03f33186",
+      "tree_hash": "sha256:0aeeaf477e8a7b66ad5184fd17e68ba8d64866404d50bb7936d1a59b306b5166",
       "signer": "amkisko",
       "published_at": 1785093302,
       "signature": "sha256:be0d9247a6891c783b412f2e5391131acaf616e4408f158c5b1fedb92a16bec7",
@@ -176,13 +176,13 @@
     {
       "version": "2.1.1",
       "artifact": "v1/artifacts/amkisko/docs-conventions/2.1.1/amkisko-docs-conventions-2.1.1.praypkg",
-      "artifact_hash": "sha256:6952aaee997a4bcc7f5d48df7fd6249f4f26cc15affcb8cec378313b84054213",
-      "tree_hash": "sha256:a96773efe4916cec1531a3abc261dc689b10096cde0adb0bc729b3dbde63c059",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:6952aaee997a4bcc7f5d48df7fd6249f4f26cc15affcb8cec378313b84054213",
+      "tree_hash": "sha256:a96773efe4916cec1531a3abc261dc689b10096cde0adb0bc729b3dbde63c059",
       "signer": "amkisko",
       "published_at": 1787991251,
       "signature": "sha256:1cf33de79c55852d7da5ed1c3de9f85dab5b02f7a0a67b6bf7ffa2ee7104337f",
@@ -234,13 +234,13 @@
     {
       "version": "2.2.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/2.2.0/amkisko-docs-conventions-2.2.0.praypkg",
-      "artifact_hash": "sha256:6ea2ead3bed9be78fc36df32efc9cbd62191500eb66d4806c1b0da31afe3b710",
-      "tree_hash": "sha256:282866e139d879afe599b438caa5224133e5cc9f38159e772d9e63286e9c6a46",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:6ea2ead3bed9be78fc36df32efc9cbd62191500eb66d4806c1b0da31afe3b710",
+      "tree_hash": "sha256:282866e139d879afe599b438caa5224133e5cc9f38159e772d9e63286e9c6a46",
       "signer": "amkisko",
       "published_at": 1788018827,
       "signature": "sha256:a11626f9715050a84f6be900048fa9ac781a8df606ef72ec1cfb46d8f3082e70",
@@ -290,13 +290,13 @@
     {
       "version": "2.3.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/2.3.0/amkisko-docs-conventions-2.3.0.praypkg",
-      "artifact_hash": "sha256:2891bd119d1e2bfa76b1becbdccf4842cc699d46f688e4e21b1f91ba5a5075b7",
-      "tree_hash": "sha256:3c3cdc99932b2b528263af9da5229d3f06a0710788769ba2006f935da8f3e1fa",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:2891bd119d1e2bfa76b1becbdccf4842cc699d46f688e4e21b1f91ba5a5075b7",
+      "tree_hash": "sha256:3c3cdc99932b2b528263af9da5229d3f06a0710788769ba2006f935da8f3e1fa",
       "signer": "amkisko",
       "published_at": 1788079162,
       "signature": "sha256:90648fa39e949b5ee1e7b4e60e3c570d87d390f8f259a67c49606ffd1a2a58e8",
@@ -346,13 +346,13 @@
     {
       "version": "2.4.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/2.4.0/amkisko-docs-conventions-2.4.0.praypkg",
-      "artifact_hash": "sha256:35e0aed0abd5ba32c4106557fea41383ef12c9f5962b5192d01d7527ee3bfba8",
-      "tree_hash": "sha256:f7aca9347b7cd936db661cfdc13f5732c413b69f23f43d9d47ea8c15a8df3dda",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:35e0aed0abd5ba32c4106557fea41383ef12c9f5962b5192d01d7527ee3bfba8",
+      "tree_hash": "sha256:f7aca9347b7cd936db661cfdc13f5732c413b69f23f43d9d47ea8c15a8df3dda",
       "signer": "amkisko",
       "published_at": 1789394555,
       "signature": "sha256:a1cd511887730b39e0f96d39db8dc8e7a0c457a1b070db2e56699ddf3c55da4f",
@@ -404,13 +404,13 @@
     {
       "version": "2.5.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/2.5.0/amkisko-docs-conventions-2.5.0.praypkg",
-      "artifact_hash": "sha256:d2e83fd05d46b6c05f2fc3465f8ed0f2e492eef634423990afa0538af72f054b",
-      "tree_hash": "sha256:ff85a65b3c2d6084ca9e6ebd0560e57a40560339255a80bec775459470c7c5ec",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:d2e83fd05d46b6c05f2fc3465f8ed0f2e492eef634423990afa0538af72f054b",
+      "tree_hash": "sha256:ff85a65b3c2d6084ca9e6ebd0560e57a40560339255a80bec775459470c7c5ec",
       "signer": "amkisko",
       "published_at": 1789967123,
       "signature": "sha256:2ef78f147da2264ea5dd8f635db4c4ea0fd4a6d71a083f3d93cf02ae16f8e994",
@@ -462,13 +462,13 @@
     {
       "version": "3.0.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/3.0.0/amkisko-docs-conventions-3.0.0.praypkg",
-      "artifact_hash": "sha256:c1c66c95d9e618b4ed4959d2840b2ea2cbd9f23c21073600cb6b476a60ce4350",
-      "tree_hash": "sha256:8f2ea02cb42c20cc3229130f71ded3191e886a64fc9820633ebce7fc8f3f5476",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:c1c66c95d9e618b4ed4959d2840b2ea2cbd9f23c21073600cb6b476a60ce4350",
+      "tree_hash": "sha256:8f2ea02cb42c20cc3229130f71ded3191e886a64fc9820633ebce7fc8f3f5476",
       "signer": "amkisko",
       "published_at": 1790079659,
       "signature": "sha256:98e03d362c2c3bb7c1a2a4e922493b769c0996fd6d94e3878da36504da96f65c",
@@ -518,13 +518,13 @@
     {
       "version": "3.1.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/3.1.0/amkisko-docs-conventions-3.1.0.praypkg",
-      "artifact_hash": "sha256:d2f94394fa9860eed0dddbf4153958a4c324b96fbf5dbc94a3470f5fd74658ae",
-      "tree_hash": "sha256:6cd4008fa91a10928288a978e57de3c24ca3ad2d4343466ad101f466b459e6f4",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:d2f94394fa9860eed0dddbf4153958a4c324b96fbf5dbc94a3470f5fd74658ae",
+      "tree_hash": "sha256:6cd4008fa91a10928288a978e57de3c24ca3ad2d4343466ad101f466b459e6f4",
       "signer": "amkisko",
       "published_at": 1791390571,
       "signature": "sha256:fd097cc061bd753a1adf737bf685cdf24b6051854bb9ffc45d89f0fbf9afaafe",
@@ -574,13 +574,13 @@
     {
       "version": "3.1.1",
       "artifact": "v1/artifacts/amkisko/docs-conventions/3.1.1/amkisko-docs-conventions-3.1.1.praypkg",
-      "artifact_hash": "sha256:aebca98e7cdf4c9227ed252d788ec0cac86dfe837655d8c684cdb03cf7d1316e",
-      "tree_hash": "sha256:f618c7ea284ab29bb8931a3ee5b8a163cf3e60fe71e1f724a9ec374ddcf7ed9c",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:aebca98e7cdf4c9227ed252d788ec0cac86dfe837655d8c684cdb03cf7d1316e",
+      "tree_hash": "sha256:f618c7ea284ab29bb8931a3ee5b8a163cf3e60fe71e1f724a9ec374ddcf7ed9c",
       "signer": "amkisko",
       "published_at": 1791443890,
       "signature": "sha256:1aadf0ca1cb1e2ea8df16a47aa2263ec434010eca957842473db614d610d471c",
@@ -630,13 +630,13 @@
     {
       "version": "3.2.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/3.2.0/amkisko-docs-conventions-3.2.0.praypkg",
-      "artifact_hash": "sha256:ff4c784f820459eabc2c2480c87c43edbb535eb381cf54d1b2a1da64f732b06a",
-      "tree_hash": "sha256:93ba6d678b2b326495afaedcd79a8081c92a19cb1f282276df93494522cb6b67",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:ff4c784f820459eabc2c2480c87c43edbb535eb381cf54d1b2a1da64f732b06a",
+      "tree_hash": "sha256:93ba6d678b2b326495afaedcd79a8081c92a19cb1f282276df93494522cb6b67",
       "signer": "amkisko",
       "published_at": 1792509320,
       "signature": "sha256:c659d43215e827fb714ccc99a15eeaf1f677d62bee0419c2e2fd4c823c0994d7",
@@ -689,13 +689,13 @@
     {
       "version": "3.3.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/3.3.0/amkisko-docs-conventions-3.3.0.praypkg",
-      "artifact_hash": "sha256:45fb47716e9484521fc09dca02480b50303c3331929aa3b35c4948b66b9fb791",
-      "tree_hash": "sha256:87ad506c8f596af29994fb378632f4918008d1c3927079672924639a962bf35c",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:45fb47716e9484521fc09dca02480b50303c3331929aa3b35c4948b66b9fb791",
+      "tree_hash": "sha256:87ad506c8f596af29994fb378632f4918008d1c3927079672924639a962bf35c",
       "signer": "amkisko",
       "published_at": 1792509699,
       "signature": "sha256:ecea5510268525227734110a41eb0aca88ccc7e53400102a5e9d94f2f3206ff4",
@@ -748,13 +748,13 @@
     {
       "version": "3.4.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/3.4.0/amkisko-docs-conventions-3.4.0.praypkg",
-      "artifact_hash": "sha256:64585379109bbe043b3cf006ce4f055b71a982285cb98e27daa796a237c4954f",
-      "tree_hash": "sha256:72ef74a8880fcbb443efc2ac6054ac76fb4cae86b8320897aa22a0d5db055d43",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:64585379109bbe043b3cf006ce4f055b71a982285cb98e27daa796a237c4954f",
+      "tree_hash": "sha256:72ef74a8880fcbb443efc2ac6054ac76fb4cae86b8320897aa22a0d5db055d43",
       "signer": "amkisko",
       "published_at": 1792578546,
       "signature": "sha256:a57166e48d6482334906369117f1c10c63711d9c41805639e8835cda1b79cbb9",
@@ -807,13 +807,13 @@
     {
       "version": "3.4.1",
       "artifact": "v1/artifacts/amkisko/docs-conventions/3.4.1/amkisko-docs-conventions-3.4.1.praypkg",
-      "artifact_hash": "sha256:f9d1be454876dd2396aa88348fbc9036834789422ab64f305cccc1a3618f1cea",
-      "tree_hash": "sha256:8f3209dbfb313e1da74e57d181844fe1a3c94c8d27dcd7f301325877ca14dcb2",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:f9d1be454876dd2396aa88348fbc9036834789422ab64f305cccc1a3618f1cea",
+      "tree_hash": "sha256:8f3209dbfb313e1da74e57d181844fe1a3c94c8d27dcd7f301325877ca14dcb2",
       "signer": "amkisko",
       "published_at": 1792584782,
       "signature": "sha256:1f33cbd204002e7592129de12b15f6ee8183c12a19198dc4bd0048832ed66741",
@@ -866,13 +866,13 @@
     {
       "version": "3.5.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/3.5.0/amkisko-docs-conventions-3.5.0.praypkg",
-      "artifact_hash": "sha256:e79c2750e9b7c9fb5b36e75baf5dcc90f685eea6adc727a5d0a1f750a9ee9218",
-      "tree_hash": "sha256:e13a08a25747640c475b923d18da86da93d05eaa5dca723de8ed68f658e3f10c",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions"
       ],
+      "artifact_hash": "sha256:e79c2750e9b7c9fb5b36e75baf5dcc90f685eea6adc727a5d0a1f750a9ee9218",
+      "tree_hash": "sha256:e13a08a25747640c475b923d18da86da93d05eaa5dca723de8ed68f658e3f10c",
       "signer": "amkisko",
       "published_at": 1792590449,
       "signature": "sha256:bd135bc8fb0aaebd924a042cab36a25ec798dae4bfb8e430c00996e265b0e89d",
@@ -925,14 +925,14 @@
     {
       "version": "3.6.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/3.6.0/amkisko-docs-conventions-3.6.0.praypkg",
-      "artifact_hash": "sha256:863fe02170eed27dfb00562a7e98967ac3aa582144d54bfe3014a0669542963f",
-      "tree_hash": "sha256:d2b3efc57ca5e1995fc341db5b164a5c2e27f0b67f1e82a10b7e20fe8c88857c",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions",
         "note"
       ],
+      "artifact_hash": "sha256:863fe02170eed27dfb00562a7e98967ac3aa582144d54bfe3014a0669542963f",
+      "tree_hash": "sha256:d2b3efc57ca5e1995fc341db5b164a5c2e27f0b67f1e82a10b7e20fe8c88857c",
       "signer": "amkisko",
       "published_at": 1794420865,
       "signature": "sha256:16b8e81e0703387985bf9c05c23e3643ca6e3a607d884d14b57c9764c1121b7e",
@@ -985,14 +985,14 @@
     {
       "version": "3.7.0",
       "artifact": "v1/artifacts/amkisko/docs-conventions/3.7.0/amkisko-docs-conventions-3.7.0.praypkg",
-      "artifact_hash": "sha256:7d6b9bebf89aa8e6e62c8874a1273ef7ec2e7669cc6faf365a40521c140c17dd",
-      "tree_hash": "sha256:57b59afb1b92df37bd8de02d19fedda468a7a22ee4ce43e76f41a11abe136330",
       "yanked": false,
       "targets": [],
       "exports": [
         "docs-conventions",
         "note"
       ],
+      "artifact_hash": "sha256:7d6b9bebf89aa8e6e62c8874a1273ef7ec2e7669cc6faf365a40521c140c17dd",
+      "tree_hash": "sha256:57b59afb1b92df37bd8de02d19fedda468a7a22ee4ce43e76f41a11abe136330",
       "signer": "amkisko",
       "published_at": 1794423320,
       "signature": "sha256:ced4909e50bdb9860c78046e170e68f4b4f2cf42480a0a1a9eb0b81d23a57dd8",
@@ -1039,6 +1039,66 @@
         ],
         "file_count": 8,
         "character_count": 10815,
+        "token_count": 512
+      }
+    },
+    {
+      "version": "3.8.0",
+      "artifact": "v1/artifacts/amkisko/docs-conventions/3.8.0/amkisko-docs-conventions-3.8.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "docs-conventions",
+        "note"
+      ],
+      "artifact_hash": "sha256:761037e7b73965b89fa0a0b41f31d52ccc669499c85a6578bc65dae558f0455f",
+      "tree_hash": "sha256:8fd6c4862a16e84f7d9cc4252aa280bc10437fa65b6e82a77681cf4a0a527f9e",
+      "signer": "local",
+      "published_at": 1796111765,
+      "signature": "sha256:fa89e28b9c4fb6e22bb976b3287ca48dd237005e3080bb3a97613bfac126315e",
+      "derived_metadata": {
+        "summary": "Repository documentation layout, headings, and note templates - docs timestamp trees, usr scripts reports support migrate, purpose, and heading templates",
+        "topics": [
+          "repository",
+          "documentation",
+          "layout",
+          "headings",
+          "note"
+        ],
+        "categories": [
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              31,
+              36,
+              30,
+              27,
+              48,
+              25,
+              41,
+              30,
+              10,
+              51,
+              24,
+              39,
+              42,
+              23,
+              35,
+              20
+            ]
+          }
+        ],
+        "file_count": 8,
+        "character_count": 11190,
         "token_count": 512
       }
     }

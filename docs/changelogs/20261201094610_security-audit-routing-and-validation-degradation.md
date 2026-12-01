@@ -21,8 +21,7 @@ even if the run owner can verify a finding.
 
 ## Next
 
-- Publish 0.1.4 to the catalog when authorized.
-- Include 0.1.4 in the next distribution release.
+- Collected into distribution release 1.42.0 on `trunk/1.42.0` (catalog at 0.1.4). Merge, tag, and GitHub release remain.
 
 ## Source
 
