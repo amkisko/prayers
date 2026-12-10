@@ -40,7 +40,7 @@ Separate hostname references from authorized origins. A certificate or DNS obser
 
 ## Next
 
-- Deliver prayers 1.44.0: merge `trunk/1.44.0` to `main`, tag `v1.44.0`, and create the GitHub release. Consumers bump `engineering-audit` to `~> 2.22` and `public-surface-recon` to `~> 1.5` when ready.
+None. Delivered as prayers `v1.44.0`. Consumers bump `engineering-audit` to `~> 2.22` and `public-surface-recon` to `~> 1.5` when ready.
 
 ## Source
 
