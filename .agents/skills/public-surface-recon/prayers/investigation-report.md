@@ -3,7 +3,7 @@
 - Write the full report in English unless the user specifies otherwise.
 - Blackbox only: every fact must cite public HTTP, archive, or remote OSINT - never local files, folders, drives, or workspace.
 - Answer user questions in the executive summary first.
-- Include unresolved open checks and any origin with role still `unknown`.
+- Include unresolved in-scope checks and show unchecked references in the origin map.
 
 ## Voice and prose
 
@@ -47,8 +47,8 @@ Compile results for the user-given target, with an origin map showing split auth
 
 1. Executive summary - one short paragraph per user question; confidence in the sentence.
 2. Service identification - prose: what the target is, operator, homonym risks closed or open.
-3. Methodology - state blackbox mode in the first sentence; list origins fetched; name tools (curl, CDX, code-host search) in plain text.
-4. Origin map - short prose on how hosts relate; one bullet per origin with role and relationship; monospace flow line for redirects (entry -> auth -> app).
+3. Methodology - state blackbox mode in the first sentence; name the scope tier and authorized targets; list origins fetched and sources used.
+4. Origin map - describe how hosts relate, whether they were authorized, and what was checked. Follow with hostname observations when available. Give their sources and observation times, and include operator follow-up for DNS configuration candidates.
 5. Observed surface - prose per origin when hosts differ; bullets for notable paths and headers.
 6. Agent discovery surface - omit when not run; otherwise site type, robots preferences, well-known hits with maturity labels.
 7. Entities - prose on who operates, integrates, or hosts; one bullet per entity with relationship, tier, and evidence origin.
@@ -56,7 +56,7 @@ Compile results for the user-given target, with an origin map showing split auth
 9. Assets and traces - prose on CDN split; one bullet per assets origin; bullets for image/binary traces.
 10. Public source - prose on whether runnable source exists; one bullet per repo candidate with relation label.
 11. Identity traces - prose; omit section if no identifiers searched.
-12. Artifacts and disclosure - prose on maps, exposed paths, severity.
+12. Artifacts and disclosure - report maps, exposed paths, and impact supported by evidence. For credential-shaped observations, use the redacted fields from `build-artifact-review` and include the operator follow-up.
 13. Local replication - prose verdict: mirror scope, clone feasibility, blockers named by origin.
 14. Open checks - one sentence on what remains unknown; one bullet per queue row.
 15. Conclusions - tight summary; bullets for actionable outcomes.
@@ -65,9 +65,9 @@ Compile results for the user-given target, with an origin map showing split auth
 ### HTML generation
 
 1. Copy structure from `templates/investigation-report.html`.
-2. Set `<title>`, header meta, and `ENTRY_HOST` / `ENTRY_URL` / `ISO_DATE` / `USER_SCOPE`.
+2. Fill the title and header fields, including the entry URL, date, authorized targets, and scope tier.
 3. Map each markdown section to the matching `<section id="...">`.
-4. Wrap prose in `<p>`; use `<ul>` for bullets; prefer lists over tables for multi-field rows.
+4. Use `<p>` for prose and `<ul>` for multi-field rows. Insert observed text as escaped text. Use only sanitized, absolute HTTP(S) URLs in links and escape the attribute values. Show other references as plain text.
 5. Use `class="mono"` on hostnames; `tier-1` / `tier-2` / `tier-3` when summarizing tier; confidence classes when summarizing.
 6. Remove placeholder rows, empty sections, and HTML comments before delivery.
 7. Validate: standalone file, no external CSS/JS, readable when opened in a browser and when printed.
@@ -76,11 +76,12 @@ Compile results for the user-given target, with an origin map showing split auth
 
 ### Markdown (`investigation-report.md`)
 
-```markdown
+````markdown
 # Investigation Report: <entry host>
 
 Date: <iso>
-Scope: <user input>
+Scope: <authorized targets>
+Scope tier: <small, medium, or large>
 Mode: blackbox
 
 ## Executive summary
@@ -104,12 +105,18 @@ Origins fetched
 
 <Prose on relationships.>
 
-- <origin> - role <role>; relationship to entry: <...>; key findings: <...>
+- <origin> - role <role>; relationship to entry: <...>; authorization and check status: <...>
 
 Cross-origin flow
 ```text
 entry -> ...
 ```
+
+## Hostname observations
+
+<Omit when hostname expansion did not run. Distinguish references from verified origins.>
+
+- <hostname> - source: <...>; observed at: <...>; authorization and check status: <...>; operator follow-up for DNS configuration candidates: <...>
 
 ## Observed surface
 
@@ -181,20 +188,20 @@ Image and binary traces
 
 ### <origin>
 - <url>
-```
+````
 
 ### HTML (`investigation-report.html`)
 
-Filled copy of `templates/investigation-report.html` with the same sections and facts as the markdown report. Prose in `<p>` tags; multi-field rows in `<ul>`; links as `<a href="...">`. Prefer lists over tables so the HTML stays aligned with the plain markdown deliverable.
+Use `templates/investigation-report.html` with the same sections and facts as the Markdown report.
 
 ## Guardrails
 
 - Do not include facts sourced from local filesystem, workspace, or disk git repos. If such material exists but was not used, do not mention it.
 - Do not describe auth as "on the target" when only the entry page links elsewhere; use origin map.
-- Asset inventory without CDN origin is incomplete if HTML references external hosts.
-- Unresolved `unknown` origins must appear in open checks.
+- Include referenced CDN origins in the origin map. Keep any lookup or fetch within authorized scope.
+- Put unresolved role checks for authorized origins in Open checks. Show out-of-scope origins as unchecked in the origin map.
 - Markdown and HTML must carry the same facts; HTML is not a shortened summary.
 - Do not decorate prose with bold or italic; inline code for paths and URLs is fine.
 - Redact emails, names, handles, and EXIF author or location unless the user asked for literals.
-- Do not include secret-file bodies; record pattern presence and status only.
+- Apply the credential handling rule in `public-surface-recon.md` before generating either format, including link targets and the URL appendix.
 - State that the investigation ran under authorized blackbox scope.

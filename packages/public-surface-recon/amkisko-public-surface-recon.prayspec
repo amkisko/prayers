@@ -1,12 +1,13 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/public-surface-recon"
-  spec.version = "1.4.1"
+  spec.version = "1.5.0"
   spec.summary = "Authorized blackbox HTTP and public-index recon without local filesystem evidence"
   spec.files = [
     "README.md",
     "skills/public-surface-recon/SKILL.md",
     "skills/public-surface-recon/public-surface-recon.md",
     "skills/public-surface-recon/prayers/service-identification.md",
+    "skills/public-surface-recon/prayers/hostname-surface-expansion.md",
     "skills/public-surface-recon/prayers/public-asset-inventory.md",
     "skills/public-surface-recon/prayers/agent-discovery-surface.md",
     "skills/public-surface-recon/prayers/entity-correlation.md",

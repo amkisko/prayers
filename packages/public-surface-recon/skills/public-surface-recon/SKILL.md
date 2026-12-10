@@ -2,9 +2,10 @@
 name: public-surface-recon
 description: >-
   Investigate an authorized live site's public assets, origins, archives,
-  source repositories, agent discovery, operators, or local-replication
-  feasibility through blackbox HTTP and public remote indexes. Use when asked
-  what a public site exposes, whether it can be mirrored, or who built it. Do
+  hostnames, source repositories, agent discovery, operators, or local
+  replication feasibility through public HTTP, DNS, TLS, and remote indexes.
+  Use when asked which authorized hostnames belong in an inventory, what a
+  public site exposes, whether it can be mirrored, or who built it. Do
   not use local filesystem evidence, private access, credential attacks, or
   block bypass. Do not use for source review of a local repository.
 ---
@@ -13,7 +14,7 @@ description: >-
 
 ## Blackbox only
 
-External blackbox testing. Facts come from live HTTP, archives, and public remote indexes - never from local files, folders, drives, workspace, or git trees on disk. See `public-surface-recon.md` Blackbox testing.
+External blackbox testing. Use only public sources listed in `public-surface-recon.md`. Read its Authorized use and Scope sections before running any prayer, including a standalone prayer.
 
 ## Use when
 
@@ -23,6 +24,7 @@ Start here by question:
 
 - Mirror or run locally? -> `local-replication-feasibility` (after inventory)
 - What public assets exist? -> `public-asset-inventory`, `build-artifact-review`
+- Which hostnames belong in the authorized inventory? -> `hostname-surface-expansion`
 - What agent discovery does it publish? -> `agent-discovery-surface` (after inventory)
 - Who built it / who operates it? -> `entity-correlation` (entities from facts, not assumptions)
 - Is source code public? -> `archive-and-source-search`
@@ -36,6 +38,7 @@ Read `public-surface-recon.md` for origin registry, follow-up queue, and prayer 
 ## Prayer index
 
 - `prayers/service-identification.md` - what the target is; seed origins and entities
+- `prayers/hostname-surface-expansion.md` - scope-bound hostname leads and DNS configuration notes
 - `prayers/public-asset-inventory.md` - per-origin headers, pages, assets, auth
 - `prayers/agent-discovery-surface.md` - robots, Link headers, well-known agent/API/MCP discovery
 - `prayers/entity-correlation.md` - follow entities across all known origins
@@ -55,7 +58,7 @@ Carry origin registry and open checks between prayers.
 - If a live secrets-shaped file answers: record pattern and status, do not quote values, stop sibling-path guessing for secrets.
 - Sequential fetches; stop on 429, block, or automated-access refusal; do not spoof User-Agent or rotate identity to continue.
 - Entry URL != auth host != assets host until checks close.
-- Inventory and searches extend to every origin the registry lists.
-- Every detection -> at least one next check.
+- Inventory and searches extend only to authorized origins. A registry entry is not permission to query, fetch, or follow a redirect.
+- Queue unresolved in-scope inventory checks. Report out-of-scope references as unchecked.
 - Small traces in images and binaries (metadata, strings, watermarks) -> entity-correlation or archive check.
 - Source map paths and commit hashes -> archive-and-source-search; personal names in paths -> identity-trace-search.

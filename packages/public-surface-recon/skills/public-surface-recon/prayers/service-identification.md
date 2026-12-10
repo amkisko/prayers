@@ -21,17 +21,18 @@ Establish what the user-given target is. Seed origin registry, entity list, and 
 
 ## Procedure
 
-1. Fetch the live entry URL. Record status, redirects (each redirect target -> new origin + check).
+1. Fetch the authorized entry URL. Record status and redirect destinations. Follow a redirect only when its destination is within scope.
 2. Extract named strings and all linked absolute URLs from the page (operator, product, legal, login links).
-3. For each distinct host, add origin registry row with role `unknown` unless evidence supports `marketing`, `auth`, `app`, `assets`, or `api`.
+3. For each distinct origin, record scheme, host, port if non-default, and authorization. Use role `unknown` until evidence supports a more specific role. Record a hostname without a known scheme and port as a hostname lead.
 4. Flag early splits:
-   - login link or form points to another host -> candidate `auth` origin + fetch check;
-   - static resource hosts differ from entry -> candidate `assets` origin + sample fetch check.
+   - a login link or form points to another origin: record its possible `auth` role.
+   - a static resource points to another origin: record its possible `assets` role.
 5. Search hostname plus product tokens on the public web. Note name collisions.
 6. Classify service category from copy and links only.
 7. List homonyms with discard reason or open check.
 8. Build entity list with detection source per row.
-9. Close verifiable checks; append open checks for every unresolved detection and origin.
+9. Queue unresolved checks for authorized origins. Record other references as unchecked.
+10. Pass the registry to `hostname-surface-expansion` for domain or organization scope, or when DNS or TLS names another hostname already covered by the authorization.
 
 ## Output
 
@@ -47,10 +48,10 @@ Category: <from evidence only>
 - <fact> - <source>
 
 ### Origin registry
-For each origin: origin, role, how detected, status.
+For each origin: origin, role, how detected, authorization, status.
 
 ### Linked domains (detail)
-For each domain: domain, role guess, how detected, open check.
+For each domain: domain, possible role, how detected, and check status.
 
 ### Entities for correlation
 For each entity: entity, type, detected from, origin.

@@ -12,7 +12,7 @@ The user asks who built it, who operates it, which auth broker or CDN is involve
 
 ## Purpose
 
-Correlate entities across all origins in the registry. Auth providers and CDN operators are entities; their hosts may not match the entry URL.
+Correlate entities using evidence from authorized origins. Record auth providers and CDN operators mentioned in that evidence even when investigators cannot check their origins.
 
 ## Inputs
 
@@ -50,7 +50,7 @@ When entity has distinct name or domain:
 
 For person or codename entities, prefer `identity-trace-search` for on-service hits before tier-2 doc claims.
 
-Each claim -> open check: find corroboration on which origin (app vs auth vs assets).
+For an unresolved claim, queue corroboration within scope or record why the reference was left unchecked.
 
 ### C. Correlate
 

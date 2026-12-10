@@ -11,7 +11,7 @@ Supporting who built it, whether source is public, and report intents with histo
 
 ## Purpose
 
-Historical and off-site evidence for each origin in the registry, with a structured pass for public source code availability. See `public-surface-recon.md` Basic OSINT techniques.
+Collect historical and off-site evidence for authorized origins and check public source availability. See the scope and evidence rules in `public-surface-recon.md`.
 
 ## Inputs
 
@@ -26,8 +26,8 @@ Historical and off-site evidence for each origin in the registry, with a structu
 
 ### Phase 1 - Archive per origin
 
-1. Run web archive CDX for each origin in registry. If the archive host refuses the request, record the block; do not spoof a browser User-Agent or other client marks to bypass it.
-2. Per host: first snapshot, retired paths, auth migrations. Archived path -> live check on that host. For secret-shaped paths (`.env`, `.git/config`, private keys): record status and content-type only; do not quote the body.
+1. Run web archive CDX for authorized origins. If the archive refuses the request, record the block and stop using that source for the check.
+2. Record the first snapshot, former paths, and visible authentication changes for each origin checked. Record evidence about sensitive paths from the archive without fetching them on the live service. Apply the follow-up rules in `public-surface-recon.md` to other paths.
 3. CDX filter for extensions suggesting source or config: `.map`, `package.json`, `Gemfile`, `go.mod`, `requirements.txt`, `.git/config`, `.env`, `docker-compose`.
 4. When live image metadata is stripped, compare archived favicon, logo, or og:image for retained EXIF or different branding.
 

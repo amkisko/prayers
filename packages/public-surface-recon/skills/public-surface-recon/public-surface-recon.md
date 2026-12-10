@@ -20,7 +20,7 @@ A user request to widen scope does not add any of the following to this package:
 
 Personal data (emails, names, handles, EXIF author or location): redact in output by default. Record that a trace exists, its type, and its origin. Quote the literal string only when the user asks and the authorization covers that processing.
 
-If a live URL returns a secrets-shaped file (`.env`, credentials, private keys, `.git/config` with tokens): record pattern presence, status, and content-type. Do not quote values. Do not continue sibling-path guessing for more secrets. Tell the user to use the operator's security channel.
+If a public response contains a credential-shaped value, stop related artifact checks and retain only the pattern class, status, and a redacted locator. Omit sensitive values from headers, snippets, paths, query strings, and fragments before writing notes, queue items, or reports. Do not use the value or transfer it to a search or verification service. Tell the user to contact the operator through their security channel.
 
 Fetch sequentially. Stop an origin when it returns 429, a block, or a robots or terms refusal for automated access. Do not rotate identity, proxy, or User-Agent to continue.
 
@@ -59,6 +59,7 @@ Authenticated access, credential attacks, hidden-route brute force, block bypass
 Map user intent to prayers:
 
 - Understand the target -> `service-identification`
+- Inventory authorized domain names -> `hostname-surface-expansion`
 - List public assets and surfaces -> `public-asset-inventory`, `build-artifact-review`
 - Agent crawl policy and discovery endpoints -> `agent-discovery-surface`
 - Attribute builder, operator, integrator, auth or CDN provider -> `entity-correlation`
@@ -69,23 +70,31 @@ Map user intent to prayers:
 
 A full investigation usually runs the pipeline below. A narrow question may use one prayer if prior facts are already supplied.
 
-Tech-stack agnostic: describe what you observe (headers, paths, cookies, forms, external URLs, strings). Do not assume a framework unless facts support it. Every detection must produce next checks - concrete facts still to verify.
+Describe the observed headers, paths, forms, and other evidence. Name a framework only when the evidence supports it. Use the follow-up rules below for unresolved observations.
 
-Small traces matter: a filename, favicon hash, EXIF field, copyright string in a font, watermark in an image, or substring in a binary can surface builders, tools, staging hosts, or retired branding. Mine images and binaries when inventory lists them; queue follow-ups from any hit.
+Inspect metadata and visible branding on inventoried images and binaries when those traces can help answer the user's question.
 
 ## Scope
+
+Choose the narrowest tier that answers the question within the named authorization:
+
+- Small, single site: inventory the entry and authorized linked origins. Record other linked hosts without checking them. Do not query domain-wide indexes.
+- Medium, single registrable domain: add `hostname-surface-expansion` when the domain is authorized. Check individual hostnames and origins only to the extent that the authorization covers them.
+- Large, organization with multiple domains: use the same domain-level procedure for each explicitly authorized domain. Organization names, acquisitions, shared certificates, and service providers do not add domains to scope.
+
+Apply the named authorization to every lookup, search, archive query, fetch, and redirect destination. Check the requested action as well as the target. Leave any reference outside that scope unchecked, even when a procedure below calls for a follow-up.
 
 In scope:
 
 - Live HTTP(S) fetch of HTML, headers, `robots.txt`, static assets (including images, fonts, wasm, and other binaries)
 - Bounded agent-discovery probes: sitemaps named from robots, `Link` headers, `Accept: text/markdown` on the homepage when relevant, and listed `/.well-known/` discovery documents (see `agent-discovery-surface`)
 - Metadata and embedded strings in fetched images and binaries (EXIF, IPTC, XMP, SVG text, ICO layers, `strings`-style readable text in binaries)
-- Auth entrypoints visible without logging in - including on hosts other than the user-given URL
-- Public build or debug artifacts on any origin that serves the product
-- Wayback CDX and snapshot metadata per discovered origin
+- Auth entrypoints visible without logging in on authorized origins
+- Public build or debug artifacts on authorized origins
+- Wayback CDX and snapshot metadata for authorized origins
 - GitHub, GitLab, Bitbucket, package registries, and quoted web search for public source availability
-- Identity strings on any origin: emails, `mailto:`, personal names, nicknames, codenames (from user input or discovered traces)
-- DNS and TLS metadata from public lookups
+- Identity strings supplied by the user or observed on authorized origins, subject to the redaction rule
+- DNS and TLS metadata from public lookups and Certificate Transparency records within the selected scope
 
 Out of scope - always for this package:
 
@@ -123,24 +132,24 @@ Maintain an origin registry across all prayers. Add a row when any detection ref
 - assets: static delivery: CDN, object storage, media host (example: `cdn.demo.7c3e9a1b`, `assets.demo.7c3e9a1b`)
 - api: backend API host if distinct from app HTML (example: `api.demo.7c3e9a1b`)
 - marketing: shop, docs, corporate site linked from app (example: `www.demo.7c3e9a1b`)
-- unknown: host seen; role not closed (queue role check)
+- unknown: evidence has yet to establish the origin's role
 
 Rules:
 
 1. Do not assume auth forms post to the entry origin; record the full form `action` URL and its host.
 2. Do not assume scripts, styles, fonts, or images come from the entry origin; record each asset URL host.
-3. Redirect chains (302 to auth host) add origins and open checks.
-4. Cookie `Domain` and `SameSite` matter when auth and app differ; queue check if cookies are set on one host for use on another.
-5. Inventory, artifact review, archive CDX, and entity asset search run per relevant origin, not only entry.
+3. Record each observed redirect destination. Follow it only when the destination and request are authorized.
+4. When auth and app differ, record cookie `Domain` and `SameSite` attributes from responses already collected. Compare the authorized origins when more evidence is needed.
+5. Record the authorization status and its basis for each origin. Keep out-of-scope origins as references.
 6. Tier-1 entity presence can be on any origin in the registry (logo on auth host, string in CDN bundle).
 
 Pass the registry forward; merge new origins, never silently collapse hosts.
 
 ## Follow-up queue (core loop)
 
-Maintain an open checks list across all prayers. For every detection record:
+Maintain an open checks list for unresolved in-scope observations. For each queued check record:
 
-- Detection: exact observation (quoted path, header, name, URL)
+- Detection: observed path, header, name, or URL, with sensitive values redacted
 - Origin: which host the detection belongs to
 - Kind: fact / leads-to-origin / leads-to-entity / leads-to-path / leads-to-doc / leads-to-identity / leads-to-repo / security / homonym
 - Next fact to verify: one falsifiable statement
@@ -149,12 +158,12 @@ Maintain an open checks list across all prayers. For every detection record:
 
 Rules:
 
-1. No detection without at least one open check, unless the user scope is complete.
+1. Queue checks only for unresolved observations within scope. For other references, record why they were left unchecked. Record operator follow-up separately for credential-shaped observations and DNS configuration candidates.
 2. Closing a check requires evidence (URL, status code, snippet reference).
 3. Verified checks may spawn new detections and new origins; append and continue.
 4. Do not name technologies in next checks unless the detection already implies them.
 
-Examples (auth and assets on different hosts):
+Examples of follow-up within scope:
 
 - Form `action` is `https://auth.idp.7c3e9a1b/login` on entry page -> verify auth host serves login UI publicly; fetch auth URL; add `auth` origin
 - Script `src` is `https://cdn.demo.7c3e9a1b/app.js` on entry page -> verify bundle reachable and same product; fetch asset; add `assets` origin; artifact review on that host
@@ -184,7 +193,7 @@ Where to look and what a trace can imply:
 Rules:
 
 1. Inventory must list image and binary URLs, not only script and style.
-2. When a trace names a host, string, or org -> origin registry or entity list + open check.
+2. Record new host or attribution references in the origin registry or entity list. Use the follow-up rules to decide whether to queue a check.
 3. A trace on a CDN asset is tier-1 for that asset's context; confirm product relationship via entity-correlation.
 4. Archive snapshots of images may retain metadata removed from live; queue archive fetch when live metadata is empty but branding differs.
 5. Do not treat every library copyright as product builder; note context (bundle vs standalone favicon vs og:image).
@@ -204,7 +213,7 @@ Goal: find whether application source, forks, or deploy artifacts exist publicly
 - Package registries (npm, PyPI, RubyGems, Packagist, crates.io - product slug, scope org) -> published SDK or app shell tied to service
 - Container / artifact hubs (Docker Hub, GHCR public tags naming hostname or product) -> deploy image or CI output
 - Source map path mining (`sourcesContent` or `sources[]` roots such as `/home/`, `/Users/`, monorepo dirs) -> repo layout, package name, CI path -> code search
-- Archive CDX file extensions (`.git`, `.env`, `.map`, `package.json`, `Gemfile` on any origin) -> historical exposure; live status check on correct host (no secret-body quotes)
+- Archive index entries on authorized origins can document historical paths. Use `archive-and-source-search` to decide whether to queue a live check.
 - Linked badges / docs (README, status badges, API doc URLs from footer or `/docs`) -> CI config, OpenAPI repo, developer portal
 - Commit or release strings in assets (short hash, tag such as `v1.2.3`, release name in bundle) -> search hash on code hosts; tag on releases page
 - Homonym filter (same product name, different operator) -> mark unrelated until hostname or entity links
@@ -271,14 +280,15 @@ Every prayer in `prayers/` follows this shape:
 ## Typical pipeline
 
 1. `service-identification`
-2. `public-asset-inventory` (per origin)
-3. `agent-discovery-surface` (when agent crawl or protocol discovery matters)
-4. `entity-correlation`
-5. `archive-and-source-search` (per origin)
-6. `build-artifact-review` (per assets origin)
-7. `identity-trace-search` (when identifiers or map paths exist)
-8. `entity-correlation` again if the queue grew
-9. `local-replication-feasibility`
-10. `investigation-report`
+2. `hostname-surface-expansion` (domain and organization tiers, or an in-scope hostname lead from DNS or TLS)
+3. `public-asset-inventory` (per authorized origin)
+4. `agent-discovery-surface` (when agent crawl or protocol discovery matters)
+5. `entity-correlation`
+6. `archive-and-source-search` (per authorized origin)
+7. `build-artifact-review` (per authorized assets origin)
+8. `identity-trace-search` (when identifiers or map paths exist)
+9. `entity-correlation` again if the queue grew
+10. `local-replication-feasibility`
+11. `investigation-report`
 
 Re-run any prayer when open checks or new origins point back to it.

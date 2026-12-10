@@ -295,6 +295,65 @@
         "character_count": 42434,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.6",
+      "artifact": "v1/artifacts/amkisko/security-audit/0.1.6/amkisko-security-audit-0.1.6.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "artifact_hash": "sha256:f0e4acc0f30035b1829c0838e01a6dec46bbad2bb3f92b49763ccac0db879bd2",
+      "tree_hash": "sha256:b91f60d95c4a2958ef813985a6bcc74f3df3819ae2d5b732c7429011792088a8",
+      "signer": "local",
+      "published_at": 1796889312,
+      "signature": "sha256:1338e353a42957cc00dfb23a811e7d90cdf1612e369df123c7966aa3206a8955",
+      "derived_metadata": {
+        "summary": "Coverage-led repository security audit with independent validation and checked run artifacts - Full repository security audit with coverage ledger and independently validated findings",
+        "topics": [
+          "coverage",
+          "repository",
+          "security",
+          "audit",
+          "independent"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              28,
+              28,
+              43,
+              42,
+              23,
+              26,
+              34,
+              28,
+              37,
+              39,
+              30,
+              28,
+              31,
+              32,
+              32,
+              31
+            ]
+          }
+        ],
+        "file_count": 14,
+        "character_count": 44465,
+        "token_count": 512
+      }
     }
   ]
 }

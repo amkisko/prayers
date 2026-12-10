@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.44.0 (2026-12-10)
+
+- Expand `amkisko/engineering-audit` 2.22.1 with checks for account recovery, identity protocols, business operations, GraphQL, cloud workloads, release controls, browser extensions, and learned systems.
+- Document which controls to review at each stage of an attacker path in `amkisko/engineering-audit` 2.22.1 and how to record coverage in `amkisko/security-audit` 0.1.6.
+- Add scope tiers and hostname observations to `amkisko/public-surface-recon` 1.5.0. Keep unchecked references visible in reports and redact credential-shaped values before recording or reporting observations.
+
 ## 1.43.0 (2026-12-01)
 
 - Add an optional issue investigation template in `docs-conventions` 3.9.0 to trace symptoms, evidence, and causes through to a verifiable fix plan.

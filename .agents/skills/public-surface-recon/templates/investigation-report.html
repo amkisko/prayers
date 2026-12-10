@@ -104,26 +104,6 @@
       padding: 0.1em 0.35em;
       border-radius: 3px;
     }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.9rem;
-      margin: 0.75rem 0;
-    }
-    th, td {
-      text-align: left;
-      padding: 0.5rem 0.65rem;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-    th {
-      font-weight: 600;
-      color: var(--muted);
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
-    tr:last-child td { border-bottom: none; }
     .confidence-high { color: var(--tier-1); font-weight: 600; }
     .confidence-medium { color: var(--tier-2); font-weight: 600; }
     .confidence-low { color: var(--open); font-weight: 600; }
@@ -161,7 +141,8 @@
       <dl class="meta">
         <dt>Date</dt><dd>ISO_DATE</dd>
         <dt>Entry URL</dt><dd><a href="ENTRY_URL">ENTRY_URL</a></dd>
-        <dt>Scope</dt><dd>USER_SCOPE</dd>
+        <dt>Authorized targets</dt><dd>AUTHORIZED_TARGETS</dd>
+        <dt>Scope tier</dt><dd>SCOPE_TIER</dd>
       </dl>
     </header>
 
@@ -191,16 +172,19 @@
     <section id="origins">
       <h2>Origin map</h2>
       <p>ORIGIN_MAP_PROSE</p>
-      <table>
-        <thead>
-          <tr><th>Origin</th><th>Role</th><th>Relationship</th><th>Key findings</th></tr>
-        </thead>
-        <tbody>
-          <tr><td class="mono">ORIGIN</td><td>ROLE</td><td>RELATION</td><td>FINDING</td></tr>
-        </tbody>
-      </table>
+      <ul>
+        <li><code>ORIGIN</code>. Role ROLE. Relationship to entry RELATION. Authorization and check status CHECK_STATUS.</li>
+      </ul>
       <h3>Cross-origin flows</h3>
       <div class="flow">FLOW_DIAGRAM</div>
+    </section>
+
+    <section id="hostname-observations">
+      <h2>Hostname observations</h2>
+      <!-- Omit when hostname expansion did not run. -->
+      <ul>
+        <li><code>HOSTNAME</code>. Source SOURCE. Observed at OBSERVED_AT. Authorization and check status CHECK_STATUS. Operator follow-up FOLLOW_UP.</li>
+      </ul>
     </section>
 
     <section id="surface">
@@ -213,21 +197,16 @@
 
     <section id="agent-discovery">
       <h2>Agent discovery surface</h2>
-      <p>Omit this section when agent-discovery-surface was not run.</p>
+      <!-- Omit when agent discovery did not run. -->
       <p>AGENT_DISCOVERY_PROSE</p>
     </section>
 
     <section id="entities">
       <h2>Entities and attribution</h2>
       <p>ENTITIES_PROSE</p>
-      <table>
-        <thead>
-          <tr><th>Entity</th><th>Relationship</th><th>Tier</th><th>Evidence origin</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>ENTITY</td><td>RELATION</td><td class="tier-1">1</td><td class="mono">ORIGIN</td></tr>
-        </tbody>
-      </table>
+      <ul>
+        <li>ENTITY. Relationship RELATION. Evidence tier TIER. Source <code>ORIGIN</code>.</li>
+      </ul>
     </section>
 
     <section id="authentication">
@@ -243,14 +222,9 @@
     <section id="assets">
       <h2>Asset delivery and traces</h2>
       <p>ASSETS_PROSE</p>
-      <table>
-        <thead>
-          <tr><th>Assets origin</th><th>Types</th><th>Operator</th></tr>
-        </thead>
-        <tbody>
-          <tr><td class="mono">CDN_HOST</td><td>TYPES</td><td>ENTITY</td></tr>
-        </tbody>
-      </table>
+      <ul>
+        <li><code>CDN_HOST</code>. Asset types TYPES. Operator ENTITY.</li>
+      </ul>
       <h3>Image and binary traces</h3>
       <ul>
         <li>TRACE_ITEM</li>
@@ -260,14 +234,9 @@
     <section id="source">
       <h2>Public source availability</h2>
       <p>SOURCE_PROSE</p>
-      <table>
-        <thead>
-          <tr><th>Candidate</th><th>Relation</th><th>Evidence</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><a href="REPO_URL">REPO_NAME</a></td><td>RELATION</td><td>EVIDENCE</td></tr>
-        </tbody>
-      </table>
+      <ul>
+        <li><a href="REPO_URL">REPO_NAME</a>. Relationship RELATION. Evidence EVIDENCE.</li>
+      </ul>
     </section>
 
     <section id="identity">
@@ -289,14 +258,9 @@
     <section id="open">
       <h2>Open checks</h2>
       <p>OPEN_PROSE</p>
-      <table>
-        <thead>
-          <tr><th>Detection</th><th>Origin</th><th>Next fact</th><th>Suggested check</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>DETECTION</td><td class="mono">ORIGIN</td><td>FACT</td><td>CHECK</td></tr>
-        </tbody>
-      </table>
+      <ul>
+        <li>DETECTION on <code>ORIGIN</code>. Next fact to verify FACT. Suggested check CHECK.</li>
+      </ul>
     </section>
 
     <section id="conclusions">

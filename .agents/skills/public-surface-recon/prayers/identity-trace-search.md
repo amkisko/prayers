@@ -12,7 +12,7 @@ Checking whether codenames, nicknames, emails, or personal names appear on the s
 
 ## Purpose
 
-Systematic search for identity and codename traces across all origins, using on-service assets first then basic public OSINT corroboration.
+Search for identity and codename traces on authorized origins first. Apply the scope and redaction rules in `public-surface-recon.md` before using remote indexes.
 
 ## Inputs
 

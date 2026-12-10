@@ -12,7 +12,7 @@ Extending what public assets exist with build or debug artifacts (maps, manifest
 
 ## Purpose
 
-Review build or debug artifacts on each assets origin in the registry. Maps and manifests often live on CDN or static hosts, not the entry URL.
+Review public build or debug artifacts from authorized assets and application origins in the registry.
 
 ## Inputs
 
@@ -23,15 +23,20 @@ Review build or debug artifacts on each assets origin in the registry. Maps and 
 
 ## Procedure
 
-1. For each `assets` or `app` origin, list candidate artifacts from inventory: maps, manifests, config-like paths, archive hints.
-2. Probe on that origin's base URL (not entry host unless same).
+1. For each authorized `assets` or `app` origin, list candidate artifacts from inventory: client bundles, linked maps and manifests, and documented build artifacts.
+2. Fetch the inventoried URL from its authorized origin.
 3. Record status and size per URL.
-4. For readable artifacts: sample paths, sensitive patterns, org/product strings - note host; extract map path roots, commit hashes, release tags for code-host search.
+4. For readable artifacts, record paths and attribution strings after redaction. If you see a credential-shaped value, apply the credential handling rule in `public-surface-recon.md` before recording or queuing anything from that artifact.
 5. For images (favicon, og:image, UI raster, svg): read metadata and visible branding; record author, software, copyright, embedded text, odd hostnames, emails.
 6. For binaries (fonts, wasm, pdf, media): extract readable strings; note URLs, emails, copyright lines, personal names, error-reporting or analytics host patterns.
 7. Compare artifact paths to public URLs on the same origin.
-8. Findings -> severity + checks (entity-correlation for CDN operator, live probe on sibling paths).
-9. New strings -> entity list or identifier list. New host in artifact content -> origin registry. Path roots and hashes -> `archive-and-source-search`. Personal names or emails -> `identity-trace-search`.
+8. Describe the observed artifact and its implications. Queue allowed attribution or source checks only for observations cleared for reuse.
+
+## Client bundles
+
+Review only public bundles already in the authorized inventory. Record documented API destinations and distinguish paths in the bundle from routes observed in service responses. Do not call an API merely because the bundle names it.
+
+For values that resemble a private key, provider credential, or access token, record only the artifact's redacted locator, response status, pattern class, and whether the context marks it as public client configuration. A field named `token` or `apiKey` is not proof of a secret or of its permissions. Do not log, quote, export, use, or verify a credential value. The operator owns classification and response through their security channel.
 
 ## Output
 
@@ -48,7 +53,7 @@ Artifacts: URL, status, size, type guess (one bullet each).
 Path exposure (sample)
 - <path>
 
-Sensitive patterns: pattern, present, notes (one bullet each).
+Credential-shaped observations: pattern class, redacted artifact locator, response status, public configuration context if known, and operator follow-up (one bullet each).
 
 Strings for entity correlation: string, context, source (map / image / font / wasm / other) (one bullet each).
 
@@ -66,7 +71,5 @@ For each check: detection, origin, next fact to verify, suggested check, status.
 
 - Do not use local filesystem, workspace search, or disk git repos as evidence. Artifacts must be fetched from public URLs on target origins.
 - Probing `entry/app.js.map` when bundle is on `cdn.host` misses the artifact; use inventory URL.
-- Same operator may use multiple asset origins; inventory each.
-- Pattern hit on CDN artifact is disclosure for that host's operator relationship, not automatically entry host breach.
-- Empty live metadata does not close the trace; queue archive snapshot of same image path.
-- If a live response is secrets-shaped: record pattern and status, do not quote values, stop sibling-path guessing for more secrets.
+- Preserve the origin for each observation. Classify credential-shaped strings by evidence and leave credential verification to the operator.
+- Queue an archive check for missing metadata only when the origin and action are authorized.

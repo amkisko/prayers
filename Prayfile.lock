@@ -1,6 +1,6 @@
 prayfile_lock = "1"
 spec = "0.1"
-generated_by = "pray 1.26.1"
+generated_by = "pray 1.27.0"
 manifest_hash = "sha256:88c1d4ccede5789b392a7d89aff06e510adc6a2d8480874e68b8901cd9e17124"
 
 [[package]]
@@ -231,10 +231,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/engineering-audit"
-version = "2.21.0"
+version = "2.22.1"
 path = "./packages/engineering-audit"
-tree_hash = "sha256:69272233063d8e730472cca994f5c262ed46805c64d21ea0c22ff098f8a3f4c4"
-artifact_hash = "sha256:69272233063d8e730472cca994f5c262ed46805c64d21ea0c22ff098f8a3f4c4"
+tree_hash = "sha256:2d0b1b70a0e8c51973606640c6a434ecc68257155f9883342022e68249553ae0"
+artifact_hash = "sha256:2d0b1b70a0e8c51973606640c6a434ecc68257155f9883342022e68249553ae0"
 artifact = "path:./packages/engineering-audit"
 exports = ["skill"]
 dependencies = []
@@ -341,10 +341,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/public-surface-recon"
-version = "1.4.1"
+version = "1.5.0"
 path = "./packages/public-surface-recon"
-tree_hash = "sha256:c133dd82add2a37483afbcfa712ca9ed95b4fb936756c7cbc7eaf813a2821a60"
-artifact_hash = "sha256:c133dd82add2a37483afbcfa712ca9ed95b4fb936756c7cbc7eaf813a2821a60"
+tree_hash = "sha256:2792bcae317a7ee6eaed042a1aa361cfb285221374685809c969b9a0fcaf9318"
+artifact_hash = "sha256:2792bcae317a7ee6eaed042a1aa361cfb285221374685809c969b9a0fcaf9318"
 artifact = "path:./packages/public-surface-recon"
 exports = ["skill"]
 dependencies = []
@@ -411,10 +411,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/security-audit"
-version = "0.1.4"
+version = "0.1.6"
 path = "./packages/security-audit"
-tree_hash = "sha256:52503b57b1e5ba0ca9a84d29367349567d6bd1b9b3444a007720bf3e5dd11339"
-artifact_hash = "sha256:52503b57b1e5ba0ca9a84d29367349567d6bd1b9b3444a007720bf3e5dd11339"
+tree_hash = "sha256:b91f60d95c4a2958ef813985a6bcc74f3df3819ae2d5b732c7429011792088a8"
+artifact_hash = "sha256:b91f60d95c4a2958ef813985a6bcc74f3df3819ae2d5b732c7429011792088a8"
 artifact = "path:./packages/security-audit"
 exports = ["skill"]
 dependencies = []
@@ -745,19 +745,19 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/availability-abuse.md"
-content_hash = "sha256:127f96a43251b562f34fbb97ecbd98e61ab2dd693c3fc445be96529f82222064"
+content_hash = "sha256:0f0d95d0bba929fe8981cfd525263335146599696ca015e7fe528c93a74364fc"
 package = "amkisko/engineering-audit"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/client-surface.md"
-content_hash = "sha256:cfce766570a7ca42115ffb4263a660c986b5bbd6ad91a66b10a6aaff9930d8a6"
+content_hash = "sha256:4219b84afe2b8e0ffb31b91ca7da6e5bf4c67d677b6300ee65ebbd18f931f9a5"
 package = "amkisko/engineering-audit"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/cloud-deployment.md"
-content_hash = "sha256:64868b4ad6245f973b01ec204e404e16df0a64d422ecac6468cb83dec1ab15a3"
+content_hash = "sha256:821a473233d3f6cc368198e804e5e02a3f615c0df7f7205a0a78235da45d45e9"
 package = "amkisko/engineering-audit"
 export = "skill"
 
@@ -781,13 +781,13 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/http-identity.md"
-content_hash = "sha256:d0d92529e2ccaae274af7051ca4339582def5e91f1562e125129f69cd1cce7db"
+content_hash = "sha256:66d2585423ae87d48bda3ff67c156db2b8e2e48eae9d86ea38756e35f5853bbf"
 package = "amkisko/engineering-audit"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/learned-systems.md"
-content_hash = "sha256:c04d1fd08247973e28af8edcf081ed98ac69bb0009e3612678e257c6b2a20fc2"
+content_hash = "sha256:7bd5bce0802eec8e7d7a2c64e0e1fcebcab5bf2b7a7fe4e83eb8b7e19168136c"
 package = "amkisko/engineering-audit"
 export = "skill"
 
@@ -799,7 +799,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/local-application.md"
-content_hash = "sha256:c29f505d07d417687b218cfdeb5b99894025d80326f556c01989f703bc493e23"
+content_hash = "sha256:d87c8e32503ed71c5ac58e4a8917f2254ca081d7d0d8c0afa3f567ca92688c2c"
 package = "amkisko/engineering-audit"
 export = "skill"
 
@@ -847,13 +847,13 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/security.md"
-content_hash = "sha256:6e295f2d6a58b0fae986310873de89095f11d7533a6555ab4f5fa97d816fe33f"
+content_hash = "sha256:82392aae61e03a10ee73f79bd602267c0f46aca0aabf84e06078779371bb257e"
 package = "amkisko/engineering-audit"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/supply-chain-release.md"
-content_hash = "sha256:01cbcb3f8a53452f3b361e002de7d2d7c2a6f541e1851bb6105957ae96f126cb"
+content_hash = "sha256:f968d6a641f49ec777d221f208a2ad6abca3ef228a214e69463bee5a83c1fb88"
 package = "amkisko/engineering-audit"
 export = "skill"
 
@@ -943,7 +943,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/public-surface-recon/SKILL.md"
-content_hash = "sha256:e2077cc5dddb818d32764d7cc23d5665c97c1766b105a8a628ad095869fd47ae"
+content_hash = "sha256:103326a3f18e9c0f90d7e574700529d39987a5c96f46cc027d486f9586e1d5f3"
 package = "amkisko/public-surface-recon"
 export = "skill"
 
@@ -955,31 +955,37 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/public-surface-recon/prayers/archive-and-source-search.md"
-content_hash = "sha256:434848bbbeef5504be41a6cf3ddcfdf2bbfc853ff0429e4bb565f87e7974acc8"
+content_hash = "sha256:ca532e72f05fb98b43d29a4601d999fd7c4c6be29ecb941d9cf0f0396705cec6"
 package = "amkisko/public-surface-recon"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/public-surface-recon/prayers/build-artifact-review.md"
-content_hash = "sha256:08b697c7c3bd16af3115a082ef8526975c598940b64552a7e97648621a60e5a7"
+content_hash = "sha256:bdd0500b9c6be65e7f5b10b467796e8c9bde648436e1c86652c1f4bc15a92ac2"
 package = "amkisko/public-surface-recon"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/public-surface-recon/prayers/entity-correlation.md"
-content_hash = "sha256:0017575d9eac50dbdd029171078f0b05e376174308fde5f5c06c855c7bec765f"
+content_hash = "sha256:74eeb6765afa07dc128da1233bdafd9e7dd4aa78a905824202f4f8c1cdf69f9e"
+package = "amkisko/public-surface-recon"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/public-surface-recon/prayers/hostname-surface-expansion.md"
+content_hash = "sha256:6489c27fd7e49046c116238b11cdca75116f4a3d0bb5e4f1eedabbb80f971007"
 package = "amkisko/public-surface-recon"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/public-surface-recon/prayers/identity-trace-search.md"
-content_hash = "sha256:b967621834f02e0b0bd3052f5b25cec9eae3029bf4a99b9f9b34e8daec27991f"
+content_hash = "sha256:4dd379c0a186b939a85088c3ad033a2a49557001496db960d8c1587a1baf1d80"
 package = "amkisko/public-surface-recon"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/public-surface-recon/prayers/investigation-report.md"
-content_hash = "sha256:a2ceef58b7c9bc1769e79ade32bda2da75ccd35c98fc98617b8adcb14b9fabed"
+content_hash = "sha256:b722f958ec15065297d46ec1ed33d209ae5342344e4a1709ff335fc3cf5f9c4e"
 package = "amkisko/public-surface-recon"
 export = "skill"
 
@@ -991,25 +997,25 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/public-surface-recon/prayers/public-asset-inventory.md"
-content_hash = "sha256:b017f85c2c01dcf84960e3f96c04c6f5576585d07e7d99bbb105daf02ca190c3"
+content_hash = "sha256:d2282c535124b7c47ed450cb90d4f2e2ef9141016dbe76b0e9fa0725e5dc0bb2"
 package = "amkisko/public-surface-recon"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/public-surface-recon/prayers/service-identification.md"
-content_hash = "sha256:4837e7864f8e17c377599b1a6be20179e17e7ea648fd0e1ab405370640889207"
+content_hash = "sha256:e5c9b37f6e1946b798c438a592861980d0fcef46d75f878779fdb21d7f925364"
 package = "amkisko/public-surface-recon"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/public-surface-recon/public-surface-recon.md"
-content_hash = "sha256:e526ce9cb13f417a9e34beea670751d2e438e6ac3aecf01fb510f6ee9ab6e67d"
+content_hash = "sha256:a71e0abba50e21994b5cc84dc2475d9ff173c0bb0adb1c588f1c6e7adc6e0adf"
 package = "amkisko/public-surface-recon"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/public-surface-recon/templates/investigation-report.html"
-content_hash = "sha256:c8515863be0fadac8967d45c643277da31ada2d4fbca97fd0a593d3a6d4dae65"
+content_hash = "sha256:9ba07ba9e2c6df1414a28cdc413b4ccbfe01fe1fc341e5980d64b6f0eedbc186"
 package = "amkisko/public-surface-recon"
 export = "skill"
 
@@ -1033,13 +1039,13 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/security-audit/SKILL.md"
-content_hash = "sha256:ac9634b3f06a053386057123e40efee9c752777bca88ad84c9f7f27acb5d1421"
+content_hash = "sha256:04507d85e04ff526c5293095ae20370c621b9d08154a3fd4aa0a2d0cc4331cc7"
 package = "amkisko/security-audit"
 export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/security-audit/references/hunting.md"
-content_hash = "sha256:e9f9a83da22421127104959e68125d1b7b14e1f20dbb70c08d71fa4e066c30ab"
+content_hash = "sha256:b5c60f0c9f2bd65881512581f35e5c0d1f9d606fef3e3937da70c62a122e47a5"
 package = "amkisko/security-audit"
 export = "skill"
 
