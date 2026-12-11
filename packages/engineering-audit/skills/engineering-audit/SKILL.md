@@ -7,9 +7,9 @@ description: >-
   privacy, performance, observability, security, contract, learned-systems,
   and lineage reviews. Also use after dependency dispositions when a hardening
   episode needs ranked candidates before pressure-benchmarking, or when asked
-  to audit then fix iteratively (audit stays read-only; fixes need a separate
-  fix request). Modes skip when they do not apply. Language- and
-  framework-agnostic.
+  to audit then fix iteratively. Audit passes stay read-only. Start
+  remediation when the person explicitly requests fixes. Skip modes when
+  they do not apply. Language- and framework-agnostic.
   When the system has external services, devices, operators, or physical
   actuators, also run boundary and control mode. For every executable tree,
   also run resource and budget mode and trace and identification mode.
@@ -34,7 +34,9 @@ Pipeline:
 ingress -> app logic -> cache -> database -> queue -> worker -> external API -> egress
 ```
 
-Order findings by danger, then certainty (replicated over theory), then impact, then fix cost. Present the smallest credible fix before structural rewrite. After correctness and security, rank efficiency work as performance budgets, then resource use, then less code (`efficiency-priorities`). Hunt iteratively; lead with replicated findings; still output high-potential theories as inference or `needs_validation`. Remediation after a separate fix request follows working-rules: failing executable check first, then fix. In a hardening episode, write ranked candidates to the live-work note for pressure-benchmarking; do not mutate during the audit run. Separate missing coverage from futile coverage. Indicators are categorizable, measurable, and representable.
+Rank findings by danger, certainty, impact, then fix cost. Record supported findings as each pass closes and continue until the scoped stages and modes are accounted for. Lead with replicated findings and report high-impact hypotheses as inference or `needs_validation`.
+
+When fixes are requested, follow the remediation loop in `engineering-audit.md`: fail the executable check, fix, rerun it, then check affected paths and update the findings. In a hardening episode, write ranked candidates to the live-work note for `pressure-benchmarking`. Use `writing-prose` for prose findings and keep evidence of executable behavior in this audit.
 
 When the system has external services, devices, operators, or physical actuators, also run boundary and control mode: who commands whom, interface deviations, and whether intended, commanded, reported, inferred, and physical state can diverge without an alarm.
 

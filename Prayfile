@@ -47,6 +47,7 @@ tree ".agents/skills" do
   pray "amkisko/agent-run-supervision", path: "packages/agent-run-supervision"
   pray "amkisko/security-audit", path: "packages/security-audit"
   pray "amkisko/pressure-benchmarking", path: "packages/pressure-benchmarking"
+  pray "amkisko/library-framework", path: "packages/library-framework"
 end
 
 pray "amkisko/community-security", path: "packages/community-security", file: "SECURITY.md"
@@ -66,3 +67,4 @@ pray "amkisko/elixir-conventions", path: "packages/elixir-conventions"
 pray "amkisko/kotlin-conventions", path: "packages/kotlin-conventions"
 pray "amkisko/swift-conventions", path: "packages/swift-conventions"
 pray "amkisko/durable-cache", path: "packages/durable-cache"
+pray "amkisko/library-framework", path: "packages/library-framework"

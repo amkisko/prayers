@@ -1,0 +1,45 @@
+Package::Specification.new do |spec|
+  spec.name = "amkisko/library-framework"
+  spec.version = "1.0.0"
+  spec.summary = "Stageable spine for working and publishing public libraries"
+  spec.files = [
+    "README.md",
+    "exports/library-framework.md",
+    "skills/library-framework/SKILL.md",
+    "skills/library-framework/library-framework.md",
+    "skills/library-framework/prayers/layout.md",
+    "skills/library-framework/prayers/quality-assurance.md",
+    "skills/library-framework/prayers/compatibility-matrix.md",
+    "skills/library-framework/prayers/examples-and-e2e.md",
+    "skills/library-framework/prayers/release.md",
+    "skills/library-framework/prayers/security-and-privacy.md",
+    "skills/library-framework/prayers/maintainer-tooling.md",
+    "skills/library-framework/prayers/prayfile-stage.md",
+    "skills/library-framework/templates/prepare-release.md",
+    "skills/library-framework/templates/library-binding.md"
+  ]
+  spec.exports = {
+    "library-framework" => {
+      type: "fragment",
+      path: "exports/library-framework.md",
+      summary: "Stop-gates and stage intent for public library work and publish"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/library-framework",
+      summary: "Layout, quality, matrix, release, privacy, and Prayfile stage procedures"
+    }
+  }
+  spec.related = [
+    "amkisko/planned-release",
+    "amkisko/changelog-update",
+    "amkisko/publish-checks",
+    "amkisko/security",
+    "amkisko/dependency-policy",
+    "amkisko/delivery-budgets",
+    "amkisko/minimal-implementation",
+    "amkisko/ruby-conventions",
+    "amkisko/rust-conventions",
+    "amkisko/docs-conventions"
+  ]
+end

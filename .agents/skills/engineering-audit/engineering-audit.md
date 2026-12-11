@@ -147,6 +147,7 @@ CVE reachability and package lag: `dependency-audit`. Place after refusal: bound
 - Location: file, symbol, endpoint, queue, job, query, worker, or subsystem
 - Why it matters: short, concrete
 - Evidence kind: observed, inference, or artifact-missing
+- Evidence: source trace, observed result, or the missing artifact and confirming check
 - Security verdict: confirmed, needs_validation, or rejected; omit outside security mode
 - Likelihood and impact: separate ratings in security mode; severity never exceeds demonstrated impact
 - Smallest credible fix: minimal change that addresses the issue
@@ -158,11 +159,20 @@ Security findings also follow `security.md`: lower-trust principal and starting 
 
 ## Finding pass
 
-Hunt and validate iteratively. Do not wait for full-tree coverage or a drafted regression guard before recording a finding that already has enough evidence for its verdict. Prefer bounded replication when it can promote a candidate. Replicated findings lead the report and ranking. Theoretical suggestions are less interesting than replicated ones. Still output theories whose potential impact is high or critical: label them inference or `needs_validation`, name blockers and the exact validation plan, and keep them separate from confirmed work. Low-interest theories may be summarized or omitted. A finding may enter the report without a product regression test and without a fully specified regression guard. When a likely remediation guard is already known, name it as a hint; when not, defer the guard rather than withholding the finding. Do not modify the product during the audit run.
+1. Name the revision, scoped stages and modes, and checks available. As each pass closes, record covered areas, findings, and gaps. Record a finding as soon as the evidence supports its disposition. Add a regression check as a remediation hint when known.
+2. Try bounded validation where it can change a finding's ranking or disposition. Update existing findings when evidence changes. Lead with replicated findings and keep high- or critical-impact hypotheses visible as inference or `needs_validation`, with the blocker and exact confirming check.
+3. Continue until each scoped area is reviewed, skipped with a reason, or recorded as blocked. Report the ranked findings, coverage, and gaps. Audit passes leave the product untouched.
 
 ## Remediation after audit
 
-When the person separately requests a fix: before product code changes, add or update an executable check (spec, integration check, or named bench or meter fixture) that fails and reproduces the finding's observed effect or named contract gap. Fix only after that check is red for the claimed cause. If the check cannot be made to fail for that cause, or the environment blocks replication, do not fix; reopen as `needs_validation`, rejected, or blocked with the failed commands and contrary evidence. Prefer policy-refusal or minimum observable asserts for security remediation. Missing-coverage findings use the new failing check as the replication step. Follow working-rules for the rest of the fix and prove loop.
+Start remediation when the person explicitly requests fixes. A single request can authorize both the audit and remediation.
+
+1. For the next ranked, authorized finding, add or update an executable check that fails for the claimed cause before changing behavior. Use a spec, integration check, or named measurement with its budget and fixture. For missing coverage, use the new check to reproduce the reported gap. For security, prefer policy-refusal or minimum observable assertions.
+2. Fix after the check fails for the claimed cause. When replication fails or is blocked, update the finding with the commands and evidence, then continue with independent findings. Keep the affected finding open for validation unless the evidence rejects it.
+3. Rerun the same check, then check affected stages and callers. Record exact commands and observed results. Reopen or rerank findings when the checks expose a remaining failure or a regression.
+4. Finish when the authorized findings have passing checks or a documented disposition, and report any remaining failure, blocker, or coverage gap.
+
+For prose-only changes, use `writing-prose` to verify the text against its source and related instructions. A prose or formatting check cannot verify a claim about executable behavior.
 
 ## Ranking
 

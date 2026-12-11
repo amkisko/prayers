@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.45.0 (2026-12-11)
+
+- Give `amkisko/writing-prose` 3.8.1 a repeatable review procedure for checking meaning, obligations, and uncertainty after edits.
+- In `amkisko/engineering-audit` 2.22.2, track coverage through successive audit passes and rerun the reproducing check and affected paths after each authorized fix.
+- Add `amkisko/library-framework` 1.0.0: stageable spine for public library layout, quality assurance, compatibility matrix, release prepare and deliver, open-source security and privacy, and maintainer tooling; routes load ladders and ceiling ratchet work to `pressure-benchmarking`.
+
 ## 1.44.0 (2026-12-10)
 
 - Expand `amkisko/engineering-audit` 2.22.1 with checks for account recovery, identity protocols, business operations, GraphQL, cloud workloads, release controls, browser extensions, and learned systems.

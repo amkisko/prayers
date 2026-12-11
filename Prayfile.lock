@@ -1,7 +1,7 @@
 prayfile_lock = "1"
 spec = "0.1"
 generated_by = "pray 1.27.0"
-manifest_hash = "sha256:88c1d4ccede5789b392a7d89aff06e510adc6a2d8480874e68b8901cd9e17124"
+manifest_hash = "sha256:c9407d70367c9d21a6c23f55c0efdcae4452cf8528bd5bfbeb3c35d3416b540b"
 
 [[package]]
 name = "amkisko/agent-artifact"
@@ -231,10 +231,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/engineering-audit"
-version = "2.22.1"
+version = "2.22.2"
 path = "./packages/engineering-audit"
-tree_hash = "sha256:2d0b1b70a0e8c51973606640c6a434ecc68257155f9883342022e68249553ae0"
-artifact_hash = "sha256:2d0b1b70a0e8c51973606640c6a434ecc68257155f9883342022e68249553ae0"
+tree_hash = "sha256:60baa9937a3a13068e93f9e8ee76153c474d59779d506250c2bac5cc71c10e6a"
+artifact_hash = "sha256:60baa9937a3a13068e93f9e8ee76153c474d59779d506250c2bac5cc71c10e6a"
 artifact = "path:./packages/engineering-audit"
 exports = ["skill"]
 dependencies = []
@@ -287,6 +287,16 @@ tree_hash = "sha256:68a06722600202421b532dfb05ba3996f52e98f59c3cd80032ab151aadd8
 artifact_hash = "sha256:68a06722600202421b532dfb05ba3996f52e98f59c3cd80032ab151aadd8908e"
 artifact = "path:./packages/kotlin-conventions"
 exports = ["kotlin-conventions"]
+dependencies = []
+
+[[package]]
+name = "amkisko/library-framework"
+version = "1.0.0"
+path = "./packages/library-framework"
+tree_hash = "sha256:73806ae7af32434957b00cdedddac9c177b9d5099e63046b89ec1343906f6643"
+artifact_hash = "sha256:73806ae7af32434957b00cdedddac9c177b9d5099e63046b89ec1343906f6643"
+artifact = "path:./packages/library-framework"
+exports = ["skill"]
 dependencies = []
 
 [[package]]
@@ -451,10 +461,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/writing-prose"
-version = "3.8.0"
+version = "3.8.1"
 path = "./packages/writing-prose"
-tree_hash = "sha256:cc53e78632bc8c32ef5f76cc76f0b068d33105949bda095af10338f313773ec1"
-artifact_hash = "sha256:cc53e78632bc8c32ef5f76cc76f0b068d33105949bda095af10338f313773ec1"
+tree_hash = "sha256:296e428392cfbbbd219a494fac8aa947bf05649c12f254f1babd4fbb7f480631"
+artifact_hash = "sha256:296e428392cfbbbd219a494fac8aa947bf05649c12f254f1babd4fbb7f480631"
 artifact = "path:./packages/writing-prose"
 exports = ["writing-prose"]
 dependencies = []
@@ -519,18 +529,18 @@ silenced = false
 id = "ca94e22d"
 target = "AGENTS.md"
 open_line = 90
-close_line = 112
-ideal_checksum = "sha256:b349ced17702a5c8c332df39055a74585526a59cdb0578569fffff094cecac40"
+close_line = 110
+ideal_checksum = "sha256:c5dd5f939292a087d8530137cc0fde15a634374823940f457ef078b9a7835271"
 package = "amkisko/writing-prose"
 export = "writing-prose"
-source_checksum = "sha256:cc53e78632bc8c32ef5f76cc76f0b068d33105949bda095af10338f313773ec1"
+source_checksum = "sha256:296e428392cfbbbd219a494fac8aa947bf05649c12f254f1babd4fbb7f480631"
 silenced = false
 
 [[managed_span]]
 id = "08c294fb"
 target = "AGENTS.md"
-open_line = 115
-close_line = 124
+open_line = 113
+close_line = 122
 ideal_checksum = "sha256:6f43a75b86be115b917739da56eae68882b2d7075d975a5e351fbdcfa4e0bed6"
 package = "amkisko/rejected-changes"
 export = "rejected-changes"
@@ -540,8 +550,8 @@ silenced = false
 [[managed_span]]
 id = "2543c1cc"
 target = "AGENTS.md"
-open_line = 126
-close_line = 136
+open_line = 124
+close_line = 134
 ideal_checksum = "sha256:77744b69e76c196446274b482e9b7b061843aa90cb749418b3293dd7a7262629"
 package = "amkisko/publish-checks"
 export = "publish-checks"
@@ -551,8 +561,8 @@ silenced = false
 [[managed_span]]
 id = "48e8a6b3"
 target = "AGENTS.md"
-open_line = 138
-close_line = 145
+open_line = 136
+close_line = 143
 ideal_checksum = "sha256:b564fbe61f2bc510a3561de964d1a4fbdb8687ef71b8f625274db35a15332c0e"
 package = "amkisko/collaboration-workflow"
 export = "collaboration-workflow"
@@ -562,8 +572,8 @@ silenced = false
 [[managed_span]]
 id = "3ac5d6ce"
 target = "AGENTS.md"
-open_line = 148
-close_line = 171
+open_line = 146
+close_line = 169
 ideal_checksum = "sha256:a2d91e5747808f3c08d8f21c11741210beb2b14166f7034112c725e1e5f7ce70"
 package = "amkisko/dependency-policy"
 export = "dependency-policy"
@@ -573,8 +583,8 @@ silenced = false
 [[managed_span]]
 id = "b0255184"
 target = "AGENTS.md"
-open_line = 173
-close_line = 182
+open_line = 171
+close_line = 180
 ideal_checksum = "sha256:63272a3be8057030f6fa103aeee075415751f8943a7434c8b53912848a892132"
 package = "amkisko/efficiency-priorities"
 export = "efficiency-priorities"
@@ -739,7 +749,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/SKILL.md"
-content_hash = "sha256:3f10fe90ea55c1b1b80b5c89696c4afdfef0dd09f07b91807855ecba5312b5a0"
+content_hash = "sha256:f0a35a4fa5aef68881ba2d33e36440cb9510ffdc642c4712376daf75ef667b1e"
 package = "amkisko/engineering-audit"
 export = "skill"
 
@@ -775,7 +785,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/engineering-audit.md"
-content_hash = "sha256:18da9ce73bc0618a84b0e5c324807a94dc3c1c1860bcf004f4b092be875e1beb"
+content_hash = "sha256:20edafc3e2973fe2f9b3f6d73459bebabce2dcf75d3ca1040da2fba996b22fa2"
 package = "amkisko/engineering-audit"
 export = "skill"
 
@@ -817,7 +827,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/performance.md"
-content_hash = "sha256:1366e88b4bea4ee0d54001e122269189d00f5565e8a634dc4d6afebe6514140d"
+content_hash = "sha256:4b54d715d26b623ad5f087c16db59d4843115f23942aacfe9b038ed172da5950"
 package = "amkisko/engineering-audit"
 export = "skill"
 
@@ -847,7 +857,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/security.md"
-content_hash = "sha256:82392aae61e03a10ee73f79bd602267c0f46aca0aabf84e06078779371bb257e"
+content_hash = "sha256:86533cc36551197992fd243e40357b1e5f1951c9d49f26b461d460f7ff0f863b"
 package = "amkisko/engineering-audit"
 export = "skill"
 
@@ -873,6 +883,78 @@ export = "skill"
 path = ".agents/skills/infer-conventions/infer-conventions.md"
 content_hash = "sha256:cf7902fb5e95d014bd472e85e7244e0900d00c8afbf89096590e07ab12c08566"
 package = "amkisko/infer-conventions"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/SKILL.md"
+content_hash = "sha256:b6b4322a5d774a0682e27ad15021130628505a239181834e313a0411690bb561"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/library-framework.md"
+content_hash = "sha256:aec390466b4757a1d62813dddd9a31f2e549e6815f4f83846af1aa4bf94b13d6"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/prayers/compatibility-matrix.md"
+content_hash = "sha256:e0570c72701ba789014c2aa4f0e2aef31843426bb08e694454c45e2a9765085a"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/prayers/examples-and-e2e.md"
+content_hash = "sha256:84859de33ab2327d8f3a7d2bfe443939afaa5cd764b2c7f4d0a4292dfe8b6f3e"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/prayers/layout.md"
+content_hash = "sha256:52f8e6f82b3deb3b9bdd8af9cad7e2facabd0b3c5a007187f53e6d052b59e987"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/prayers/maintainer-tooling.md"
+content_hash = "sha256:8cf935d2965b7999eddb2182fa5be91969a6447c925abea5f484df42c05df957"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/prayers/prayfile-stage.md"
+content_hash = "sha256:223147aa8937a13949bb26cb1439ed5a1fbce727c57bc843858bb0de2f22a491"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/prayers/quality-assurance.md"
+content_hash = "sha256:a7e985f9332eb5008273c2014eb935f5ce2f67bc48d223b1d7a75f06258890ca"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/prayers/release.md"
+content_hash = "sha256:08c319ec96c23d8df2712510ff8b2be471df3e9740a827be795a073383cea212"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/prayers/security-and-privacy.md"
+content_hash = "sha256:a7eeed4a3af238b025b9a492d51ba8a962e1953f48a4ecaee168ed0c85cc7339"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/templates/library-binding.md"
+content_hash = "sha256:a0cab76e294d569cc865164bb6fcfd009e442c2138db6358bd11736428727b6e"
+package = "amkisko/library-framework"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/library-framework/templates/prepare-release.md"
+content_hash = "sha256:535f432444a280b99ca23f06f555532e94a8f73cb59ccf2ff880153e83f218d0"
+package = "amkisko/library-framework"
 export = "skill"
 
 [[provisioned]]

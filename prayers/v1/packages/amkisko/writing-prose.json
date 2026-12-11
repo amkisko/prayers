@@ -706,6 +706,63 @@
         "character_count": 3278,
         "token_count": 337
       }
+    },
+    {
+      "version": "3.8.1",
+      "artifact": "v1/artifacts/amkisko/writing-prose/3.8.1/amkisko-writing-prose-3.8.1.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "writing-prose"
+      ],
+      "artifact_hash": "sha256:dbdf228bc89313d536056d02b28e69719b489892dd27daa04c5ca9de05396ce3",
+      "tree_hash": "sha256:296e428392cfbbbd219a494fac8aa947bf05649c12f254f1babd4fbb7f480631",
+      "signer": "local",
+      "published_at": 1796983920,
+      "signature": "sha256:ed2079c1be1f72733285cc252750bab6054490dfdbda4068fdfcaeaa28960d18",
+      "derived_metadata": {
+        "summary": "Plain technical writing checks - Writing, changelog, and signed-comment prose checks",
+        "topics": [
+          "plain",
+          "technical",
+          "writing",
+          "checks",
+          "changelog"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              38,
+              36,
+              39,
+              21,
+              29,
+              26,
+              44,
+              16,
+              29,
+              29,
+              30,
+              15,
+              23,
+              23,
+              34,
+              17
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 4275,
+        "token_count": 449
+      }
     }
   ]
 }

@@ -1,0 +1,66 @@
+{
+  "name": "amkisko/library-framework",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "artifact": "v1/artifacts/amkisko/library-framework/1.0.0/amkisko-library-framework-1.0.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "library-framework",
+        "skill"
+      ],
+      "artifact_hash": "sha256:ba4d37609b25bc2b6f248551128a52977682a45f1b4abb18f1da0bc0877160bc",
+      "tree_hash": "sha256:73806ae7af32434957b00cdedddac9c177b9d5099e63046b89ec1343906f6643",
+      "signer": "local",
+      "published_at": 1796983920,
+      "signature": "sha256:07f3352c5cf7e832e78403990103dbd4e8611bae00e37745d9b61deff099a555",
+      "derived_metadata": {
+        "summary": "Stageable spine for working and publishing public libraries - Stop-gates and stage intent for public library work and publish",
+        "topics": [
+          "stageable",
+          "spine",
+          "working",
+          "publishing",
+          "public"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may affect downstream package distribution",
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              31,
+              17,
+              20,
+              12,
+              43,
+              35,
+              33,
+              56,
+              21,
+              39,
+              48,
+              26,
+              62,
+              33,
+              22,
+              14
+            ]
+          }
+        ],
+        "file_count": 14,
+        "character_count": 26464,
+        "token_count": 512
+      }
+    }
+  ]
+}

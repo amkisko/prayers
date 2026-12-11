@@ -157,7 +157,7 @@ Order by exploitability, blast radius, privilege gained, data sensitivity, certa
 
 ## Remediation after audit
 
-When the person separately requests a fix for a security finding, follow the remediation gate in `engineering-audit.md`: reproduce with a failing executable check (prefer policy-refusal or minimum observable asserts), then fix only if that check is red for the claimed cause. If replication fails or is blocked, do not fix.
+For explicitly requested security fixes, follow the remediation gate in `engineering-audit.md`. Prefer policy-refusal or minimum observable assertions in the failing executable check.
 
 ## Skip
 
