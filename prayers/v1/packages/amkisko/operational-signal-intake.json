@@ -177,6 +177,65 @@
         "character_count": 15112,
         "token_count": 512
       }
+    },
+    {
+      "version": "1.0.3",
+      "artifact": "v1/artifacts/amkisko/operational-signal-intake/1.0.3/amkisko-operational-signal-intake-1.0.3.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "artifact_hash": "sha256:424ec46f4b4aee21f96ea1c045d45866c7965e7852d9d92d0e8fa946194ca18b",
+      "tree_hash": "sha256:e6c2abb9d53289a36217eb5eb767c00f9aa63a30f23472ecd4405c16e128db13",
+      "signer": "local",
+      "published_at": 1797340094,
+      "signature": "sha256:2b502e36dba041c100b1bf5c67a5902f1170f0068b48de506c637247396932a9",
+      "derived_metadata": {
+        "summary": "Provider-neutral intake for live service, reliability, security, and user-impact signals - Operational signal intake skill",
+        "topics": [
+          "provider",
+          "neutral",
+          "intake",
+          "live",
+          "service"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              43,
+              31,
+              32,
+              22,
+              37,
+              31,
+              42,
+              33,
+              27,
+              30,
+              32,
+              10,
+              29,
+              32,
+              44,
+              37
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 15368,
+        "token_count": 512
+      }
     }
   ]
 }

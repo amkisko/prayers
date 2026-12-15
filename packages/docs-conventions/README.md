@@ -56,9 +56,7 @@ For an existing installation, use a constraint that allows 3.9.0 and run `pray u
 
 Blank skeletons live under `templates/note/` in this package (and under `usr/templates/note/` after apply). Optional lines near the title:
 
-- plans: `Design-only. Not committed work.`
 - reviews: `Scope:`
-- changelogs: `Intent:`
 - meetings: `Date:`
 
 Shared heading order:
@@ -94,8 +92,6 @@ Take the operator name from the session display name or that person's confirmati
 List other humans who decided or reported in the episode when known. Do not list every person who touched related code. Problem / Fix and similar ticket outlines do not replace the five headings; map that content into Decisions and Effects.
 
 Omit other empty sections (not Participants). Git history is the edit log. Add an explicit note only when a later pass changes meaning.
-
-Prefer `Intent:` near the title on changelog notes. A standalone `## Intent` heading is legacy-compatible when Decisions and Effects are absent, but new notes keep the five findable headings.
 
 ## Template: issue investigations
 

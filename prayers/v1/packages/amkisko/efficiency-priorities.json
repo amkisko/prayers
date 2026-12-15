@@ -59,6 +59,65 @@
         "character_count": 997,
         "token_count": 113
       }
+    },
+    {
+      "version": "1.1.0",
+      "artifact": "v1/artifacts/amkisko/efficiency-priorities/1.1.0/amkisko-efficiency-priorities-1.1.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "efficiency-priorities"
+      ],
+      "artifact_hash": "sha256:12d602539322b80597579e0760299a5455e7b2c8ce7c2244cadc4b9ffbe6bd92",
+      "tree_hash": "sha256:3ac834964acd74cdb4a1977a94ccb4e9710ab796d3217ebc0fdf289236c87f41",
+      "signer": "local",
+      "published_at": 1797340094,
+      "signature": "sha256:96eb40101bdc534ab7283e05e4bfe5cda06f0bf09c889f04e1ab0817f68b41d5",
+      "derived_metadata": {
+        "summary": "Authoring efficiency order: performance, resources, then less code - Performance then resources then less code",
+        "topics": [
+          "authoring",
+          "efficiency",
+          "order",
+          "performance",
+          "resources"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              10,
+              7,
+              10,
+              6,
+              1,
+              7,
+              9,
+              7,
+              7,
+              16,
+              10,
+              5,
+              10,
+              7,
+              14,
+              2
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 1138,
+        "token_count": 128
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 # amkisko/durable-cache
 
-Correctness of cached and rebuildable derived state across process, shared-store, materialized, computation, and HTTP layers.
+Correctness of cached and rebuildable derived state in client query caches, process and shared stores, materialized views, computation caches, and HTTP response caches.
 
 Exports:
 

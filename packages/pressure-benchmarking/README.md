@@ -6,4 +6,9 @@ Tree this skill under `.agents/skills`. Do not compose it into `AGENTS.md`.
 
 Measurement commands, ceiling files, and harness parsers stay in the consumer repository. This package owns the procedure and report contract.
 
-Related: `amkisko/delivery-budgets` (continuous ship-path absolute size and timing gates), `amkisko/dependency-policy` upgrade resource compare (one-change base/head deltas) and upgrade impact fitness reassessment (when load shows a dependency miss), `amkisko/engineering-audit` resource and budget mode (utilization audit and prioritized candidates for the loop).
+## Related
+
+- `amkisko/efficiency-priorities` defines the order for choosing and accepting optimizations.
+- `amkisko/delivery-budgets` owns continuous size and timing gates for shipped artifacts.
+- `amkisko/dependency-policy` covers before-and-after measurements for dependency changes and reassessment when measurements show a dependency fails to meet requirements.
+- `amkisko/engineering-audit` provides resource and budget review and ranked candidates for the loop.

@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 1.46.0 (2026-12-15)
+
+- Teach `amkisko/efficiency-priorities` 1.1.0 to read the four-step shorthand with resource use ahead of code reduction.
+- Give `amkisko/pressure-benchmarking` 1.3.0 the same order for choosing and accepting optimizations. Preserve correctness, security, and required tests before considering benchmark gains.
+- Publish `amkisko/docs-conventions` 3.9.1: drop design-only framing from plan note skeletons and `Intent:` from changelog skeletons; keep optional `Scope:` and `Date:` near the title.
+- Add application reliability mode to `amkisko/engineering-audit` 2.23.0. Check whether an open screen updates, retains work, and continues receiving changes after a connection returns. Use the same procedure for other interruptions within the requested flow.
+- Give `amkisko/durable-cache` 2.1.0 the general client query cache checks. Use `amkisko/api-contract-migration` 1.1.0 to compare cache behavior across the old and new API paths.
+- Route reports of stale or stalled flows after reconnect, resume, or restart from `amkisko/operational-signal-intake` 1.0.3 to application reliability mode.
+
 ## 1.45.0 (2026-12-11)
 
 - Give `amkisko/writing-prose` 3.8.1 a repeatable review procedure for checking meaning, obligations, and uncertainty after edits.

@@ -21,7 +21,7 @@ For review-only requests, inspect and report without changing code or external s
 name surfaces -> freeze observable equivalence -> implement one slice -> measure separate planes -> migrate consumers -> retire old path
 ```
 
-Read `references/client-query-cache.md` only when a client query cache or normalized entity store is part of the proposed behavior. Read `references/flexible-query-endpoint.md` only when callers can submit field selections, nested queries, aliases, fragments, batches, or multiple operations.
+Read `references/client-query-cache.md` when either path uses a client query cache or a normalized entity store. Read `references/flexible-query-endpoint.md` only when callers can submit field selections, nested queries, aliases, fragments, batches, or multiple operations.
 
 ## Establish the migration contract
 

@@ -2,10 +2,10 @@
 name: durable-cache
 description: >-
   Design, change, or diagnose caches and rebuildable derived state. Use for
-  process, shared-store, persistent, materialized, computation, build, and
-  shared HTTP response caches; invalidation, consistency, rebuilds, or cache
-  stampedes. Do not use for ordinary database persistence with no reusable
-  derived state.
+  client query caches, normalized entity stores, process and shared stores,
+  persistent caches, materialized views, computation and build caches, and
+  shared HTTP response caches. Covers invalidation, consistency, rebuilds,
+  and cache stampedes. Ordinary database persistence is outside scope.
 ---
 
 # Durable cache
@@ -19,6 +19,8 @@ inventory state -> classify retention -> bind identity -> choose consistency -> 
 ```
 
 Read `references/cache-kinds.md` when choosing whether a store is a soft cache, persistent cache, materialized view, computation cache, or durable serving store. Read `references/http-response-cache.md` when a browser, proxy, gateway, or CDN may reuse an HTTP response.
+
+Read `references/client-query-cache.md` when a client reuses query results or normalized entities.
 
 ## Establish the contract
 

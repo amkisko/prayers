@@ -48,7 +48,8 @@ Do not query every available source. Stop when the requested decision is support
 - Use `engineering-audit` performance and resource-and-budget modes for latency, throughput, utilization, exhaustion, and capacity ceilings.
 - Use `engineering-audit` observability mode for telemetry design, alert quality, correlation coverage, and whether failures are findable.
 - Use `engineering-audit` privacy and trace-and-identification modes when signals may contain personal data, identifiers, or undisclosed emissions.
-- Use `engineering-audit` product-surface mode and `keep-the-work` when a refusal, timeout, reconnect, or failure affects a person's task or in-progress work.
+- Use `engineering-audit` application reliability mode when a flow stays stale, stalls, or loses work after reconnect, resume, or restart. If the mode is unavailable, keep the intake result and name the recovery check that remains.
+- Use `engineering-audit` product-surface mode to review how a person experiences a refusal, timeout, or interrupted task. Use `keep-the-work` to review retention of input and place.
 - Use `engineering-audit` contract mode when status, error shape, retry semantics, or an external protocol is part of the failure.
 - Use `claims-audit` for material assertions about external product behavior, advisories, research, counts, dates, or causal claims.
 

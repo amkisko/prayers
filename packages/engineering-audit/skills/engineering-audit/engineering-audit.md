@@ -1,8 +1,12 @@
 # Engineering audit (pipeline + evidence)
 
-Use when asked for an engineering audit, systems review, hot-path analysis, Big-O review, pipeline-style inspection, resource and budget review, trace and identification review, or a product-health pass (presentation, privacy, performance, observability, security, contracts, learned systems).
+Use when asked for an engineering audit, systems review, hot-path analysis, Big-O review, pipeline-style inspection, resource and budget review, trace and identification review, or a product-health pass (presentation, application reliability, privacy, performance, observability, security, contracts, learned systems).
 
-When the system talks to external services, devices, operators, or physical actuators, also run boundary and control mode below. For every tree that can execute, also run resource and budget mode and trace and identification mode. Skip those two only when the tree never becomes executed bytes, and state that reason.
+## Scope
+
+For a focused application-reliability request, scope the audit to the named flow and interruption. Use the stage checks and modes needed to establish the outcome. Apply boundary and control checks at the interrupted interface when applicable. Check resource budgets or trace and identification when the request, recovery contract, or evidence calls for them. Record the scope so the report describes the flow actually reviewed.
+
+For all other engineering audits, run boundary and control mode when the system talks to external services, devices, operators, or physical actuators. Run resource and budget mode and trace and identification mode for each executable tree. Record when a mode's prerequisite is absent.
 
 Optional modes below skip when the product has no matching surface. Skip and state the reason. Do not name frameworks, catalogues, or vendor tools in findings unless the audience is engineering and the tree already depends on them.
 
@@ -119,17 +123,18 @@ Related: `io-simulation` injects those interface faults in a plant; `finite-stat
 
 ## Resource and budget mode
 
-Run this mode for every audited tree that can execute. Skip only when the tree never becomes executed bytes, and state that reason. Keep the same finding fields. Procedure in `resource-and-budget.md` in this skill directory.
+Apply the scope rules above. Keep the same finding fields. Read `resource-and-budget.md`.
 
 ## Trace and identification mode
 
-Run this mode for every audited tree that can execute. Skip only when the tree never becomes executed bytes, and state that reason. Keep the same finding fields. Procedure in `trace-and-identification.md` in this skill directory. Quantity of traces stays in resource and budget; this mode asks who those emissions identify.
+Apply the scope rules above. Keep the same finding fields. Read `trace-and-identification.md` to identify who the emissions describe. Evaluate trace volume in resource and budget mode.
 
 ## Optional product modes
 
 Skip any mode that does not apply and state that reason. Procedure in the named file in this skill directory. Keep the same finding fields unless that file adds optional extras.
 
 - Product surface (`product-surface.md`): run when person-facing presentation; skip for library or service with no presentation
+- Application reliability (`application-reliability.md`): run when an in-scope flow has to recover after a connectivity, dependency, or lifecycle interruption
 - Privacy and data-flow (`privacy.md`): run when collects, stores, sends, or logs data about a person; skip when never holds that data
 - Performance (`performance.md`): run when serving latency, payload size, or perceived delay in scope; skip for specification or data file only
 - Observability (`observability.md`): run when service, worker, or long-lived process; skip for library with no runtime of its own
@@ -204,10 +209,7 @@ Stylistic trivia unless it harms correctness, operability, maintainability, or a
 ## Checklist before finishing
 
 - findings mapped to pipeline stages where relevant;
-- boundary mode run when external services, devices, operators, or actuators exist, or explicitly skipped with reason;
-- resource mode run for an executable tree, or skipped with reason when the tree never executes;
-- trace and identification mode run for an executable tree, or skipped with reason when the tree never executes;
-- each optional product mode run or skipped with reason;
+- boundary and control, resource and budget, trace and identification, and optional modes accounted for under the scope rules above;
 - indicators categorizable, measurable, and representable; unmeasured claims name the next check;
 - cheaper, smaller, or greener claims labeled with the bench or marked inference; mixed compressed versus uncompressed numbers called out; energy or a stated proxy named;
 - identity claims labeled with the bench (HAR, disk, logs, SDK init) or marked inference;

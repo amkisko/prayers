@@ -4,13 +4,13 @@
     {
       "version": "1.0.0",
       "artifact": "v1/artifacts/amkisko/durable-cache/1.0.0/amkisko-durable-cache-1.0.0.praypkg",
-      "artifact_hash": "sha256:20b3544e343cd2dfbe45eaae018d820be67ad90c219d484834bb0f83c84187db",
-      "tree_hash": "sha256:a95a76dadbc6cf3ec52a3c808e1c18d366f4791bd5afa31937fffc46d3ce9e05",
       "yanked": false,
       "targets": [],
       "exports": [
         "durable-cache"
       ],
+      "artifact_hash": "sha256:20b3544e343cd2dfbe45eaae018d820be67ad90c219d484834bb0f83c84187db",
+      "tree_hash": "sha256:a95a76dadbc6cf3ec52a3c808e1c18d366f4791bd5afa31937fffc46d3ce9e05",
       "signer": "amkisko",
       "published_at": 1789972177,
       "signature": "sha256:e12e36a679fcbaf8aa4770e064e39e47fc5a8cf7ac1fca3fe73bb2502a6ec9ce",
@@ -63,13 +63,13 @@
     {
       "version": "1.0.1",
       "artifact": "v1/artifacts/amkisko/durable-cache/1.0.1/amkisko-durable-cache-1.0.1.praypkg",
-      "artifact_hash": "sha256:073d844aa1723d0d69a3b8eff3a0509219fbc920a2f1519eeeadeee02d9d14cb",
-      "tree_hash": "sha256:f1516f16ab868be1a0c97632008b28ca8fe9478bd884beac72505775c792f7b4",
       "yanked": false,
       "targets": [],
       "exports": [
         "durable-cache"
       ],
+      "artifact_hash": "sha256:073d844aa1723d0d69a3b8eff3a0509219fbc920a2f1519eeeadeee02d9d14cb",
+      "tree_hash": "sha256:f1516f16ab868be1a0c97632008b28ca8fe9478bd884beac72505775c792f7b4",
       "signer": "amkisko",
       "published_at": 1791444170,
       "signature": "sha256:c2bdfe68cba71b30cf547008f6dbb25af0f7ec08e89e2dd46f5f9bafb0707038",
@@ -133,6 +133,66 @@
       "signer": "local",
       "published_at": 1792651345,
       "signature": "sha256:e20d7e01f5975c6f3771637628b7de9afd245cebbdbd3345c440613fe3bc1ee0"
+    },
+    {
+      "version": "2.1.0",
+      "artifact": "v1/artifacts/amkisko/durable-cache/2.1.0/amkisko-durable-cache-2.1.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "durable-cache",
+        "skill"
+      ],
+      "artifact_hash": "sha256:ef92c76a14680669ec6b40969a955bd64d6c1c6fdaccab2260e4fb11cb5a1887",
+      "tree_hash": "sha256:b58b15150ccd47a0b98f482b19a73a5c23b4b7f8608a902615d8b19f66c17ea5",
+      "signer": "local",
+      "published_at": 1797340094,
+      "signature": "sha256:8b6df8fa4ceaf07514788fa2bd716279e94feadfed63cc6ff007f5f0fd42053f",
+      "derived_metadata": {
+        "summary": "Cache and rebuildable derived state versus durable truth - Truth, reusable identity, freshness, rebuild, invalidation, and budgets",
+        "topics": [
+          "cache",
+          "rebuildable",
+          "derived",
+          "state",
+          "versus"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              28,
+              12,
+              29,
+              41,
+              37,
+              36,
+              36,
+              29,
+              38,
+              27,
+              23,
+              26,
+              42,
+              25,
+              53,
+              30
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 19417,
+        "token_count": 512
+      }
     }
   ]
 }

@@ -4,13 +4,13 @@
     {
       "version": "1.0.0",
       "artifact": "v1/artifacts/amkisko/api-contract-migration/1.0.0/amkisko-api-contract-migration-1.0.0.praypkg",
-      "artifact_hash": "sha256:8077d99dd6d735a532898350aa2ccc6640832ed12d2d1cd31234331a03700163",
-      "tree_hash": "sha256:d422cd6657bd88282d472435af1d83fd8c3a6b8eb534627e6b2e15a703382dfb",
       "yanked": false,
       "targets": [],
       "exports": [
         "skill"
       ],
+      "artifact_hash": "sha256:8077d99dd6d735a532898350aa2ccc6640832ed12d2d1cd31234331a03700163",
+      "tree_hash": "sha256:d422cd6657bd88282d472435af1d83fd8c3a6b8eb534627e6b2e15a703382dfb",
       "signer": "amkisko",
       "published_at": 1793613539,
       "signature": "sha256:985c0e3880a130003c1bb273eba68b2ee414dc7beab13d763cd39d5986c407e6",
@@ -57,6 +57,65 @@
         ],
         "file_count": 4,
         "character_count": 13418,
+        "token_count": 512
+      }
+    },
+    {
+      "version": "1.1.0",
+      "artifact": "v1/artifacts/amkisko/api-contract-migration/1.1.0/amkisko-api-contract-migration-1.1.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "artifact_hash": "sha256:c7766bfdbb3e3ae4a5a2a9b6a17afd87e6945ebc0f752595034c098b63b13893",
+      "tree_hash": "sha256:8ecb4f64fbd81e8e8a8c28c4150c125ee604d07ccab7e3e05c8c663d4486c2be",
+      "signer": "local",
+      "published_at": 1797340094,
+      "signature": "sha256:93196995f2a0e124f483270cec34db5421cb786bfa85e5d18a8177b9fe7154c0",
+      "derived_metadata": {
+        "summary": "Evidence-led API contract migration and separated performance planes - Migrate an API contract with equivalence, bounded rollout, and comparable measurements",
+        "topics": [
+          "evidence",
+          "contract",
+          "migration",
+          "separated",
+          "performance"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              42,
+              26,
+              32,
+              22,
+              36,
+              28,
+              29,
+              27,
+              33,
+              45,
+              31,
+              28,
+              42,
+              24,
+              39,
+              28
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 12308,
         "token_count": 512
       }
     }

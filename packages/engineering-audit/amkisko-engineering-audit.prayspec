@@ -1,7 +1,7 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/engineering-audit"
-  spec.version = "2.22.2"
-  spec.summary = "Language-agnostic pipeline engineering audit with optional product-surface, privacy, performance, observability, security, contract, learned-systems, and lineage modes"
+  spec.version = "2.23.0"
+  spec.summary = "Engineering audit for application reliability, pipeline risks, and product behavior"
   spec.files = [
     "README.md",
     "skills/engineering-audit/SKILL.md",
@@ -9,6 +9,7 @@ Package::Specification.new do |spec|
     "skills/engineering-audit/resource-and-budget.md",
     "skills/engineering-audit/trace-and-identification.md",
     "skills/engineering-audit/product-surface.md",
+    "skills/engineering-audit/application-reliability.md",
     "skills/engineering-audit/privacy.md",
     "skills/engineering-audit/performance.md",
     "skills/engineering-audit/observability.md",
@@ -30,7 +31,7 @@ Package::Specification.new do |spec|
     "skill" => {
       type: "folder",
       path: "skills/engineering-audit",
-      summary: "Engineering audit skill: pipeline core plus skippable product modes; no named framework required"
+      summary: "Engineering audit with pipeline checks and application reliability, product, and security modes"
     }
   }
   spec.related = [
@@ -40,6 +41,7 @@ Package::Specification.new do |spec|
     "amkisko/agent-run-supervision",
     "amkisko/delivery-budgets",
     "amkisko/dependency-policy",
+    "amkisko/durable-cache",
     "amkisko/efficiency-priorities",
     "amkisko/keep-the-work",
     "amkisko/minimal-implementation",

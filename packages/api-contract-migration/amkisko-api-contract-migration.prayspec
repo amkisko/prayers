@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/api-contract-migration"
-  spec.version = "1.0.0"
+  spec.version = "1.1.0"
   spec.summary = "Evidence-led API contract migration and separated performance planes"
   spec.files = [
     "README.md",

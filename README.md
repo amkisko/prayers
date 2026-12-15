@@ -54,7 +54,7 @@ source "amkisko", git: "https://github.com/amkisko/prayers.git"
 compose "AGENTS.md" do
   pray ".agents/project.md"
   pray "amkisko/working-rules", "~> 2.8"
-  pray "amkisko/efficiency-priorities", "~> 1.0"
+  pray "amkisko/efficiency-priorities", "~> 1.1"
   pray "amkisko/security", "~> 1.5"
   pray "amkisko/docs-conventions", "~> 3.9"
   pray "amkisko/dependency-issues", "~> 3.2"
@@ -62,7 +62,7 @@ compose "AGENTS.md" do
   pray "amkisko/ruby-conventions", "~> 1.5"
   pray "amkisko/minimal-implementation", "~> 1.7"
   pray "amkisko/finite-state-machines", "~> 1.3"
-  pray "amkisko/durable-cache", "~> 2.0"
+  pray "amkisko/durable-cache", "~> 2.1"
   pray "amkisko/branch-naming", "~> 1.0"
   pray "amkisko/planned-release", "~> 1.2"
   pray "amkisko/preferred-stack", "~> 1.7"
@@ -84,11 +84,11 @@ end
 
 tree ".agents/skills" do
   pray "amkisko/dependency-policy", "~> 4.4"
-  pray "amkisko/durable-cache", "~> 2.0"
+  pray "amkisko/durable-cache", "~> 2.1"
   pray "amkisko/preferred-stack", "~> 1.7"
   pray "amkisko/planned-release", "~> 1.2"
-  pray "amkisko/engineering-audit", "~> 2.22"
-  pray "amkisko/api-contract-migration", "~> 1.0"
+  pray "amkisko/engineering-audit", "~> 2.23"
+  pray "amkisko/api-contract-migration", "~> 1.1"
   pray "amkisko/operational-signal-intake", "~> 1.0"
   pray "amkisko/changelog-update", "~> 3.0"
   pray "amkisko/claims-audit", "~> 1.1"
@@ -103,7 +103,7 @@ tree ".agents/skills" do
   pray "amkisko/derivation-audit", "~> 1.0"
   pray "amkisko/agent-run-supervision", "~> 1.2"
   pray "amkisko/security-audit", "~> 0.1"
-  pray "amkisko/pressure-benchmarking", "~> 1.2"
+  pray "amkisko/pressure-benchmarking", "~> 1.3"
 end
 
 pray "amkisko/community-security", "~> 1.2", file: "SECURITY.md"
@@ -180,7 +180,7 @@ make check-artifacts
 | `amkisko/library-framework` | fragment + skill | Stageable spine for public library work and publish; quality assurance plus route to pressure-benchmarking |
 | `amkisko/collaboration-workflow` | fragment | Durable context, discovered improvements, and agent traces |
 | `amkisko/getting-started` | fragment | How to install pray and wire a consumer |
-| `amkisko/engineering-audit` | skill | Language-agnostic pipeline audit with skippable product modes |
+| `amkisko/engineering-audit` | skill | Pipeline and product audit with application reliability checks for reconnect and resume |
 | `amkisko/api-contract-migration` | skill | Evidence-led API contract migration with separated measurement planes |
 | `amkisko/operational-signal-intake` | skill | Provider-neutral intake for live service, reliability, security, and user-impact evidence |
 | `amkisko/changelog-update` | skill | Changelog layering and house style |

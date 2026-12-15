@@ -1,6 +1,8 @@
 # amkisko/engineering-audit
 
-Language- and framework-agnostic pipeline engineering audit. Boundary and control when the system talks to external services, devices, operators, or physical actuators. Place-after-refusal when the product has a place the person can return to. Resource, budget, and trace-and-identification for every executable tree. Optional modes for product surface, privacy, performance, observability, security review, contracts, learned systems, and lineage; skip any mode that does not apply. Security companions cover HTTP and identity, client, native, supply-chain and release, cloud deployment, protocols and messaging, availability abuse, data isolation, and local application boundaries.
+General engineering audits combine pipeline checks with the applicable product modes. Executable trees require resource and budget and trace and identification checks. Systems that interact with external services, devices, operators, or actuators also require boundary and control checks. Security companions cover HTTP and identity, client, native, supply-chain and release, cloud deployment, protocols and messaging, availability abuse, data isolation, and local application boundaries.
+
+Application reliability mode checks whether a flow resumes after connectivity or lifecycle interruptions, preserves work, and shows the state the product promises. It covers a focused reconnect or resume investigation as well as a wider audit.
 
 Learned-systems mode separates selectors available before inference from instructions loaded after selection, then traces authorization, bounded action, failure, and observable completion.
 
