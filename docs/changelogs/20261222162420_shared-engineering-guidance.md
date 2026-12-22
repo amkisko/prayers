@@ -22,4 +22,4 @@ Keep the failure, ownership and test rules in the existing fragments. Install th
 ## Source
 
 - [Decisions and scope](../issues/20261222162420_shared-engineering-guidance.md)
-- [Unreleased changes](../../CHANGELOG.md#unreleased)
+- [Distribution release 1.47.0](20261222164033_prayers-1-47-0.md)

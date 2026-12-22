@@ -2,10 +2,16 @@
 
 ## Unreleased
 
+## 1.47.0 (2026-12-22)
+
 - Trace failures to their cause and preserve the original scenario in `working-rules` 2.9.0. Apply the same test requirements to changes of any size in `minimal-implementation` 1.8.0.
-- Check all remaining uses before removing a direct dependency in the same change with `dependency-policy` 4.5.0. Use `expected` for the routine maintenance classification.
+- Check runtime, build, test and configuration uses before removing a direct dependency in `dependency-policy` 4.5.0. Update maintenance reports to use `expected` in place of `healthy`.
 - Describe computers and simulations through operations and observations in `writing-prose` 3.9.0. Distinguish simulated, transmitted and displayed values in `io-simulation` 1.2.0.
-- Transfer work between local working copies with the project's version control tools. The optional `worktree-handoff` 1.1.0 skill includes Git and Mercurial examples.
+- Transfer work between local working copies with the project's version control tools. Use `collaboration-workflow` 2.6.0 with the optional `worktree-handoff` 1.1.0 skill for Git, Mercurial and other systems.
+- Distinguish missing telemetry from evidence of normal operation in `operational-signal-intake` 1.0.4. Check controller conflicts in `engineering-audit` 2.23.1 and protocol support in `durable-cache` 2.1.1.
+- Clarify accessible controls and recovery after a failed action in `preferred-stack` 1.7.2 and `keep-the-work` 1.4.1. Use observable operations in RFC names with `rfc-process` 1.2.2.
+- Clarify how to check existing project conventions in `infer-conventions` 1.0.2 and when to enable the library workflow in `library-framework` 1.0.1. Distinguish completed run reviews in `ci-review` 1.1.2 from continuous checks in `delivery-budgets` 1.0.3.
+- Start with a smaller consumer configuration in the README and add optional packages for the tasks each project needs.
 
 ## 1.46.0 (2026-12-15)
 
