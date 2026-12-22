@@ -1,3 +1,3 @@
 # amkisko/io-simulation
 
-Control UI for simulated external IO, including injectable plant faults.
+Simulate device or service IO over the production protocol. Let operators set inputs and inject faults while observing the product.

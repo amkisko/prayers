@@ -16,7 +16,7 @@ description: >-
 
 # Engineering audit
 
-Use when asked for an engineering audit, systems review, hot-path analysis, Big-O review, pipeline-style inspection, resource and budget review, trace and identification review, a product-health pass, or ranked candidates after dependency dispositions in a hardening episode (before pressure-benchmarking).
+Use when asked for an engineering audit, systems review, hot-path analysis, Big-O review, pipeline-style inspection, resource and budget review, trace and identification review, a product review, or ranked candidates after dependency dispositions in a hardening episode (before pressure-benchmarking).
 
 Read `engineering-audit.md` in this skill directory for scope, stage checks, mode selection, finding format, and ranking. For a request about recovery from an interruption, also read `application-reliability.md` and follow the focused scope in the core.
 

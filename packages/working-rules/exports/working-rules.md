@@ -1,19 +1,16 @@
-- when fixing or refactoring code (or audit remediation after a fix request), add or update tests first to expose the current bug/regression path (or missing contract), then implement the fix, then run focused and broader checks, and do not ship behavior changes without proving before/after via specs;
-- test only executable logic and user-facing behavior; tests should affect coverage metrics;
-- avoid tests that only assert implementation details; avoid file/page content/ordering/regex assertions; avoid duplicating tests;
-- user interface texts should never mention implementation technical details;
-- prefer files around <=150 LOC when cohesion allows; split only when it improves ownership, readability, and reviewability;
-- do not use abbreviations or short names unless they are very common;
-- avoid explanatory comments, but allow intent comments for non-obvious constraints, invariants, concurrency edges, or external contract requirements;
-- readability, structure, and clarity are product qualities;
-- pull request description answers what problem is solved, why it matters, how the solution works, and relevant context; non-trivial changes include reproduction steps or a changelog entry with intent;
-- pull request checklist: changelog entry with intent or reproduction steps when relevant, test coverage, and quality checks done;
-- follow docs-conventions for docs timestamp-tree filenames and layout;
-- report completed actions only with observed evidence; validation output must list exact commands run and observed results;
-- ignore style-only dust unless it harms correctness, operability, maintainability, or auditability under realistic load;
-- sibling files and executable checks beat shared defaults; mixed styles stay a split until a path boundary explains both;
-- fix the cause of a race, not a retry around it; prefer positive names; compute at write when a read cannot paginate; do not change production design only so tests can reach it;
-- if process state and local cache files are both cleared, name what must be rebuilt and from which durable source;
-- side effects read committed state from a cursor; they are not steps of the write;
-- on a store or network hot path, name the expensive unit and keep a before-and-after budget;
-- after changing a published number, identifier, or contract field, search dependents and mark them stale or update them; when a published identifier shape changes, search path helpers that pass a string id, not only those that pass a record.
+- Trace the affected path through callers, implementation, tests and contract documentation before changing code.
+- Identify the cause before proposing a fix. Preserve the failing scenario. Do not weaken tests, fixtures or coverage requirements to hide a failure.
+- Before a fix or refactor, prove the failure or current contract with a test. Prefer extending a representative test when coverage is missing. Add a new case if needed. Rerun the same test after the change, then run focused and broader checks. Require before-and-after evidence for behavior changes.
+- Test executable logic and user-visible behavior. Tests should contribute to coverage. Avoid duplicate tests and implementation details. Check file or page content and ordering only when the output itself is the contract.
+- Keep implementation details out of UI text. Use clear, positive names and only common abbreviations.
+- Prefer files of about 150 lines or fewer when cohesive. Split only to clarify responsibilities or simplify reading and review.
+- Use comments for non-obvious intent, constraints, invariants, concurrency or external contracts.
+- In pull requests, explain the problem, impact, approach, context, test coverage and checks. For non-trivial changes, include reproduction steps or a changelog entry with intent.
+- Follow `docs-conventions` for timestamped records. Report completed actions only from observed evidence. List exact validation commands and results.
+- Ignore style differences unless they affect correctness, operation, maintenance or auditability under realistic load.
+- Prefer sibling files and executable checks over shared defaults. Preserve mixed conventions until a path boundary explains them.
+- Fix the cause of a race. A retry can conceal it. Do not change production design solely for test access.
+- If process state and local caches are cleared, name what to rebuild and from which durable source.
+- Run side effects from a cursor over committed state, outside the write. Compute at write time when a read cannot paginate.
+- On a storage or network hot path, name the expensive operation and compare costs against the budget before and after.
+- When a published number, identifier or contract field changes, update dependents or mark them stale. For identifier shape changes, check path helpers that take a string ID as well as a record.

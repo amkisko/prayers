@@ -21,7 +21,7 @@ Use this package for public library layout, quality checks, and releases.
 
 Prefer `group :library` so the package provisions only when `PRAY_ENV=library` or `--env library` is set. Resolution still locks the package. Without an environment, ungrouped packages render and grouped ones do not.
 
-Keep the package ungrouped (always on) only when maintainers and agents use this spine routinely. Drop it from application trees that never publish a language package.
+Keep the package ungrouped (always on) only when maintainers and agents use this workflow routinely. Drop it from application trees that never publish a language package.
 
 Read `prayers/prayfile-stage.md` for the dual-declare pattern.
 

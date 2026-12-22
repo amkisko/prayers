@@ -8,7 +8,7 @@ Keep examples and end-to-end proof outside the shipped artifact unless the produ
 
 ## Procedure
 
-1. Prefer `examples/` for runnable demos and config skeletons. Exclude them from the package manifest file list by default.
+1. Prefer `examples/` for runnable demos and config templates. Exclude them from the package manifest file list by default.
 2. Keep unit fixtures under the test tree. Do not confuse fixtures with publishable examples.
 3. For host-framework integration, use a dedicated dummy or harness app under the test tree when that is the house pattern.
 4. Gate expensive integration suites behind an environment flag so default `make test` stays fast.

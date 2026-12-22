@@ -27,4 +27,4 @@ Make quality assurance entrypoints stable for humans and CI: lint, types, tests,
 
 ## Related
 
-`delivery-budgets` owns continuous size and build-timing ceilings. `pressure-benchmarking` owns calibrate, load-ladder, ceiling-ratchet, and pressure-cooker optimize/prove episodes. `dependency-policy` owns when to run a full dependency audit. `ci-review` owns retrospective CI health review. `engineering-audit` owns resource and budget review when utilization claims need ranked candidates.
+`delivery-budgets` owns continuous size and build-timing ceilings. `pressure-benchmarking` owns calibrate, load-ladder, ceiling-ratchet, and pressure-cooker optimize/prove episodes. `dependency-policy` owns when to run a full dependency audit. `ci-review` owns reviews of completed CI runs. `engineering-audit` owns resource and budget review when utilization claims need ranked candidates.

@@ -1,0 +1,123 @@
+{
+  "name": "amkisko/worktree-handoff",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "artifact": "v1/artifacts/amkisko/worktree-handoff/1.0.0/amkisko-worktree-handoff-1.0.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "artifact_hash": "sha256:739e37f08a0b9fdb63e4ef2317c111239da8620e227bc46e5364a2d3400b660c",
+      "tree_hash": "sha256:7e9396d5e7b6aef16764217a622fbdc516c1e726a6dfc2a99957a796c291c061",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:2618112a6a4aec6bf7ca19dda19a199519d3586284d0166e6fa129183deb340d",
+      "derived_metadata": {
+        "summary": "Inspect and transfer scoped work between local Git checkouts - Local Git worktree handoff and verification",
+        "topics": [
+          "inspect",
+          "transfer",
+          "scoped",
+          "work",
+          "local"
+        ],
+        "categories": [
+          "testing"
+        ],
+        "possible_effects": [
+          "improves validation"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              43,
+              13,
+              19,
+              9,
+              27,
+              19,
+              17,
+              21,
+              0,
+              14,
+              20,
+              17,
+              9,
+              22,
+              15,
+              21
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 2746,
+        "token_count": 286
+      }
+    },
+    {
+      "version": "1.1.0",
+      "artifact": "v1/artifacts/amkisko/worktree-handoff/1.1.0/amkisko-worktree-handoff-1.1.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "artifact_hash": "sha256:313b745efd4cd0c3d7cf5bb5e0befebd0d5dadc46ccd5cbb4af10ae779cb7cbe",
+      "tree_hash": "sha256:bd7c577949d20518088a342c88434f0b85f1ce00e24b732632bfae7ffca73e8d",
+      "signer": "local",
+      "published_at": 1797950288,
+      "signature": "sha256:40b75d6f831fd278e212cd78d6eeb4a4100a237f5ff01798fa009c0735e8577a",
+      "derived_metadata": {
+        "summary": "Inspect and transfer scoped work between local working copies - Local worktree handoff and verification",
+        "topics": [
+          "inspect",
+          "transfer",
+          "scoped",
+          "work",
+          "local"
+        ],
+        "categories": [
+          "testing"
+        ],
+        "possible_effects": [
+          "improves validation"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              41,
+              16,
+              19,
+              14,
+              35,
+              28,
+              19,
+              23,
+              2,
+              24,
+              23,
+              18,
+              19,
+              35,
+              22,
+              30
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 3522,
+        "token_count": 368
+      }
+    }
+  ]
+}

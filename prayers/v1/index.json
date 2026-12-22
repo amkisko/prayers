@@ -48,6 +48,7 @@
     "amkisko/session-review",
     "amkisko/swift-conventions",
     "amkisko/working-rules",
+    "amkisko/worktree-handoff",
     "amkisko/writing-prose"
   ]
 }

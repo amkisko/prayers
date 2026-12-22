@@ -41,6 +41,7 @@ tree ".agents/skills" do
   pray "amkisko/session-review", path: "packages/session-review"
   pray "amkisko/ci-review", path: "packages/ci-review"
   pray "amkisko/change-review", path: "packages/change-review"
+  pray "amkisko/worktree-handoff", path: "packages/worktree-handoff"
   pray "amkisko/agent-artifact", path: "packages/agent-artifact"
   pray "amkisko/agent-discovery", path: "packages/agent-discovery"
   pray "amkisko/derivation-audit", path: "packages/derivation-audit"

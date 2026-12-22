@@ -1,39 +1,20 @@
 ## Minimal implementation
 
-Efficient means the smallest correct change that still respects `efficiency-priorities`: measured hot-path performance and resource budgets beat code size.
+Confirm the need and check existing code, standard libraries, frameworks and installed dependencies first. Choose the smallest readable change that meets correctness, security and measured resource and performance requirements. Follow `efficiency-priorities`.
 
-Before writing code, stop at each step until one applies:
-- does the feature need to exist at all (YAGNI)?
-- does the language stdlib or framework for this tree already cover it?
-- does an existing implementation or dependency already solve it?
-- can the change be one line; if so, make it one line?
-- only then write the minimum code that works.
+- Match the directory's language and structure. Avoid parallel patterns and unrequested layers.
+- Give each invariant one authoritative implementation with the code that controls the underlying data and decisions.
+- If callers need extra flags, fabricated values or bypasses, check which distinction the domain model omits.
+- After validation, use parsed domain values for decisions. Retain the raw representation where its exact form is part of the contract.
+- Introduce an abstraction for a concrete variation among current uses or to isolate a changing external contract. Name what varies.
+- Require a current use and a defined contract for public additions. Remove unused methods, adapters and forwarding layers once supported callers and rollback requirements permit.
+- For an unproven approach, run a small feasibility check before implementation. Record the measurement or failure. Document deliberate limits and the conditions for revisiting them.
+- Preserve requested behavior, input validation, error handling against data loss, accessibility and calibration against hardware and production drift where needed.
+- Follow the project's test requirements and `working-rules` regardless of line count. Reuse coverage that proves the contract. Add missing cases before implementation.
+- Follow `dependency-policy` for external packages. When a dependency misses a requirement, use `dependency-audit` to assess replacement, removal or a narrower use before custom code.
 
-Before generating the main implementation of an unproven method, require a small runnable check that records a feasibility number or a failure verdict.
+## First-party packages
 
-Before adding a new library directory or first-party package, stop until one applies:
-- one product owns the contract and is the only caller: keep source in that tree;
-- a second in-repo caller, or no product runtime: unpublished in-repo package (own manifest, own tests, path-linked, 0.x, registry publish blocked);
-- a second repository or registry consumer: extract, publish, then follow dependency-policy.
-
-Rules:
-- match the language of the directory you are changing (see Preferred stack and tools above);
-- match the tree's structural height; a consistent absence of a layer is a convention; do not introduce a second pattern for the same job;
-- no abstractions unless three real variations need them; drop unused public methods;
-- no new dependency when stdlib, the framework for this tree, or an installed dependency suffices;
-- when measured load or a named requirement shows an existing dependency no longer fits, reassess through dependency-audit before writing custom replacement code; custom stays last after replace, remove, and narrow first-party options;
-- no boilerplate the task did not ask for;
-- deletion over addition; boring over clever; fewest files that stay readable;
-- when a request sounds overbuilt, ask whether a simpler existing path already covers it;
-- when two stdlib approaches are the same size, pick the edge-case-correct one; less code is not an excuse for a flimsier algorithm or a missed performance or resource budget;
-- document deliberate shortcuts with an intent comment: name the known ceiling (global lock, O(n^2) scan, naive heuristic) and the upgrade path when that ceiling matters.
-
-Not optional even when minimizing scope:
-- input validation at trust boundaries;
-- error handling that prevents data loss;
-- security and accessibility;
-- calibration against real hardware and production drift when the platform ideal is not the spec;
-- anything explicitly requested in the task or ticket;
-- tests for non-trivial behavior per @spec/README.md; trivial one-liners need no new spec.
-
-Related: `efficiency-priorities` owns the always-on order performance then resources then less code; `preferred-stack` covers native-first language choice and proximity when no tree language owns the path yet; `keep-the-work` covers the failed place after a refusal; `dependency-policy` covers third-party registry packages, upgrade impact, and fitness reassessment before custom replacement; `infer-conventions` encodes how this tree writes as checks.
+- Keep code in the sole product that uses it.
+- For a second caller in the repository or code without a product runtime, use an unpublished path dependency with its own manifest, tests and 0.x version. Block registry publication.
+- For a second repository or registry consumer, extract and publish the package and follow `dependency-policy`.

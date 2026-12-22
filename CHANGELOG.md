@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Trace failures to their cause and preserve the original scenario in `working-rules` 2.9.0. Apply the same test requirements to changes of any size in `minimal-implementation` 1.8.0.
+- Check all remaining uses before removing a direct dependency in the same change with `dependency-policy` 4.5.0. Use `expected` for the routine maintenance classification.
+- Describe computers and simulations through operations and observations in `writing-prose` 3.9.0. Distinguish simulated, transmitted and displayed values in `io-simulation` 1.2.0.
+- Transfer work between local working copies with the project's version control tools. The optional `worktree-handoff` 1.1.0 skill includes Git and Mercurial examples.
+
 ## 1.46.0 (2026-12-15)
 
 - Teach `amkisko/efficiency-priorities` 1.1.0 to read the four-step shorthand with resource use ahead of code reduction.

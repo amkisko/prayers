@@ -2,7 +2,7 @@
 
 General engineering audits combine pipeline checks with the applicable product modes. Executable trees require resource and budget and trace and identification checks. Systems that interact with external services, devices, operators, or actuators also require boundary and control checks. Security companions cover HTTP and identity, client, native, supply-chain and release, cloud deployment, protocols and messaging, availability abuse, data isolation, and local application boundaries.
 
-Application reliability mode checks whether a flow resumes after connectivity or lifecycle interruptions, preserves work, and shows the state the product promises. It covers a focused reconnect or resume investigation as well as a wider audit.
+Application reliability mode checks whether a flow resumes after connectivity or lifecycle interruptions, preserves work, and shows the state required by the contract. It covers a focused reconnect or resume investigation as well as a wider audit.
 
 Learned-systems mode separates selectors available before inference from instructions loaded after selection, then traces authorization, bounded action, failure, and observable completion.
 

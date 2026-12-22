@@ -4,13 +4,13 @@
     {
       "version": "1.0.0",
       "artifact": "v1/artifacts/amkisko/keep-the-work/1.0.0/amkisko-keep-the-work-1.0.0.praypkg",
-      "artifact_hash": "sha256:c29ac55b714e47e8964493bc8f7d0c6da6abefd14e4a3baebe607e7597492335",
-      "tree_hash": "sha256:f58123a41e378c42b5c09dab6780661de9b75811740c779ba1197f1578ef6a50",
       "yanked": false,
       "targets": [],
       "exports": [
         "keep-the-work"
       ],
+      "artifact_hash": "sha256:c29ac55b714e47e8964493bc8f7d0c6da6abefd14e4a3baebe607e7597492335",
+      "tree_hash": "sha256:f58123a41e378c42b5c09dab6780661de9b75811740c779ba1197f1578ef6a50",
       "signer": "amkisko",
       "published_at": 1787916888,
       "signature": "sha256:1d16ae331bfeb688356f55634c40afb3073b01f90e9d30871bff2196ed69c425",
@@ -63,13 +63,13 @@
     {
       "version": "1.1.0",
       "artifact": "v1/artifacts/amkisko/keep-the-work/1.1.0/amkisko-keep-the-work-1.1.0.praypkg",
-      "artifact_hash": "sha256:1ad856ce90d691f06814685c9789631325e3d15cf021e0f34a47fb232d039a70",
-      "tree_hash": "sha256:089ed2909038cfe836fbf7b580307b425b69b761addf7fc33fef10f99c6a1e44",
       "yanked": false,
       "targets": [],
       "exports": [
         "keep-the-work"
       ],
+      "artifact_hash": "sha256:1ad856ce90d691f06814685c9789631325e3d15cf021e0f34a47fb232d039a70",
+      "tree_hash": "sha256:089ed2909038cfe836fbf7b580307b425b69b761addf7fc33fef10f99c6a1e44",
       "signer": "amkisko",
       "published_at": 1787931985,
       "signature": "sha256:a97b2bb04e3a7d16b7056c55eb150b717207ad282f9977acc65f60cd99d0037c",
@@ -122,13 +122,13 @@
     {
       "version": "1.1.1",
       "artifact": "v1/artifacts/amkisko/keep-the-work/1.1.1/amkisko-keep-the-work-1.1.1.praypkg",
-      "artifact_hash": "sha256:086a2766f1460f497b4f786227204b5f34c20559390b93b22813a2f8e5cdac01",
-      "tree_hash": "sha256:45a5bdcf08784fb2d098e85decae7b3923ce34391744cb0bd45ad517fa286028",
       "yanked": false,
       "targets": [],
       "exports": [
         "keep-the-work"
       ],
+      "artifact_hash": "sha256:086a2766f1460f497b4f786227204b5f34c20559390b93b22813a2f8e5cdac01",
+      "tree_hash": "sha256:45a5bdcf08784fb2d098e85decae7b3923ce34391744cb0bd45ad517fa286028",
       "signer": "amkisko",
       "published_at": 1788033519,
       "signature": "sha256:036c2a966d7a4ee32fd0a5536a90e479f1b54258626bd1d8d1e8173ac6b54962",
@@ -181,13 +181,13 @@
     {
       "version": "1.2.0",
       "artifact": "v1/artifacts/amkisko/keep-the-work/1.2.0/amkisko-keep-the-work-1.2.0.praypkg",
-      "artifact_hash": "sha256:7611c31ca3b08f33907dbbd57c23d065ccd38c1d9ab6a2cd49e2427e8c8452c6",
-      "tree_hash": "sha256:6250653c5b5ce217986f3075a29cd282d5a29a82546f685e4a8bf4ae2867045c",
       "yanked": false,
       "targets": [],
       "exports": [
         "keep-the-work"
       ],
+      "artifact_hash": "sha256:7611c31ca3b08f33907dbbd57c23d065ccd38c1d9ab6a2cd49e2427e8c8452c6",
+      "tree_hash": "sha256:6250653c5b5ce217986f3075a29cd282d5a29a82546f685e4a8bf4ae2867045c",
       "signer": "amkisko",
       "published_at": 1788080176,
       "signature": "sha256:42d9bf1ea9393ff7f21d1f293cb5f64d9fe0a414cd661970b5204f6688292b9b",
@@ -240,13 +240,13 @@
     {
       "version": "1.3.0",
       "artifact": "v1/artifacts/amkisko/keep-the-work/1.3.0/amkisko-keep-the-work-1.3.0.praypkg",
-      "artifact_hash": "sha256:d0acf655de31c4f0f1d786c0a6d3f0d5074b6ec9fba9b218224039e98162fc06",
-      "tree_hash": "sha256:c3380690d8244164464cb3fe833f0da0c1c31333e1c1dca068f95218e84230aa",
       "yanked": false,
       "targets": [],
       "exports": [
         "keep-the-work"
       ],
+      "artifact_hash": "sha256:d0acf655de31c4f0f1d786c0a6d3f0d5074b6ec9fba9b218224039e98162fc06",
+      "tree_hash": "sha256:c3380690d8244164464cb3fe833f0da0c1c31333e1c1dca068f95218e84230aa",
       "signer": "amkisko",
       "published_at": 1789972177,
       "signature": "sha256:f53406a72dfbe6a3dbf17be8ad354d2fb0651709ab48a266134a302fedb42b78",
@@ -299,13 +299,13 @@
     {
       "version": "1.4.0",
       "artifact": "v1/artifacts/amkisko/keep-the-work/1.4.0/amkisko-keep-the-work-1.4.0.praypkg",
-      "artifact_hash": "sha256:58f6b796099927747009ad567ea112f794ab1d85676383b189adb301da38b022",
-      "tree_hash": "sha256:19cf9775e51bab1e2f974ea8719e682bf48d1280aeb3afdde0dc872b8b1db1a9",
       "yanked": false,
       "targets": [],
       "exports": [
         "keep-the-work"
       ],
+      "artifact_hash": "sha256:58f6b796099927747009ad567ea112f794ab1d85676383b189adb301da38b022",
+      "tree_hash": "sha256:19cf9775e51bab1e2f974ea8719e682bf48d1280aeb3afdde0dc872b8b1db1a9",
       "signer": "amkisko",
       "published_at": 1791378711,
       "signature": "sha256:53cf0149abe65a7f59888f3ebedc956feac4190b1c8ba3e4c3e862d0b6616431",
@@ -353,6 +353,65 @@
         "file_count": 2,
         "character_count": 2084,
         "token_count": 234
+      }
+    },
+    {
+      "version": "1.4.1",
+      "artifact": "v1/artifacts/amkisko/keep-the-work/1.4.1/amkisko-keep-the-work-1.4.1.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "keep-the-work"
+      ],
+      "artifact_hash": "sha256:f1e91c9bd85d5f900d4b670e11cced8276e1e31f03536c04c02da4c085f1617f",
+      "tree_hash": "sha256:564a374f72493914a211a533977d04cc324a56d480b4b3a51a1a9b3578062250",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:95f3ef40f406cce4a32c3f37b34f3db8dcc828e19b18935c485beb3fb7478821",
+      "derived_metadata": {
+        "summary": "Keep the place they used and the work they already did after a refusal - Stay on the failed place and keep answers after a refusal",
+        "topics": [
+          "keep",
+          "place",
+          "used",
+          "work",
+          "already"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              12,
+              24,
+              15,
+              18,
+              10,
+              15,
+              11,
+              12,
+              20,
+              20,
+              9,
+              4,
+              12,
+              18,
+              20,
+              10
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 2072,
+        "token_count": 230
       }
     }
   ]

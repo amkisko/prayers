@@ -1,7 +1,7 @@
 ---
 name: library-framework
 description: >-
-  Provision and follow a shared spine for public libraries: layout, quality
+  Provision and follow a shared workflow for public libraries: layout, quality
   assurance, compatibility matrix, examples, release prepare and deliver,
   open-source security and privacy, maintainer Makefile and release script, and
   Prayfile stage wiring. Route load ladders and ceiling ratchet episodes to
@@ -13,7 +13,7 @@ description: >-
 
 # Library framework
 
-Use when working on or publishing a public library, or when staging this spine under a pray environment for temporary provisioning.
+Use when working on or publishing a public library, or when staging this workflow under a pray environment for temporary provisioning.
 
 Read `library-framework.md` in this skill directory for vocabulary, routing, and stage intent.
 
@@ -34,7 +34,7 @@ Related skills (not nested here): `pressure-benchmarking` for load ladders and c
 
 ## Templates
 
-- `templates/prepare-release.md` - engineering note skeleton for a version cut
+- `templates/prepare-release.md` - engineering note template for a version cut
 - `templates/library-binding.md` - project map for surfaces, prepare, deliver, owners, and quality entrypoints
 
 ## Quick reference

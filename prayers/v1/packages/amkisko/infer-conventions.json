@@ -4,13 +4,13 @@
     {
       "version": "1.0.0",
       "artifact": "v1/artifacts/amkisko/infer-conventions/1.0.0/amkisko-infer-conventions-1.0.0.praypkg",
-      "artifact_hash": "sha256:b65c8d3d1e4d6495f0e65693a65fc5e0f2310d9b5ab34890f044a4ca4e8263e5",
-      "tree_hash": "sha256:c8ffc44ec08b34b1610147b451362e3f72112d503d26626c19f3e479edea4883",
       "yanked": false,
       "targets": [],
       "exports": [
         "skill"
       ],
+      "artifact_hash": "sha256:b65c8d3d1e4d6495f0e65693a65fc5e0f2310d9b5ab34890f044a4ca4e8263e5",
+      "tree_hash": "sha256:c8ffc44ec08b34b1610147b451362e3f72112d503d26626c19f3e479edea4883",
       "signer": "amkisko",
       "published_at": 1789394298,
       "signature": "sha256:bc060aa217f170f2e6f87c5f84c94938749f8f4ffa472d2da47d1f4027479ed7",
@@ -63,13 +63,13 @@
     {
       "version": "1.0.1",
       "artifact": "v1/artifacts/amkisko/infer-conventions/1.0.1/amkisko-infer-conventions-1.0.1.praypkg",
-      "artifact_hash": "sha256:0f8039f2bb03eeef15f0789b6e4b75e753cf9da8b9f5909b89efd1391e15249d",
-      "tree_hash": "sha256:80c3ff27b8d5a35ccd15ab5572b4d759d8a777ebe69a0e416e3fd161e0c5dd61",
       "yanked": false,
       "targets": [],
       "exports": [
         "skill"
       ],
+      "artifact_hash": "sha256:0f8039f2bb03eeef15f0789b6e4b75e753cf9da8b9f5909b89efd1391e15249d",
+      "tree_hash": "sha256:80c3ff27b8d5a35ccd15ab5572b4d759d8a777ebe69a0e416e3fd161e0c5dd61",
       "signer": "amkisko",
       "published_at": 1791444170,
       "signature": "sha256:b46f5852e57b4d0b27fa91f5a7a9357164ba63a5fa1db8cd3421f36502640b00",
@@ -116,6 +116,65 @@
         ],
         "file_count": 3,
         "character_count": 12557,
+        "token_count": 512
+      }
+    },
+    {
+      "version": "1.0.2",
+      "artifact": "v1/artifacts/amkisko/infer-conventions/1.0.2/amkisko-infer-conventions-1.0.2.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "artifact_hash": "sha256:0d3a5b6bc6ce2fbab5bc742dfa4a0d4cfc2ba4aeaf6270ac1dc3efc02ff7bff9",
+      "tree_hash": "sha256:a7706a12c9ff4c1b52d33fd5daee77fd8d44b4501a9191824beb6bb55c738455",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:56c50ed9218f5a3cbfe8656e06bc9c1009bf35b0061562fc93ed6f53a7438e91",
+      "derived_metadata": {
+        "summary": "Identify repository conventions and enforce them with executable checks - Infer project conventions and encode them as executable checks",
+        "topics": [
+          "identify",
+          "repository",
+          "conventions",
+          "enforce",
+          "executable"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              41,
+              26,
+              43,
+              12,
+              41,
+              21,
+              31,
+              58,
+              20,
+              35,
+              20,
+              23,
+              54,
+              24,
+              29,
+              34
+            ]
+          }
+        ],
+        "file_count": 3,
+        "character_count": 12545,
         "token_count": 512
       }
     }

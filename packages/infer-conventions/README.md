@@ -1,6 +1,6 @@
 # amkisko/infer-conventions
 
-Learn how a repository actually writes, then encode genuine forks as checks that fail on violation. The skill documents reality. It does not propose a better pattern, and it does not write agent convention markdown.
+Identify established repository conventions and encode design choices as checks that fail on violation. The skill documents reality. It does not propose a better pattern, and it does not write agent convention markdown.
 
 Exports:
 

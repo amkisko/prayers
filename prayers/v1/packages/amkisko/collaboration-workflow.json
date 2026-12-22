@@ -468,6 +468,64 @@
         "character_count": 873,
         "token_count": 93
       }
+    },
+    {
+      "version": "2.6.0",
+      "artifact": "v1/artifacts/amkisko/collaboration-workflow/2.6.0/amkisko-collaboration-workflow-2.6.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "collaboration-workflow"
+      ],
+      "artifact_hash": "sha256:6618013e31c06f9d15011d277b8b6c9f6e458cd5154f543f3e97e9cfb1b4f6f5",
+      "tree_hash": "sha256:20e5a1acaa68c775c686b1e75d8e209a96455cf215e1eedf9253fbdd9213648f",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:89738a4546fa8610f5016a88c566a78ff2a1c38deb5475bc64596e98e9f7429f",
+      "derived_metadata": {
+        "summary": "Collaboration and durable context workflow - Collaboration workflow",
+        "topics": [
+          "collaboration",
+          "durable",
+          "context",
+          "workflow"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              7,
+              3,
+              8,
+              6,
+              12,
+              6,
+              10,
+              3,
+              2,
+              7,
+              6,
+              2,
+              9,
+              9,
+              4,
+              2
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 947,
+        "token_count": 96
+      }
     }
   ]
 }

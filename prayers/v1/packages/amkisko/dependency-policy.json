@@ -780,6 +780,66 @@
         "character_count": 49446,
         "token_count": 512
       }
+    },
+    {
+      "version": "4.5.0",
+      "artifact": "v1/artifacts/amkisko/dependency-policy/4.5.0/amkisko-dependency-policy-4.5.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "dependency-policy",
+        "skill"
+      ],
+      "artifact_hash": "sha256:c1f35e60446198f07f67fe4fe63a04d999d9a732de038909ae90c16ef466f4cb",
+      "tree_hash": "sha256:357d29bc79e6a7d9fd03883926b2bb0298797a02a65cc2bf7ed5e41d93f1bf58",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:544ac4682c18db5de69ed29b86c3fe1b61714c1a24881b8d1c7c536241a8ed63",
+      "derived_metadata": {
+        "summary": "Dependency stop-gate and target-scoped audit skill - Stop-before-add gate and when to audit",
+        "topics": [
+          "dependency",
+          "stop",
+          "gate",
+          "target",
+          "scoped"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              42,
+              27,
+              54,
+              19,
+              30,
+              42,
+              32,
+              18,
+              25,
+              39,
+              28,
+              11,
+              52,
+              29,
+              33,
+              31
+            ]
+          }
+        ],
+        "file_count": 10,
+        "character_count": 49262,
+        "token_count": 512
+      }
     }
   ]
 }

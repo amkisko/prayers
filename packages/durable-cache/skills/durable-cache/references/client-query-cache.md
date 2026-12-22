@@ -18,7 +18,7 @@ Use this reference for reusable query results or normalized entities that a clie
 - Commit a write and verify the details, collections, aggregates, and derived counts that should change. Exercise both optimistic success and rollback when supported.
 - Fail the refresh after a successful write. If the write committed independently, show that success and report the refresh failure separately.
 - Check that background refresh preserves usable stale content when the product permits it. Exercise delayed results and verify that readers stay within the promised consistency and freshness bounds.
-- Exercise the persistence boundaries the product promises. Exhaust cache capacity and verify bounded eviction and correct misses.
+- Exercise the persistence boundaries in the product contract. Exhaust cache capacity and verify bounded eviction and correct misses.
 
 Record request count, transferred bytes, visible transitions, stale duration, invalidation lag, and source work when comparing cold and warm behavior. Identify the outcome supported by each measurement.
 

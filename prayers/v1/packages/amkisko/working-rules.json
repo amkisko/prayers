@@ -760,6 +760,67 @@
         "character_count": 2624,
         "token_count": 290
       }
+    },
+    {
+      "version": "2.9.0",
+      "artifact": "v1/artifacts/amkisko/working-rules/2.9.0/amkisko-working-rules-2.9.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "working-rules"
+      ],
+      "artifact_hash": "sha256:31b05d03188563f8f6d45bc04e983fb719981a35232df95fa4422dfefb4229d2",
+      "tree_hash": "sha256:699408c882182254a74ceaa824db8cc089f7aa9254618c3f32045118c8ce7909",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:e541badd4bffcb35fa9d368945f8b36be408c16551bc2f9854392aa893537507",
+      "derived_metadata": {
+        "summary": "Shared engineering working rules - Core engineering working rules",
+        "topics": [
+          "shared",
+          "engineering",
+          "working",
+          "rules",
+          "core"
+        ],
+        "categories": [
+          "documentation",
+          "testing"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "improves validation"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              30,
+              10,
+              20,
+              16,
+              14,
+              14,
+              14,
+              13,
+              16,
+              19,
+              16,
+              13,
+              14,
+              18,
+              12,
+              23
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 2469,
+        "token_count": 262
+      }
     }
   ]
 }

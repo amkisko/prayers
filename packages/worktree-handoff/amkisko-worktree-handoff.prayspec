@@ -1,0 +1,16 @@
+Package::Specification.new do |spec|
+  spec.name = "amkisko/worktree-handoff"
+  spec.version = "1.1.0"
+  spec.summary = "Inspect and transfer scoped work between local working copies"
+  spec.files = [
+    "README.md",
+    "skills/worktree-handoff/SKILL.md"
+  ]
+  spec.exports = {
+    "skill" => {
+      type: "folder",
+      path: "skills/worktree-handoff",
+      summary: "Local worktree handoff and verification"
+    }
+  }
+end

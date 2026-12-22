@@ -49,7 +49,7 @@ The end-to-end staleness budget includes source age, each cache layer's freshnes
 - A POST read needs an explicitly approved, application-aware cache that validates the operation, constructs a body-aware key, and stores only permitted successful results. Ordinary intermediary behavior must not be assumed to replay POST responses to later POST requests.
 - HTTP QUERY defines a safe, idempotent request with content and requires the content and relevant metadata in the cache key. Verify support across every client, proxy, cache, and server before adopting it.
 - JSON-RPC result caching excludes the request correlation identifier from the result key and rebuilds the response with the current identifier. Notifications and mutating methods never become cache hits.
-- Native gRPC and gRPC-Web use POST-oriented protocol behavior. Do not assume an ordinary HTTP response cache understands messages, final status, metadata, or framing. Prefer service-level result caching or an explicitly designed GET-facing gateway.
+- Native gRPC and gRPC-Web use POST-oriented protocol behavior. Verify that the cache handles message boundaries, final status, metadata and framing before using it. Prefer service-level result caching or an explicitly designed GET-facing gateway.
 - Connect permits GET for eligible side-effect-free unary RPCs. The schema annotation, client choice, response policy, and intermediary behavior must all agree.
 - Subscriptions, server-sent events, WebSockets, and bidirectional streams are not ordinary reusable responses. Cache a separately designed snapshot or underlying data when useful.
 

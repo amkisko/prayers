@@ -68,7 +68,7 @@ Keep proposals in the project's review note. When work on a shared prayer begins
 - `change-review` with `engineering-audit` security mode for a pipeline file change that needs a security pass.
 - `session-review` for agent session transcripts, not CI runs.
 - `operational-signal-intake` for live service evidence outside CI.
-- `engineering-audit` when the finding is product code or in-repo pipeline behavior beyond CI fleet health.
+- `engineering-audit` when the finding is product code or in-repo pipeline behavior beyond the status of CI runners.
 - `claims-audit` when the report states material external facts.
 - `minimal-implementation` and `dependency-policy` before adding code or a package.
 - `collaboration-workflow` for what belongs in the live-work queue.

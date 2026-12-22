@@ -649,6 +649,65 @@
         "character_count": 3374,
         "token_count": 359
       }
+    },
+    {
+      "version": "1.8.0",
+      "artifact": "v1/artifacts/amkisko/minimal-implementation/1.8.0/amkisko-minimal-implementation-1.8.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "minimal-implementation"
+      ],
+      "artifact_hash": "sha256:14e67b07947466d593bae497d4b1d61c1e969f7923ee1b80a86c52af8d256951",
+      "tree_hash": "sha256:a30bb933037480084f9389042b3666a04790c4552f521d1cbf88ce12939c3fea",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:69e0f4fbcbde2633f1fdbda8e84043fc2b62bde23d881828752dc4dfd3a77df9",
+      "derived_metadata": {
+        "summary": "Smallest correct change discipline - Minimal implementation rules",
+        "topics": [
+          "smallest",
+          "correct",
+          "change",
+          "discipline",
+          "minimal"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              13,
+              14,
+              23,
+              19,
+              12,
+              13,
+              15,
+              17,
+              13,
+              14,
+              18,
+              7,
+              18,
+              10,
+              16,
+              10
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 2336,
+        "token_count": 232
+      }
     }
   ]
 }

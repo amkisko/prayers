@@ -4,13 +4,13 @@
     {
       "version": "1.0.0",
       "artifact": "v1/artifacts/amkisko/ci-review/1.0.0/amkisko-ci-review-1.0.0.praypkg",
-      "artifact_hash": "sha256:2650f3855ff4ed223d6acd3ae096ee84b82564f0e6a7abc76fd1ffa48264b586",
-      "tree_hash": "sha256:22f99167451ebbf1fa13f8d869b9fa5d3f25aa080c64b34163a9717a78b6ff28",
       "yanked": false,
       "targets": [],
       "exports": [
         "skill"
       ],
+      "artifact_hash": "sha256:2650f3855ff4ed223d6acd3ae096ee84b82564f0e6a7abc76fd1ffa48264b586",
+      "tree_hash": "sha256:22f99167451ebbf1fa13f8d869b9fa5d3f25aa080c64b34163a9717a78b6ff28",
       "signer": "amkisko",
       "published_at": 1791388823,
       "signature": "sha256:4296ef28886b25a298150d48453c21ab914f55c7a34d92f35bb0c78109aa331d",
@@ -62,13 +62,13 @@
     {
       "version": "1.1.0",
       "artifact": "v1/artifacts/amkisko/ci-review/1.1.0/amkisko-ci-review-1.1.0.praypkg",
-      "artifact_hash": "sha256:f4c5bffb276121af3d14b6143569a170a3807810b3762c2b42d0eff1f808d978",
-      "tree_hash": "sha256:9555e44c26b5567f9a95977bafafd26743902f4e477a48a7b2f9dc8c2a18cdfb",
       "yanked": false,
       "targets": [],
       "exports": [
         "skill"
       ],
+      "artifact_hash": "sha256:f4c5bffb276121af3d14b6143569a170a3807810b3762c2b42d0eff1f808d978",
+      "tree_hash": "sha256:9555e44c26b5567f9a95977bafafd26743902f4e477a48a7b2f9dc8c2a18cdfb",
       "signer": "amkisko",
       "published_at": 1791390571,
       "signature": "sha256:e1e89da1c35be9b0354999512a52ad145f39325a1eb0835789207f457db7bc52",
@@ -120,13 +120,13 @@
     {
       "version": "1.1.1",
       "artifact": "v1/artifacts/amkisko/ci-review/1.1.1/amkisko-ci-review-1.1.1.praypkg",
-      "artifact_hash": "sha256:dd26fc119752141830cbac7b0ed3373c2c46db148b7f236d2d3abb36b5288205",
-      "tree_hash": "sha256:8cd2f16adbff529f17317472ba5637ed67c8c270016e78cd8f4ac0677500a05e",
       "yanked": false,
       "targets": [],
       "exports": [
         "skill"
       ],
+      "artifact_hash": "sha256:dd26fc119752141830cbac7b0ed3373c2c46db148b7f236d2d3abb36b5288205",
+      "tree_hash": "sha256:8cd2f16adbff529f17317472ba5637ed67c8c270016e78cd8f4ac0677500a05e",
       "signer": "amkisko",
       "published_at": 1791444170,
       "signature": "sha256:49fc9d7005234ec52a18dc212d419b760fe7ac3f30ee9d67aae7aa81db198e16",
@@ -172,6 +172,65 @@
         ],
         "file_count": 2,
         "character_count": 5681,
+        "token_count": 512
+      }
+    },
+    {
+      "version": "1.1.2",
+      "artifact": "v1/artifacts/amkisko/ci-review/1.1.2/amkisko-ci-review-1.1.2.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "artifact_hash": "sha256:1eb4d146160191c223ca407511ceaa564b6046e664bc7446b90911eda8b848a2",
+      "tree_hash": "sha256:f34c9650ad2e533ecf2332e1c3d0eaea34c4283691c256c1b38c462d6ea240ec",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:686e007adea6aba057934e005e015553ba6262b476f9c6c06fdef776975706d3",
+      "derived_metadata": {
+        "summary": "Retrospective over CI runs with ranked fix proposals - CI review skill",
+        "topics": [
+          "retrospective",
+          "over",
+          "runs",
+          "ranked",
+          "proposals"
+        ],
+        "categories": [
+          "documentation",
+          "testing"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "improves validation"
+        ],
+        "possible_side_effects": [],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              42,
+              27,
+              40,
+              29,
+              30,
+              28,
+              30,
+              29,
+              20,
+              53,
+              27,
+              24,
+              20,
+              38,
+              38,
+              37
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 5690,
         "token_count": 512
       }
     }

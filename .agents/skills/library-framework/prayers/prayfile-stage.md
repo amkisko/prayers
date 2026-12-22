@@ -22,7 +22,7 @@ pray --env library apply
 ```
 
 5. To end the stage, run `pray apply` with `PRAY_ENV` unset and without the `--env` option. Verify that the framework fragment and skill are absent.
-6. Longer retention: remove the `group :library` block so the package stays ungrouped and always renders. Do this only when the tree follows the spine day to day.
+6. Longer retention: remove the `group :library` block so the package stays ungrouped and always renders. Do this only when maintainers use this workflow routinely.
 7. Do not add this package to application products that never publish a language package.
 8. Document public project contacts and hosts in `.agents/project.md`. Store release credentials in a secret store or OS credential helper.
 
@@ -46,7 +46,7 @@ end
 
 - Locked package with optional environment-gated render
 - Clear choice between temporary stage and lasting provision
-- Note skeletons at `.agents/skills/library-framework/templates/`
+- Note templates at `.agents/skills/library-framework/templates/`
 
 ## Related
 

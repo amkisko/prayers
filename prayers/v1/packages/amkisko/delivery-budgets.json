@@ -169,6 +169,63 @@
         "character_count": 2783,
         "token_count": 323
       }
+    },
+    {
+      "version": "1.0.3",
+      "artifact": "v1/artifacts/amkisko/delivery-budgets/1.0.3/amkisko-delivery-budgets-1.0.3.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "delivery-budgets"
+      ],
+      "artifact_hash": "sha256:f727e12aab7ea9ba45255d04527e43cfe07d7ba000a29c34861b85a188d97c4b",
+      "tree_hash": "sha256:d60770371a2e385085da303d1590132e4d99f0e6a487bbd18af39117830305d3",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:0619e1a29050d4482f1f174acb11c073232c39cd87d04a510a492f0cae213a81",
+      "derived_metadata": {
+        "summary": "CI size and build-timing budgets for shipped artifacts - Named size and timing budgets with when/where samples",
+        "topics": [
+          "size",
+          "build",
+          "timing",
+          "budgets",
+          "shipped"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              19,
+              10,
+              22,
+              6,
+              20,
+              21,
+              27,
+              21,
+              17,
+              36,
+              13,
+              12,
+              33,
+              19,
+              30,
+              16
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 2778,
+        "token_count": 322
+      }
     }
   ]
 }

@@ -39,43 +39,48 @@ compose "AGENTS.md" do
 end
 ```
 
-Example consumer `Prayfile`:
+## Small consumer example
+
+Use a local project file for repository-specific context. The following example installs shared engineering, security, dependency and prose rules. It also installs the audit skills those rules reference.
 
 ```prayfile
 prayfile "1"
-
-pray do
-  support_email "contact@rails.fi"
-  security_email "security@rails.fi"
-end
 
 source "amkisko", git: "https://github.com/amkisko/prayers.git"
 
 compose "AGENTS.md" do
   pray ".agents/project.md"
-  pray "amkisko/working-rules", "~> 2.8"
+  pray "amkisko/working-rules", "~> 2.9"
   pray "amkisko/efficiency-priorities", "~> 1.1"
   pray "amkisko/security", "~> 1.5"
-  pray "amkisko/docs-conventions", "~> 3.9"
-  pray "amkisko/dependency-issues", "~> 3.2"
-  pray "amkisko/dependency-policy", "~> 4.4"
-  pray "amkisko/ruby-conventions", "~> 1.5"
-  pray "amkisko/minimal-implementation", "~> 1.7"
-  pray "amkisko/finite-state-machines", "~> 1.3"
-  pray "amkisko/durable-cache", "~> 2.1"
-  pray "amkisko/branch-naming", "~> 1.0"
-  pray "amkisko/planned-release", "~> 1.2"
-  pray "amkisko/preferred-stack", "~> 1.7"
-  pray "amkisko/keep-the-work", "~> 1.4"
-  pray "amkisko/background-jobs", "~> 1.1"
-  pray "amkisko/delivery-budgets", "~> 1.0"
-  pray "amkisko/io-simulation", "~> 1.0"
-  pray "amkisko/writing-prose", "~> 3.8"
+  pray "amkisko/dependency-policy", "~> 4.5"
+  pray "amkisko/writing-prose", "~> 3.9"
+end
+
+tree ".agents/skills" do
+  pray "amkisko/dependency-policy", "~> 4.5"
   pray "amkisko/claims-audit", "~> 1.1"
-  pray "amkisko/rfc-process", "~> 1.2"
-  pray "amkisko/rejected-changes", "~> 1.1"
-  pray "amkisko/publish-checks", "~> 1.1"
-  pray "amkisko/collaboration-workflow", "~> 2.5"
+  pray "amkisko/engineering-audit", "~> 2.23"
+end
+```
+
+## Optional packages
+
+Select packages from the catalog below. Add fragments to `compose`, skills and templates to `tree`, and whole files with `file:`. Omit `export:` or `exports:` when only one compatible export exists.
+
+- For a language-specific project, compose one of `ruby-conventions`, `rust-conventions`, `elixir-conventions`, `kotlin-conventions` or `swift-conventions`.
+- For shared project records, compose `docs-conventions` and install its templates under `usr/templates`. Add `collaboration-workflow` for coordination.
+- For implementation guidance, compose `minimal-implementation`. For external devices or services, add `io-simulation` and `finite-state-machines` as needed.
+- For user interfaces, pair `preferred-stack` with `keep-the-work`. Add `background-jobs` for workers and `delivery-budgets` for shipped artifacts.
+- When composing `dependency-policy`, `durable-cache` or `rfc-process`, also install the corresponding skill. For temporary library work, see the [library framework example](packages/library-framework/README.md).
+- Install skill-only packages under `.agents/skills`. For transfers between local working copies, include `worktree-handoff`. For full security audits, install `security-audit` alongside `engineering-audit`.
+
+For example, add these entries to the relevant blocks of the small example when sharing records and transferring work. Keep the existing entries in each block.
+
+```prayfile
+compose "AGENTS.md" do
+  pray "amkisko/docs-conventions", "~> 3.9"
+  pray "amkisko/collaboration-workflow", "~> 2.6"
 end
 
 tree "usr/templates" do
@@ -83,27 +88,16 @@ tree "usr/templates" do
 end
 
 tree ".agents/skills" do
-  pray "amkisko/dependency-policy", "~> 4.4"
-  pray "amkisko/durable-cache", "~> 2.1"
-  pray "amkisko/preferred-stack", "~> 1.7"
-  pray "amkisko/planned-release", "~> 1.2"
-  pray "amkisko/engineering-audit", "~> 2.23"
-  pray "amkisko/api-contract-migration", "~> 1.1"
-  pray "amkisko/operational-signal-intake", "~> 1.0"
-  pray "amkisko/changelog-update", "~> 3.0"
-  pray "amkisko/claims-audit", "~> 1.1"
-  pray "amkisko/rfc-process", "~> 1.2"
-  pray "amkisko/public-surface-recon", "~> 1.5"
-  pray "amkisko/infer-conventions", "~> 1.0"
-  pray "amkisko/session-review", "~> 1.2"
-  pray "amkisko/ci-review", "~> 1.1"
-  pray "amkisko/change-review", "~> 1.0"
-  pray "amkisko/agent-artifact", "~> 1.3"
-  pray "amkisko/agent-discovery", "~> 1.0"
-  pray "amkisko/derivation-audit", "~> 1.0"
-  pray "amkisko/agent-run-supervision", "~> 1.2"
-  pray "amkisko/security-audit", "~> 0.1"
-  pray "amkisko/pressure-benchmarking", "~> 1.3"
+  pray "amkisko/worktree-handoff", "~> 1.1"
+end
+```
+
+To install community files, set the project contacts and name each destination.
+
+```prayfile
+pray do
+  support_email "contact@rails.fi"
+  security_email "security@rails.fi"
 end
 
 pray "amkisko/community-security", "~> 1.2", file: "SECURITY.md"
@@ -111,10 +105,6 @@ pray "amkisko/community-code-of-conduct", "~> 1.2", file: "CODE_OF_CONDUCT.md"
 pray "amkisko/community-governance", "~> 1.1", file: "GOVERNANCE.md"
 pray "amkisko/community-contributing", "~> 1.1", file: "CONTRIBUTING.md"
 ```
-
-Swap `ruby-conventions` for `rust-conventions`, `elixir-conventions`, `kotlin-conventions`, or `swift-conventions` on those language trees. Compose one of the five language packs for the owning tree. The Swift pack covers apps, libraries, CLIs, servers, and scripts. Products with a person-facing place compose `keep-the-work` next to `preferred-stack`. Products with background workers compose `background-jobs`. Products that write or ship executable code compose `efficiency-priorities`. Products that ship byte-bearing artifacts compose `delivery-budgets`. Products with a cache or rebuildable derived serving state compose and tree `durable-cache`. Trees without those product surfaces may omit the corresponding packages.
-
-Export selection follows the destination: fragments in `compose`, skills in `tree`, whole files with `file:`. Omit `export:` / `exports:` when only one compatible export exists. Tree `docs-conventions` under `usr/templates` whenever you compose it: the `note` folder export keeps blank docs skeletons at `usr/templates/note/`. Tree `dependency-policy` and `durable-cache` whenever you compose them: their decision procedures live in the skills. Tree `rfc-process` whenever you compose it: numbering and template live in the skill. Tree `api-contract-migration` when changing an existing published API request and response contract; do not compose it into AGENTS.md. Tree `public-surface-recon` when doing external blackbox recon; do not compose it into AGENTS.md. Tree `infer-conventions` when encoding how a tree actually writes as executable checks; do not compose it into AGENTS.md. Tree `session-review` when reviewing agent sessions; do not compose it into AGENTS.md. Tree `ci-review` when reviewing CI run health; do not compose it into AGENTS.md. Tree `change-review` when reviewing a git diff; do not compose it into AGENTS.md. Tree `agent-artifact` when reviewing skill files or MCP configs; do not compose it into AGENTS.md. Tree `agent-discovery` when deciding what a product should publish for agent HTTP discovery; do not compose it into AGENTS.md. Tree `derivation-audit` when reviewing a formal derivation; do not compose it into AGENTS.md. Tree `agent-run-supervision` when supervising a live tool-calling run; do not compose it into AGENTS.md. Tree `security-audit` beside `engineering-audit` for full repository security audits; do not compose it into AGENTS.md. Tree `pressure-benchmarking` when running calibrate, load-ladder, ceiling-ratchet, or pressure-cooker optimize/prove episodes; do not compose it into AGENTS.md. Tree `library-framework` when scaffolding or publishing a public library; prefer `group :library` so it provisions only with `PRAY_ENV=library` or `--env library`; compose the fragment only when the tree follows the spine day to day; prepare-release and library-binding skeletons live under the skill `templates/` directory.
 
 ## Compose budget
 
@@ -154,7 +144,7 @@ make check-artifacts
 | `amkisko/working-rules` | fragment | Language-neutral engineering working rules |
 | `amkisko/efficiency-priorities` | fragment | Authoring order: performance, resources, then less code |
 | `amkisko/security` | fragment | Credential, secret, tracking, and ownership hygiene for agents |
-| `amkisko/docs-conventions` | fragment + note folder | docs timestamp trees, usr scripts reports support migrate, purpose, heading templates, and `usr/templates/note/` skeletons |
+| `amkisko/docs-conventions` | fragment + note folder | docs timestamp trees, usr scripts reports support migrate, purpose, heading templates, and `usr/templates/note/` templates |
 | `amkisko/dependency-issues` | fragment | Dependency bug evidence and fix suggestions |
 | `amkisko/dependency-policy` | fragment + skill | Stop-before-add gate, disposition sweep, upgrade impact, fitness reassessment, vulnerability assessment, and lag metrics |
 | `amkisko/ruby-conventions` | fragment | Ruby and Rails stack conventions |
@@ -171,13 +161,13 @@ make check-artifacts
 | `amkisko/keep-the-work` | fragment | Stay on the failed place and keep answers after a refusal |
 | `amkisko/background-jobs` | fragment | Shallow jobs, enqueue context, retries, destination failure |
 | `amkisko/delivery-budgets` | fragment | CI size and build-timing budgets for shipped artifacts |
-| `amkisko/io-simulation` | fragment | Simulated plant, control UI, and injectable IO faults |
+| `amkisko/io-simulation` | fragment | Device and service simulation with adjustable inputs and fault injection |
 | `amkisko/writing-prose` | fragment | Plain technical writing checks |
 | `amkisko/claims-audit` | fragment + skill | Claim hygiene and factual verification |
 | `amkisko/rfc-process` | fragment + skill | RFC numbering, template, types, and statuses |
 | `amkisko/rejected-changes` | fragment | Changes likely rejected in review |
 | `amkisko/publish-checks` | fragment | Pre-publish engineering checklist |
-| `amkisko/library-framework` | fragment + skill | Stageable spine for public library work and publish; quality assurance plus route to pressure-benchmarking |
+| `amkisko/library-framework` | fragment + skill | Optional workflow for developing, testing and publishing public libraries |
 | `amkisko/collaboration-workflow` | fragment | Durable context, discovered improvements, and agent traces |
 | `amkisko/getting-started` | fragment | How to install pray and wire a consumer |
 | `amkisko/engineering-audit` | skill | Pipeline and product audit with application reliability checks for reconnect and resume |
@@ -185,15 +175,17 @@ make check-artifacts
 | `amkisko/operational-signal-intake` | skill | Provider-neutral intake for live service, reliability, security, and user-impact evidence |
 | `amkisko/changelog-update` | skill | Changelog layering and house style |
 | `amkisko/public-surface-recon` | skill | Blackbox public web recon: HTTP, archives, public repos only |
-| `amkisko/infer-conventions` | skill | Find how a tree writes; encode genuine forks as executable checks |
+| `amkisko/infer-conventions` | skill | Identify repository conventions and enforce them with executable checks |
 | `amkisko/session-review` | skill | Review agent sessions for repeated work, corrections, and reusable patterns |
 | `amkisko/ci-review` | skill | Retrospective over CI runs with ranked fix proposals |
 | `amkisko/change-review` | skill | Review a git diff with coverage and falsify-before-report |
+| `amkisko/worktree-handoff` | skill | Transfer scoped changes between local working copies and verify the result |
 | `amkisko/agent-artifact` | skill | Review skill files, prompt templates, MCP configs, and tool schemas |
 | `amkisko/agent-discovery` | skill | When and what to publish for agent HTTP discovery on a product site |
 | `amkisko/derivation-audit` | skill | Audit formal claims, registered checks, and symbolic derivation scope |
 | `amkisko/agent-run-supervision` | skill | Supervise a live tool-calling run with ceilings and barriers |
 | `amkisko/security-audit` | skill | Full repository security audit with coverage ledger and independent validation |
+| `amkisko/pressure-benchmarking` | skill | Measure load, calibrate budgets and verify optimizations |
 | `amkisko/community-security` | file | Shared SECURITY.md |
 | `amkisko/community-code-of-conduct` | file | Shared CODE_OF_CONDUCT.md |
 | `amkisko/community-governance` | file | Shared GOVERNANCE.md |

@@ -193,6 +193,66 @@
         "character_count": 19417,
         "token_count": 512
       }
+    },
+    {
+      "version": "2.1.1",
+      "artifact": "v1/artifacts/amkisko/durable-cache/2.1.1/amkisko-durable-cache-2.1.1.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "durable-cache",
+        "skill"
+      ],
+      "artifact_hash": "sha256:9e687c93d20bd90810dc387547e332508b9bf2d3b01607e926b5f8bf421d991c",
+      "tree_hash": "sha256:9fb20ff35fca03aa89ffa03d60a78f2ae0e9a55bd50cea8935bb770ed9fd7d72",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:1ff78001515353ae69ad51c0e8e86bba5b9eed3b77222dc9947be46262c630ec",
+      "derived_metadata": {
+        "summary": "Cache and rebuildable derived state versus durable truth - Truth, reusable identity, freshness, rebuild, invalidation, and budgets",
+        "topics": [
+          "cache",
+          "rebuildable",
+          "derived",
+          "state",
+          "versus"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              28,
+              12,
+              29,
+              41,
+              37,
+              36,
+              36,
+              29,
+              38,
+              27,
+              23,
+              26,
+              42,
+              25,
+              53,
+              30
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 19418,
+        "token_count": 512
+      }
     }
   ]
 }

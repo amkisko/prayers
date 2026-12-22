@@ -15,25 +15,22 @@ To change shared guidance, update `Prayfile` and run `pray install`.
 <!-- pray:ae5d334a -->
 
 <!-- pray:9068e4a2 -->
-- when fixing or refactoring code (or audit remediation after a fix request), add or update tests first to expose the current bug/regression path (or missing contract), then implement the fix, then run focused and broader checks, and do not ship behavior changes without proving before/after via specs;
-- test only executable logic and user-facing behavior; tests should affect coverage metrics;
-- avoid tests that only assert implementation details; avoid file/page content/ordering/regex assertions; avoid duplicating tests;
-- user interface texts should never mention implementation technical details;
-- prefer files around <=150 LOC when cohesion allows; split only when it improves ownership, readability, and reviewability;
-- do not use abbreviations or short names unless they are very common;
-- avoid explanatory comments, but allow intent comments for non-obvious constraints, invariants, concurrency edges, or external contract requirements;
-- readability, structure, and clarity are product qualities;
-- pull request description answers what problem is solved, why it matters, how the solution works, and relevant context; non-trivial changes include reproduction steps or a changelog entry with intent;
-- pull request checklist: changelog entry with intent or reproduction steps when relevant, test coverage, and quality checks done;
-- follow docs-conventions for docs timestamp-tree filenames and layout;
-- report completed actions only with observed evidence; validation output must list exact commands run and observed results;
-- ignore style-only dust unless it harms correctness, operability, maintainability, or auditability under realistic load;
-- sibling files and executable checks beat shared defaults; mixed styles stay a split until a path boundary explains both;
-- fix the cause of a race, not a retry around it; prefer positive names; compute at write when a read cannot paginate; do not change production design only so tests can reach it;
-- if process state and local cache files are both cleared, name what must be rebuilt and from which durable source;
-- side effects read committed state from a cursor; they are not steps of the write;
-- on a store or network hot path, name the expensive unit and keep a before-and-after budget;
-- after changing a published number, identifier, or contract field, search dependents and mark them stale or update them; when a published identifier shape changes, search path helpers that pass a string id, not only those that pass a record.
+- Trace the affected path through callers, implementation, tests and contract documentation before changing code.
+- Identify the cause before proposing a fix. Preserve the failing scenario. Do not weaken tests, fixtures or coverage requirements to hide a failure.
+- Before a fix or refactor, prove the failure or current contract with a test. Prefer extending a representative test when coverage is missing. Add a new case if needed. Rerun the same test after the change, then run focused and broader checks. Require before-and-after evidence for behavior changes.
+- Test executable logic and user-visible behavior. Tests should contribute to coverage. Avoid duplicate tests and implementation details. Check file or page content and ordering only when the output itself is the contract.
+- Keep implementation details out of UI text. Use clear, positive names and only common abbreviations.
+- Prefer files of about 150 lines or fewer when cohesive. Split only to clarify responsibilities or simplify reading and review.
+- Use comments for non-obvious intent, constraints, invariants, concurrency or external contracts.
+- In pull requests, explain the problem, impact, approach, context, test coverage and checks. For non-trivial changes, include reproduction steps or a changelog entry with intent.
+- Follow `docs-conventions` for timestamped records. Report completed actions only from observed evidence. List exact validation commands and results.
+- Ignore style differences unless they affect correctness, operation, maintenance or auditability under realistic load.
+- Prefer sibling files and executable checks over shared defaults. Preserve mixed conventions until a path boundary explains them.
+- Fix the cause of a race. A retry can conceal it. Do not change production design solely for test access.
+- If process state and local caches are cleared, name what to rebuild and from which durable source.
+- Run side effects from a cursor over committed state, outside the write. Compute at write time when a read cannot paginate.
+- On a storage or network hot path, name the expensive operation and compare costs against the budget before and after.
+- When a published number, identifier or contract field changes, update dependents or mark them stale. For identifier shape changes, check path helpers that take a string ID as well as a record.
 <!-- pray:9068e4a2 -->
 
 <!-- pray:781b7711 -->
@@ -98,11 +95,11 @@ Related: `engineering-audit` security mode asks whether a parameter establishes 
 - Delete filler, marketing claims, invented objections, empty contrasts, and repetition. Retain action, scope, conditions, limits, rationale, and evidence.
 - Do not invent thresholds, mechanisms, or results. Name missing decisions or evidence; preserve necessary negation and uncertainty.
 - Audit prose in passes: run format checks, inspect meaning in context, then verify authorized edits against sources and nearby instructions. Stop when no material issue remains or record what blocks review. Treat scores and automated matches as review cues.
-- Keep agency on the person who acts. Tools and processes do mechanical work.
-- Technical names, APIs, CLI verbs, RFC titles, identifiers, and UI copy use instrument and protocol terms: check-in, last-seen, probe, monitor, expected tick. Keep body and organism metaphors out of contracts and code. HTTP `/health` stays the liveness probe until a later RFC.
+- Attribute decisions and experiences to people. Describe computers, software and simulations by inputs, operations, outputs and observable states. Do not assign them anatomy, biological functions, feelings or intent.
+- Apply this check to prose, UI text, code, APIs, CLI verbs and RFC titles. Use protocol terms such as check-in, last-seen, probe, monitor and expected tick. Preserve exact identifiers. HTTP `/health` remains the process probe until a later RFC.
 - Keep paragraph flow, give each sentence one point, and remove repeated claims.
 - Use `claims-audit` for material external claims, quotations, dates, or research summaries.
-- Signed tracker comments speak as the account holder to the named person. Keep chat in chat. Use a greeting, short body, close, and tracker identity name; first person for their work.
+- Write signed tracker comments as the account holder addressing the named person. Keep chat in chat. Use a greeting, short body, close, and tracker identity name; first person for their work.
 - Cite only publicly checkable sources. Keep confidential traces, unique working locators, and unverifiable session evidence in chat. Do not post source material without the person's consent.
 - Use one primary commit, pull request, or release link. Comment only when asked; do not close, assign, or reopen unless asked.
 
@@ -136,32 +133,21 @@ Related: `security` owns secrets in issues and session notices for confidential 
 <!-- pray:48e8a6b3 -->
 ## Collaboration workflow
 
-- record durable project value in the live-work queue, including shared guidance or skill improvements;
-- keep only decision-bearing material; omit generic notes, copied chat, and filler;
-- use the lightest trace that preserves context; design-only work needs no branch unless implementation starts; put exploration under `docs/plans`;
-- follow docs-conventions for `docs/` and `usr/`; use infer-conventions when encoding how this tree writes.
+- Record decisions and open work, including guidance improvements, in `docs/issues`. Omit chat transcripts and routine updates. Keep design exploration in `docs/plans` until an issue opens. No branch is needed for exploration.
+- Follow `docs-conventions`. Keep temporary coordination in the task thread or an ignored local note. Use `worktree-handoff` when transferring work between checkouts and `infer-conventions` when encoding repository conventions.
 <!-- pray:48e8a6b3 -->
 
 
 <!-- pray:3ac5d6ce -->
 ## Dependency policy
 
-Rules for adding, changing, or removing third-party packages. Apply across languages. Names vary by ecosystem; concepts do not.
+Before adding a third-party package, check the standard library, framework and installed dependencies. Add a package only for an unmet requirement with tests that demonstrate the behavior.
 
-Terminology:
+When a change removes the last use of a direct dependency, check runtime, build, test, configuration and platform-specific uses. If none remain, remove its manifest entry and refresh applicable lockfiles in the same change.
 
-- package manifest - declares intent (`gemspec`, `package.json`, `Cargo.toml`, `mix.exs`, etc.)
-- lockfile - pins the resolved graph CI and developers install
-- registry - published versions consumers resolve (`RubyGems`, `npm`, `crates.io`, `Hex`, etc.)
-- hot path - code on the security, auth, crypto, IO, or request/response boundary users rely on
+A manifest declares dependencies. A lockfile records the resolved graph. A registry distributes packages. Hot paths include security, authentication, cryptography, IO and request handling.
 
-Stop until one of these applies before adding a dependency:
-
-- stdlib or the framework for this tree already covers it;
-- an installed transitive dependency already covers it without a second library for the same job;
-- the feature needs a new package and tests will prove behavior.
-
-Run dependency-audit for direct dependency changes, graph audits, releases with hot-path package changes, and plausible dependency vulnerability or exploitation signals found during ordinary work. Keep the evidence and assessment in the live-work or dependency record. Full audit and upgrade/remove/replace/absorb asks use the skill disposition sweep, record contract, and hardening handoff.
+Run `dependency-audit` for direct dependency changes, graph audits, releases with hot-path package changes and plausible signs of a vulnerability or exploitation. Record evidence and assessment in the issue or dependency record. For full audits or requests to upgrade, remove, replace or absorb packages, follow the skill for dispositions, records and hardening.
 
 On resolved lockfile graph or runtime-pin upgrades (automated or human), map upstream changelog or release notes to this tree's usage, then gather before/after resource samples for install or graph storage, resident memory, CPU or a stated proxy, and shipped bundle or image size when the product ships bytes. Use isolated checkouts and the same consumer-owned measure commands on both revisions. Report the comparison; write to a change request only when authorized. Cheaper or smaller without comparable samples is inference. Absolute ship-path ceilings stay in `delivery-budgets`. When measured load shows a dependency no longer meets named requirements, reassess replace, remove, or narrow first-party work through dependency-audit before custom code.
 

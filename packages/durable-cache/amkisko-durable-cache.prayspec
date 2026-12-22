@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/durable-cache"
-  spec.version = "2.1.0"
+  spec.version = "2.1.1"
   spec.summary = "Cache and rebuildable derived state versus durable truth"
   spec.files = [
     "README.md",

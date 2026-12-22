@@ -1,7 +1,7 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/library-framework"
-  spec.version = "1.0.0"
-  spec.summary = "Stageable spine for working and publishing public libraries"
+  spec.version = "1.0.1"
+  spec.summary = "Optional workflow for developing and publishing public libraries"
   spec.files = [
     "README.md",
     "exports/library-framework.md",

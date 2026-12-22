@@ -4,13 +4,13 @@
     {
       "version": "1.0.0",
       "artifact": "v1/artifacts/amkisko/io-simulation/1.0.0/amkisko-io-simulation-1.0.0.praypkg",
-      "artifact_hash": "sha256:d1a5f08518d47888b94558ff8969d95d0153d9653dcbadb9edd230b72f7894d4",
-      "tree_hash": "sha256:b207b0f7c604028f7f2fb4d6ec38e0a918de15933ebf0f5a65686a9787b61b80",
       "yanked": false,
       "targets": [],
       "exports": [
         "io-simulation"
       ],
+      "artifact_hash": "sha256:d1a5f08518d47888b94558ff8969d95d0153d9653dcbadb9edd230b72f7894d4",
+      "tree_hash": "sha256:b207b0f7c604028f7f2fb4d6ec38e0a918de15933ebf0f5a65686a9787b61b80",
       "signer": "amkisko",
       "published_at": 1787048755,
       "signature": "sha256:b61e509be8849c0582a7e6d5ef7d5aa492d469e9470f95937301251811928f65",
@@ -60,13 +60,13 @@
     {
       "version": "1.1.0",
       "artifact": "v1/artifacts/amkisko/io-simulation/1.1.0/amkisko-io-simulation-1.1.0.praypkg",
-      "artifact_hash": "sha256:bec25d31d5f8c5f20bf02b67aa155a5e5c61f3cd56a64ada51570e14e7d13347",
-      "tree_hash": "sha256:516cf780a64f9227ad161cf5a141642dc66e496d3b3945a1c2e8dbaea83c1105",
       "yanked": false,
       "targets": [],
       "exports": [
         "io-simulation"
       ],
+      "artifact_hash": "sha256:bec25d31d5f8c5f20bf02b67aa155a5e5c61f3cd56a64ada51570e14e7d13347",
+      "tree_hash": "sha256:516cf780a64f9227ad161cf5a141642dc66e496d3b3945a1c2e8dbaea83c1105",
       "signer": "amkisko",
       "published_at": 1787991251,
       "signature": "sha256:5e15987e510e47d419c9663eb92f1dff1eae3a17556d086eab06002da47184f9",
@@ -114,6 +114,65 @@
         "file_count": 2,
         "character_count": 1283,
         "token_count": 134
+      }
+    },
+    {
+      "version": "1.2.0",
+      "artifact": "v1/artifacts/amkisko/io-simulation/1.2.0/amkisko-io-simulation-1.2.0.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "io-simulation"
+      ],
+      "artifact_hash": "sha256:328f34491113511e4bae33e8587b0ec2a63726b38efaf1a67da4a4c23ef0f460",
+      "tree_hash": "sha256:d8f7c5fd10b64a9d8f7e78df5a456a9e288e7ded9548c0bdc0ebd298e2c0f167",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:173536d6cb062e77fbf28fab553a3ba78f797a6b9976e7e0526b9297a342dee4",
+      "derived_metadata": {
+        "summary": "Control UI for simulated external IO and fault injection - Device and service simulation with adjustable inputs and fault injection",
+        "topics": [
+          "control",
+          "simulated",
+          "external",
+          "fault",
+          "injection"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              14,
+              6,
+              10,
+              7,
+              3,
+              8,
+              10,
+              7,
+              5,
+              15,
+              12,
+              9,
+              6,
+              2,
+              12,
+              6
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 1298,
+        "token_count": 132
       }
     }
   ]

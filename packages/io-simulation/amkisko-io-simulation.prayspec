@@ -1,13 +1,13 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/io-simulation"
-  spec.version = "1.1.0"
-  spec.summary = "Control UI for simulated external IO and injectable plant faults"
+  spec.version = "1.2.0"
+  spec.summary = "Control UI for simulated external IO and fault injection"
   spec.files = ["README.md", "exports/io-simulation.md"]
   spec.exports = {
     "io-simulation" => {
       type: "fragment",
       path: "exports/io-simulation.md",
-      summary: "Simulated plant, control UI, and injectable plant faults"
+      summary: "Device and service simulation with adjustable inputs and fault injection"
     }
   }
 end

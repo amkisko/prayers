@@ -16,4 +16,4 @@
 - restore in-progress answers after a process restart the same way as after re-auth
 - a live refresh or reconnect must not wipe the work still on the place
 
-Related: `preferred-stack` states the humane design preference; `engineering-audit` asks whether a person can still operate on the place they used after a refusal.
+Related: See `preferred-stack` for accessible controls and `engineering-audit` for checks that a person can continue in the same place after a refusal.

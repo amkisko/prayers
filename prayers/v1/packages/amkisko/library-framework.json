@@ -61,6 +61,67 @@
         "character_count": 26464,
         "token_count": 512
       }
+    },
+    {
+      "version": "1.0.1",
+      "artifact": "v1/artifacts/amkisko/library-framework/1.0.1/amkisko-library-framework-1.0.1.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "library-framework",
+        "skill"
+      ],
+      "artifact_hash": "sha256:dfdde5fef6627e8ea4d081d9d4b647313551da1e6f3b0ac5a3ae0521f4fb3166",
+      "tree_hash": "sha256:3b2a77e28132c17345c0e6a1fb8fdeaa71ee211f7e35a4fb5678f34e47ed8c89",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:78e5f2d89c0ecc46a67fa2953ccb5935a182f789899ba9a059167e20276c5c63",
+      "derived_metadata": {
+        "summary": "Optional workflow for developing and publishing public libraries - Stop-gates and stage intent for public library work and publish",
+        "topics": [
+          "optional",
+          "workflow",
+          "developing",
+          "publishing",
+          "public"
+        ],
+        "categories": [
+          "automation"
+        ],
+        "possible_effects": [
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may affect downstream package distribution",
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              22,
+              14,
+              18,
+              14,
+              44,
+              36,
+              33,
+              57,
+              21,
+              39,
+              55,
+              27,
+              63,
+              31,
+              24,
+              14
+            ]
+          }
+        ],
+        "file_count": 14,
+        "character_count": 26505,
+        "token_count": 512
+      }
     }
   ]
 }

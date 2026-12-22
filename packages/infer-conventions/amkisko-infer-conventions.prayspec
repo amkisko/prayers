@@ -1,7 +1,7 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/infer-conventions"
-  spec.version = "1.0.1"
-  spec.summary = "Find how a tree actually writes; encode genuine forks as executable checks"
+  spec.version = "1.0.2"
+  spec.summary = "Identify repository conventions and enforce them with executable checks"
   spec.files = [
     "README.md",
     "skills/infer-conventions/SKILL.md",

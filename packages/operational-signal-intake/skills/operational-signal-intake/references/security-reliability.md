@@ -34,7 +34,7 @@ demand or input
 -> user or operator consequence
 ```
 
-At each step record the observed value, baseline, unit, window, and contradictory evidence. Check ordinary traffic growth, an expensive input shape, resource leaks, unbounded cardinality, retry storms, poison work, lock contention, dependency slowness, deployment changes, and telemetry overhead before attributing intent.
+At each step record the observed value, baseline, unit, window, and contradictory evidence. Check ordinary traffic growth, an expensive input shape, resource leaks, unbounded cardinality, retry storms, work that fails on every attempt, lock contention, dependency slowness, deployment changes, and telemetry overhead before attributing intent.
 
 A protective response can also harm valid users. Record whether refusal status and retry guidance are honest, whether fallback works, whether a person's place and in-progress work survive, and whether protection fails open or causes a wider shared-resource failure.
 

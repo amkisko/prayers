@@ -518,6 +518,66 @@
         "character_count": 13959,
         "token_count": 512
       }
+    },
+    {
+      "version": "1.7.2",
+      "artifact": "v1/artifacts/amkisko/preferred-stack/1.7.2/amkisko-preferred-stack-1.7.2.praypkg",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "preferred-stack",
+        "skill"
+      ],
+      "artifact_hash": "sha256:8659002e2bd8e056cc8f66bfe5bbb406407d5b7cb385ea2518b064d828bca30c",
+      "tree_hash": "sha256:1d73d7ab719a1512d9f8cc7a75cb819e96d0bf598c25a79a8e5714577db93e32",
+      "signer": "local",
+      "published_at": 1797949786,
+      "signature": "sha256:c647a7f6ab180c1a5afe0ca60d2f91c982422a8a9638a1b18b5b41fb79d884ca",
+      "derived_metadata": {
+        "summary": "Preferred languages by proximity, UX principles, and visual-assessment communication - Native-first language stop-gates, house shortcuts, and UX assessment",
+        "topics": [
+          "preferred",
+          "languages",
+          "proximity",
+          "principles",
+          "visual"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              32,
+              20,
+              32,
+              26,
+              51,
+              57,
+              23,
+              28,
+              19,
+              49,
+              31,
+              16,
+              40,
+              16,
+              44,
+              28
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 13917,
+        "token_count": 512
+      }
     }
   ]
 }
