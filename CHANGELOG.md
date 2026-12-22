@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Require Pray 1.31.0 for repository maintenance. Refresh `Prayfile.lock` so that CLI can verify the tree, and compose `AGENTS.md` in `Prayfile` order.
+
 ## 1.47.0 (2026-12-22)
 
 - Trace failures to their cause and preserve the original scenario in `working-rules` 2.9.0. Apply the same test requirements to changes of any size in `minimal-implementation` 1.8.0.

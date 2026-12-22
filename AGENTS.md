@@ -33,6 +33,20 @@ To change shared guidance, update `Prayfile` and run `pray install`.
 - When a published number, identifier or contract field changes, update dependents or mark them stale. For identifier shape changes, check path helpers that take a string ID as well as a record.
 <!-- pray:9068e4a2 -->
 
+<!-- pray:b0255184 -->
+## Efficiency priorities
+
+Preserve correctness and security. Pass required tests. Then apply this order.
+
+1. Measure hot-path performance against named budgets and meet them.
+2. Minimize measured resource use within requirements.
+3. Reduce code while meeting those budgets and using no more resources.
+
+`correctness->security->performance->low code` is optional shorthand for this order.
+
+Unmeasured faster, cheaper, or smaller claims stay inference.
+<!-- pray:b0255184 -->
+
 <!-- pray:781b7711 -->
 ## Credentials and Secrets
 
@@ -58,6 +72,12 @@ To change shared guidance, update `Prayfile` and run `pray install`.
 Related: `engineering-audit` security mode asks whether a parameter establishes access and whether a worker skipped policy.
 <!-- pray:781b7711 -->
 
+
+
+
+
+
+
 <!-- pray:bfe6ff38 -->
 - `docs/` holds maintained explanations and working records; use stable descriptive filenames for guides; placement does not imply polish or currency;
 - keep inference input (AGENTS.md, `.agents/`) separate from `docs/`; conventions that matter fail a command;
@@ -79,10 +99,21 @@ Related: `engineering-audit` security mode asks whether a parameter establishes 
 <!-- pray:bfe6ff38 -->
 
 
+<!-- pray:3ac5d6ce -->
+## Dependency policy
 
+Before adding a third-party package, check the standard library, framework and installed dependencies. Add a package only for an unmet requirement with tests that demonstrate the behavior.
 
+When a change removes the last use of a direct dependency, check runtime, build, test, configuration and platform-specific uses. If none remain, remove its manifest entry and refresh applicable lockfiles in the same change.
 
+A manifest declares dependencies. A lockfile records the resolved graph. A registry distributes packages. Hot paths include security, authentication, cryptography, IO and request handling.
 
+Run `dependency-audit` for direct dependency changes, graph audits, releases with hot-path package changes and plausible signs of a vulnerability or exploitation. Record evidence and assessment in the issue or dependency record. For full audits or requests to upgrade, remove, replace or absorb packages, follow the skill for dispositions, records and hardening.
+
+On resolved lockfile graph or runtime-pin upgrades (automated or human), map upstream changelog or release notes to this tree's usage, then gather before/after resource samples for install or graph storage, resident memory, CPU or a stated proxy, and shipped bundle or image size when the product ships bytes. Use isolated checkouts and the same consumer-owned measure commands on both revisions. Report the comparison; write to a change request only when authorized. Cheaper or smaller without comparable samples is inference. Absolute ship-path ceilings stay in `delivery-budgets`. When measured load shows a dependency no longer meets named requirements, reassess replace, remove, or narrow first-party work through dependency-audit before custom code.
+
+Related: `dependency-issues` records upstream defects found during real work; `minimal-implementation` covers YAGNI before adding deps and before custom replacement; `engineering-audit` covers code and pipeline review; `delivery-budgets` owns continuous size and build-timing gates; `pressure-benchmarking` owns load ladders and ceiling ratchet episodes, not one-change upgrade deltas.
+<!-- pray:3ac5d6ce -->
 
 <!-- pray:ca94e22d -->
 ## Writing and changelog prose checks
@@ -106,7 +137,6 @@ Related: `engineering-audit` security mode asks whether a parameter establishes 
 Related: `security` owns secrets in issues and session notices for confidential material.
 <!-- pray:ca94e22d -->
 
-
 <!-- pray:08c294fb -->
 ## Likely rejected changes
 
@@ -117,6 +147,7 @@ Related: `security` owns secrets in issues and session notices for confidential 
 - AI-generated-looking code the author does not understand
 - compatibility aliases, shims, and legacy input shapes that remain accepted even though the change should remove them
 <!-- pray:08c294fb -->
+
 
 <!-- pray:2543c1cc -->
 ## Checks before publish (engineering)
@@ -136,34 +167,3 @@ Related: `security` owns secrets in issues and session notices for confidential 
 - Record decisions and open work, including guidance improvements, in `docs/issues`. Omit chat transcripts and routine updates. Keep design exploration in `docs/plans` until an issue opens. No branch is needed for exploration.
 - Follow `docs-conventions`. Keep temporary coordination in the task thread or an ignored local note. Use `worktree-handoff` when transferring work between checkouts and `infer-conventions` when encoding repository conventions.
 <!-- pray:48e8a6b3 -->
-
-
-<!-- pray:3ac5d6ce -->
-## Dependency policy
-
-Before adding a third-party package, check the standard library, framework and installed dependencies. Add a package only for an unmet requirement with tests that demonstrate the behavior.
-
-When a change removes the last use of a direct dependency, check runtime, build, test, configuration and platform-specific uses. If none remain, remove its manifest entry and refresh applicable lockfiles in the same change.
-
-A manifest declares dependencies. A lockfile records the resolved graph. A registry distributes packages. Hot paths include security, authentication, cryptography, IO and request handling.
-
-Run `dependency-audit` for direct dependency changes, graph audits, releases with hot-path package changes and plausible signs of a vulnerability or exploitation. Record evidence and assessment in the issue or dependency record. For full audits or requests to upgrade, remove, replace or absorb packages, follow the skill for dispositions, records and hardening.
-
-On resolved lockfile graph or runtime-pin upgrades (automated or human), map upstream changelog or release notes to this tree's usage, then gather before/after resource samples for install or graph storage, resident memory, CPU or a stated proxy, and shipped bundle or image size when the product ships bytes. Use isolated checkouts and the same consumer-owned measure commands on both revisions. Report the comparison; write to a change request only when authorized. Cheaper or smaller without comparable samples is inference. Absolute ship-path ceilings stay in `delivery-budgets`. When measured load shows a dependency no longer meets named requirements, reassess replace, remove, or narrow first-party work through dependency-audit before custom code.
-
-Related: `dependency-issues` records upstream defects found during real work; `minimal-implementation` covers YAGNI before adding deps and before custom replacement; `engineering-audit` covers code and pipeline review; `delivery-budgets` owns continuous size and build-timing gates; `pressure-benchmarking` owns load ladders and ceiling ratchet episodes, not one-change upgrade deltas.
-<!-- pray:3ac5d6ce -->
-
-<!-- pray:b0255184 -->
-## Efficiency priorities
-
-Preserve correctness and security. Pass required tests. Then apply this order.
-
-1. Measure hot-path performance against named budgets and meet them.
-2. Minimize measured resource use within requirements.
-3. Reduce code while meeting those budgets and using no more resources.
-
-`correctness->security->performance->low code` is optional shorthand for this order.
-
-Unmeasured faster, cheaper, or smaller claims stay inference.
-<!-- pray:b0255184 -->

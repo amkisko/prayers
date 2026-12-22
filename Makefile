@@ -1,7 +1,7 @@
 .PHONY: help check-ruby check-pray check-agent-context check-artifacts check-prayer-prose catalog-topics validate-skills test install plan apply verify drift update publish serve package clean release
 
 PRAY ?= pray
-PRAY_MIN_VERSION := 1.26.0
+PRAY_MIN_VERSION := 1.31.0
 RUBY ?= ruby
 RUBY_MIN_VERSION := 3.4.0
 DIST_ROOT := ./prayers

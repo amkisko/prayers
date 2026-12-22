@@ -12,7 +12,7 @@ The reference CLI lives in [kiskolabs/pray](https://github.com/kiskolabs/pray).
 cargo install --git https://github.com/kiskolabs/pray --locked pray
 ```
 
-Repository maintenance commands require Ruby 3.4.0 or newer and Pray 1.26.0 or newer. The Makefile checks both before running. When more than one installation is on `PATH`, pass explicit paths with `RUBY=/path/to/ruby` and `PRAY=/path/to/pray`.
+Repository maintenance commands require Ruby 3.4.0 or newer and Pray 1.31.0 or newer. The Makefile checks both before running. When more than one installation is on `PATH`, pass explicit paths with `RUBY=/path/to/ruby` and `PRAY=/path/to/pray`.
 
 ## Use shared prayers in a project
 

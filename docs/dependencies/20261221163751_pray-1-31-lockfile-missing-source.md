@@ -37,14 +37,15 @@ Until that ships, rewrite the lock only with 1.31.0, and run later `plan`, `veri
 ## Next
 
 - Reproduce the missing `source` collection in the Pray test suite and report upstream.
-- After a compatible 1.31.x or later release, rewrite this checkout's lock with that CLI and review the `AGENTS.md` diff before commit.
-- Raise the Makefile Pray minimum only after maintainers run the rewriting CLI.
+- This checkout rewrote `Prayfile.lock` with Pray 1.31.0 on 2026-12-22 after adding `source = []`. Later maintenance uses that CLI. The parse defect remains for any 1.27.0 lock that still omits `source`.
 
 ## Source
 
 - `Prayfile.lock`
 - `Prayfile`
 - `docs/reviews/20261221163751_pray-1-31-applicable-updates.md`
+- `docs/issues/20261222165048_pray-1-31-lockfile.md`
+- `docs/changelogs/20261222165048_pray-1-31-lockfile.md`
 - Pray changelog 1.30.0 and 1.31.0: https://github.com/kiskolabs/pray/blob/main/CHANGELOG.md
 - Pray-core 1.31.0 lockfile parser: https://docs.rs/pray-core/1.31.0/src/pray_core/lockfile.rs.html
 - crates.io `pray-cli` 1.31.0: https://crates.io/crates/pray-cli/1.31.0
