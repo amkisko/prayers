@@ -2,7 +2,11 @@
 
 ## Unreleased
 
-- Require Pray 1.31.0 for repository maintenance. Refresh `Prayfile.lock` so that CLI can verify the tree, and compose `AGENTS.md` in `Prayfile` order.
+## 1.48.0 (2026-12-23)
+
+- Use `contract-correspondence` 1.0.0 to trace a mathematical, numeric or formal contract to the code that computes the published result. See what the registered checks establish and which cases remain unverified.
+- Route implementation checks to `contract-correspondence` from `claims-audit` 1.2.3, `derivation-audit` 1.1.2, `engineering-audit` 2.23.2 and `change-review` 1.1.2.
+- Require Pray 1.31.0 or newer for repository maintenance. Refresh `Prayfile.lock` for verification and compose `AGENTS.md` in `Prayfile` order.
 
 ## 1.47.0 (2026-12-22)
 

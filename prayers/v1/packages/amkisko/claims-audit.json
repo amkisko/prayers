@@ -297,6 +297,66 @@
         "character_count": 13379,
         "token_count": 512
       }
+    },
+    {
+      "version": "1.2.3",
+      "artifact": "v1/artifacts/amkisko/claims-audit/1.2.3/amkisko-claims-audit-1.2.3.praypkg",
+      "artifact_hash": "sha256:083909d355f2ab0bc18dc13bf419b1d93aca629a23c4056e82690b39a0ee31fb",
+      "tree_hash": "sha256:a1a28de83637407a60baf262653db1282e54b5381cbb5ce0e8936000371671e4",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "claims-audit",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798029535,
+      "signature": "sha256:5ac7cf01c10ed38fadd8ab8d8a533c4e85a6bca755f26be9a0b9a34900c3c01e",
+      "derived_metadata": {
+        "summary": "Claim hygiene language and factual verification skill - Claim hygiene and when to verify",
+        "topics": [
+          "claim",
+          "hygiene",
+          "language",
+          "factual",
+          "verification"
+        ],
+        "categories": [
+          "testing"
+        ],
+        "possible_effects": [
+          "improves validation"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              22,
+              45,
+              42,
+              22,
+              17,
+              38,
+              59,
+              45,
+              39,
+              33,
+              14,
+              19,
+              31,
+              23,
+              49,
+              14
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 13709,
+        "token_count": 512
+      }
     }
   ]
 }

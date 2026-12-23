@@ -177,6 +177,65 @@
         "character_count": 3123,
         "token_count": 318
       }
+    },
+    {
+      "version": "1.1.2",
+      "artifact": "v1/artifacts/amkisko/derivation-audit/1.1.2/amkisko-derivation-audit-1.1.2.praypkg",
+      "artifact_hash": "sha256:2774ac8c4e45ab76e90b146dcc2381b5ced8cbd76f013bf3fe35e6d7eab17e99",
+      "tree_hash": "sha256:5d762e26a4954d7e84781af19dc2611422a0c2347bc4c9a82f6b24ea419409a4",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798029535,
+      "signature": "sha256:84ec3e0d642a88eb9cc4d9c777b7fb1f038dcdae171ae8a2129d93289ab1f1fc",
+      "derived_metadata": {
+        "summary": "Audit formal claims, registered checks, and symbolic derivation scope - Derivation audit skill",
+        "topics": [
+          "audit",
+          "formal",
+          "claims",
+          "registered",
+          "checks"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              16,
+              19,
+              27,
+              5,
+              16,
+              17,
+              24,
+              19,
+              38,
+              30,
+              22,
+              19,
+              38,
+              23,
+              12,
+              14
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 3331,
+        "token_count": 339
+      }
     }
   ]
 }

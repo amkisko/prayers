@@ -4,7 +4,8 @@ description: >-
   Audit formal claims, registered checks, and symbolic derivation scope.
   Use when asked to review a computer-algebra derivation, a paper
   proposition, or a solver-backed proof. Do not use for ordinary prose
-  claims, a whole-tree engineering audit, or a contest paper workflow.
+  claims, a whole-tree engineering audit, a contest paper workflow,
+  or checking whether product code implements a stated contract.
 ---
 
 # Derivation audit
@@ -52,6 +53,7 @@ Write durable findings under `docs/issues` per `docs-conventions`. Outcomes foll
 ## Routing
 
 - `claims-audit` for documentary facts, quotations, and freeze of prose quantities.
+- `contract-correspondence` when the question is whether code implements the stated contract.
 - `engineering-audit` when the surrounding product claim is a green test gate.
 - `rfc-process` when an RFC states a theorem; reuse these statuses only when that RFC asks.
 

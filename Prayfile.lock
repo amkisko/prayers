@@ -1,7 +1,7 @@
 prayfile_lock = "1"
 spec = "0.1"
-generated_by = "pray 1.31.0"
-manifest_hash = "sha256:d5d1093a2b3937f20840fb24487bbee40ef72ce5d737e78084064696971113c0"
+generated_by = "pray 1.32.0"
+manifest_hash = "sha256:822743878e3e792d9738ff22a8118ab1d2ce809d9b5c7a2aa3d10c1ffab3f2b9"
 source = []
 
 [[package]]
@@ -56,10 +56,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/change-review"
-version = "1.1.1"
+version = "1.1.2"
 path = "./packages/change-review"
-tree_hash = "sha256:2723010a0eda76528d05926c4bb9ecef918b10596b0b135174a5a39474384e27"
-artifact_hash = "sha256:2723010a0eda76528d05926c4bb9ecef918b10596b0b135174a5a39474384e27"
+tree_hash = "sha256:827ca09643f60598b22eb64a15245dfd64f4d6eaee6c931da21392014d33553e"
+artifact_hash = "sha256:827ca09643f60598b22eb64a15245dfd64f4d6eaee6c931da21392014d33553e"
 artifact = "path:./packages/change-review"
 exports = ["skill"]
 dependencies = []
@@ -86,10 +86,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/claims-audit"
-version = "1.2.2"
+version = "1.2.3"
 path = "./packages/claims-audit"
-tree_hash = "sha256:78adf9950b9bd2e845b9ed2cd399ab54e1d59bf7d7242fcf89b53379372e8afa"
-artifact_hash = "sha256:78adf9950b9bd2e845b9ed2cd399ab54e1d59bf7d7242fcf89b53379372e8afa"
+tree_hash = "sha256:a1a28de83637407a60baf262653db1282e54b5381cbb5ce0e8936000371671e4"
+artifact_hash = "sha256:a1a28de83637407a60baf262653db1282e54b5381cbb5ce0e8936000371671e4"
 artifact = "path:./packages/claims-audit"
 exports = ["skill"]
 dependencies = []
@@ -145,6 +145,16 @@ exports = ["security"]
 dependencies = []
 
 [[package]]
+name = "amkisko/contract-correspondence"
+version = "1.0.0"
+path = "./packages/contract-correspondence"
+tree_hash = "sha256:8cdf201865eca174f1bc1e139656fd1744836e72d4e7550a2871dcb154b3e00c"
+artifact_hash = "sha256:8cdf201865eca174f1bc1e139656fd1744836e72d4e7550a2871dcb154b3e00c"
+artifact = "path:./packages/contract-correspondence"
+exports = ["skill"]
+dependencies = []
+
+[[package]]
 name = "amkisko/delivery-budgets"
 version = "1.0.3"
 path = "./packages/delivery-budgets"
@@ -179,10 +189,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/derivation-audit"
-version = "1.1.1"
+version = "1.1.2"
 path = "./packages/derivation-audit"
-tree_hash = "sha256:0927910a043c8b9afe3f732fd207c16cf76854eea356eaabf4c41c5451bfbd1c"
-artifact_hash = "sha256:0927910a043c8b9afe3f732fd207c16cf76854eea356eaabf4c41c5451bfbd1c"
+tree_hash = "sha256:5d762e26a4954d7e84781af19dc2611422a0c2347bc4c9a82f6b24ea419409a4"
+artifact_hash = "sha256:5d762e26a4954d7e84781af19dc2611422a0c2347bc4c9a82f6b24ea419409a4"
 artifact = "path:./packages/derivation-audit"
 exports = ["skill"]
 dependencies = []
@@ -232,10 +242,10 @@ dependencies = []
 
 [[package]]
 name = "amkisko/engineering-audit"
-version = "2.23.1"
+version = "2.23.2"
 path = "./packages/engineering-audit"
-tree_hash = "sha256:c6993c84ecd7ef82220d836987a3461e6eb9195eafa54857f3d97669b710047e"
-artifact_hash = "sha256:c6993c84ecd7ef82220d836987a3461e6eb9195eafa54857f3d97669b710047e"
+tree_hash = "sha256:8a2f315fb85e82a6225f9799908174f2da3163b48eeb60c5d7c9504051ca4407"
+artifact_hash = "sha256:8a2f315fb85e82a6225f9799908174f2da3163b48eeb60c5d7c9504051ca4407"
 artifact = "path:./packages/engineering-audit"
 exports = ["skill"]
 dependencies = []
@@ -640,7 +650,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/change-review/SKILL.md"
-content_hash = "sha256:3cc3c325fe2a1d6c2e9c1933ce81a14ec4023edd7cc1b534e55a0d4d458f84aa"
+content_hash = "sha256:0e694fbd59269ae31819cff549d425b0fa3cceb0c5654e0dff82ad810cae4436"
 package = "amkisko/change-review"
 export = "skill"
 
@@ -670,7 +680,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/claims-audit/claims-audit.md"
-content_hash = "sha256:85d0539535cd723b3a6406b29c5beb62e2dc762176e4520fc74e8deba6b1536a"
+content_hash = "sha256:d95b800873c0ea9fc816ef1a9345e77f6900828e32e428d0f864f8fd3780eba5"
 package = "amkisko/claims-audit"
 export = "skill"
 
@@ -684,6 +694,18 @@ export = "skill"
 path = ".agents/skills/claims-audit/references/external-skill-intake.md"
 content_hash = "sha256:6102b4d0717e489844fd480c57374996d8753743ddb6cd34abca8c63a71898ca"
 package = "amkisko/claims-audit"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/contract-correspondence/SKILL.md"
+content_hash = "sha256:dfcef5ec36ac33372da59afdb17ff7dc2d203b6c27ae29129fda960ac4cf4bd6"
+package = "amkisko/contract-correspondence"
+export = "skill"
+
+[[provisioned]]
+path = ".agents/skills/contract-correspondence/contract-correspondence.md"
+content_hash = "sha256:93a764ab1df98c628aef2992ae48c57c4cf81a5263a16c0a9569b6807e72a5c0"
+package = "amkisko/contract-correspondence"
 export = "skill"
 
 [[provisioned]]
@@ -736,7 +758,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/derivation-audit/SKILL.md"
-content_hash = "sha256:478a718509468e24813684ed4a785437d4bf55b4a3ddb4475384668a9519273f"
+content_hash = "sha256:67df2a833f797a3cd496266122aa8a92ce53c6e194973643002479b3e198904a"
 package = "amkisko/derivation-audit"
 export = "skill"
 
@@ -808,7 +830,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/engineering-audit.md"
-content_hash = "sha256:f099f5df64354cc58a9365bbeca3a7a129f74aa73eac33792ea8e388821a89ab"
+content_hash = "sha256:418415a59ff8506408d56235b4aee90472147a29e063d03bb9932da01acf6713"
 package = "amkisko/engineering-audit"
 export = "skill"
 
@@ -826,7 +848,7 @@ export = "skill"
 
 [[provisioned]]
 path = ".agents/skills/engineering-audit/lineage.md"
-content_hash = "sha256:23557be92cbfe2c056a7508c886ced76cbf70851dce1651f31d859b30551197d"
+content_hash = "sha256:cc921fe4242f411a74716825f9935d0281bf87f0bbcdd8f3e50aadffbf5a6b52"
 package = "amkisko/engineering-audit"
 export = "skill"
 

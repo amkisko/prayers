@@ -8,4 +8,4 @@ Treat checkable facts, quotations, dates, quantities, and causal statements as c
 - Keep statement, domain, and quantifiers on a formal claim. Freeze quantities from the producing artifact. A later file does not prove an earlier check.
 - Run the claims-audit skill when asked to verify, fact-check, or research checkable claims, or when prose under edit states material external facts, quotations, dates, or research summaries.
 
-Related: `writing-prose` covers voice and quality constructs; `engineering-audit` covers code and pipeline behavior; `derivation-audit` covers symbolic derivation when a consumer asks for that job.
+`writing-prose` covers voice and quality constructs. `engineering-audit` covers code and pipeline behavior. `derivation-audit` covers symbolic derivation when a consumer asks for that job. `contract-correspondence` covers whether code implements a stated mathematical or numeric contract.

@@ -183,6 +183,7 @@ make check-artifacts
 | `amkisko/agent-artifact` | skill | Review skill files, prompt templates, MCP configs, and tool schemas |
 | `amkisko/agent-discovery` | skill | When and what to publish for agent HTTP discovery on a product site |
 | `amkisko/derivation-audit` | skill | Audit formal claims, registered checks, and symbolic derivation scope |
+| `amkisko/contract-correspondence` | skill | Trace a stated mathematical or numeric contract to code and registered checks |
 | `amkisko/agent-run-supervision` | skill | Supervise a live tool-calling run with ceilings and barriers |
 | `amkisko/security-audit` | skill | Full repository security audit with coverage ledger and independent validation |
 | `amkisko/pressure-benchmarking` | skill | Measure load, calibrate budgets and verify optimizations |

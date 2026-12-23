@@ -1,0 +1,64 @@
+{
+  "name": "amkisko/contract-correspondence",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "artifact": "v1/artifacts/amkisko/contract-correspondence/1.0.0/amkisko-contract-correspondence-1.0.0.praypkg",
+      "artifact_hash": "sha256:5a0da696a49f8480a0a33279671bfb517197971ef5a3978c98fe202c055e3647",
+      "tree_hash": "sha256:8cdf201865eca174f1bc1e139656fd1744836e72d4e7550a2871dcb154b3e00c",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798029535,
+      "signature": "sha256:022fc3390d510c690f99d5f8fb2800581f444d969becdd3f5110ec54ef1b35ff",
+      "derived_metadata": {
+        "summary": "Trace a stated mathematical or numeric contract to code and registered checks - Check the authoritative implementation and the scope of its evidence",
+        "topics": [
+          "trace",
+          "stated",
+          "mathematical",
+          "numeric",
+          "contract"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              34,
+              26,
+              42,
+              21,
+              36,
+              25,
+              40,
+              24,
+              32,
+              40,
+              30,
+              24,
+              50,
+              27,
+              34,
+              27
+            ]
+          }
+        ],
+        "file_count": 3,
+        "character_count": 6866,
+        "token_count": 512
+      }
+    }
+  ]
+}

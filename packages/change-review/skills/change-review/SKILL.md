@@ -43,6 +43,7 @@ Write durable findings under `docs/issues` when the review is more than a chat p
 
 - `engineering-audit` for whole-tree, pipeline, or product-mode review.
 - `claims-audit` when the diff states material external facts.
+- `contract-correspondence` when the diff changes a stated mathematical or numeric contract or its implementation.
 - `publish-checks` before a pull request.
 - `session-review` for transcripts, not diffs.
 

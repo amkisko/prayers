@@ -10,4 +10,4 @@ Tree this skill under `.agents/skills`. Do not compose it into AGENTS.md.
 
 The consumer owns the executable and the style exemplar. This skill stays solver-agnostic.
 
-Related: `amkisko/claims-audit`, `amkisko/engineering-audit`.
+Related skills include `amkisko/claims-audit`, `amkisko/contract-correspondence` and `amkisko/engineering-audit`.
