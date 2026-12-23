@@ -236,6 +236,65 @@
         "character_count": 2608,
         "token_count": 291
       }
+    },
+    {
+      "version": "1.1.3",
+      "artifact": "v1/artifacts/amkisko/change-review/1.1.3/amkisko-change-review-1.1.3.praypkg",
+      "artifact_hash": "sha256:e36165923e069f833c5d5f0e6fdd7f39c75161e8ed71d18a7845f509da75b65b",
+      "tree_hash": "sha256:a975185a70b62031a831cbfeb1f8089e925035f5aa8bbe749877648e49fe92af",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798031206,
+      "signature": "sha256:ba3daa87a60ecc7c0ac7991309f79cc183f017a6e9e0608fdf259a56b50b867a",
+      "derived_metadata": {
+        "summary": "Review a git diff with coverage, path-matched criteria, and falsify-before-report - Change review skill",
+        "topics": [
+          "review",
+          "diff",
+          "coverage",
+          "path",
+          "matched"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              13,
+              5,
+              19,
+              18,
+              13,
+              13,
+              30,
+              13,
+              15,
+              23,
+              15,
+              21,
+              28,
+              31,
+              11,
+              26
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 2613,
+        "token_count": 294
+      }
     }
   ]
 }

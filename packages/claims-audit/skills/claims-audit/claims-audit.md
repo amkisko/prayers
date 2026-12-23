@@ -44,7 +44,7 @@ When a claim is an identity, an implication, or a solver or test result, keep th
 
 A cited standard or theorem used as support needs a recorded statement with its hypotheses, not a name-drop.
 
-When the question is whether the authoritative implementation computes the stated contract, use `contract-correspondence`.
+Use `contract-audit` to check whether a formal specification, proof or implementation covers the requirements stated in the text.
 
 ## Freeze
 

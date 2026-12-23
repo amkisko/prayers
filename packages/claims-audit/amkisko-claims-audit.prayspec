@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "amkisko/claims-audit"
-  spec.version = "1.2.3"
+  spec.version = "1.2.4"
   spec.summary = "Claim hygiene language and factual verification skill"
   spec.files = [
     "README.md",

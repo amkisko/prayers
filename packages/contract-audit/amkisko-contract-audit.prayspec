@@ -1,0 +1,23 @@
+Package::Specification.new do |spec|
+  spec.name = "amkisko/contract-audit"
+  spec.version = "1.0.0"
+  spec.summary = "Contract verification for written requirements, code and proofs"
+  spec.files = [
+    "README.md",
+    "skills/contract-audit/SKILL.md",
+    "skills/contract-audit/contract-audit.md"
+  ]
+  spec.exports = {
+    "skill" => {
+      type: "folder",
+      path: "skills/contract-audit",
+      summary: "Check formal verification claims, invariants, formulas and numerical correctness"
+    }
+  }
+  spec.related = [
+    "amkisko/api-contract-migration",
+    "amkisko/claims-audit",
+    "amkisko/derivation-audit",
+    "amkisko/engineering-audit"
+  ]
+end

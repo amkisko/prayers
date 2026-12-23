@@ -6,7 +6,7 @@ description: >-
   reconnect, resume, or restart. Also use for engineering audits, systems
   reviews, hot-path and Big-O analysis, pipeline inspection, resource and
   budget, trace and identification, product-surface,
-  privacy, performance, observability, security, contract, learned-systems,
+  privacy, performance, observability, security, protocol and API contracts, learned-systems,
   and lineage reviews. Also use after dependency dispositions when a hardening
   episode needs ranked candidates before pressure-benchmarking, or when asked
   to audit then fix iteratively. Audit passes stay read-only. Start

@@ -45,7 +45,7 @@ tree ".agents/skills" do
   pray "amkisko/agent-artifact", path: "packages/agent-artifact"
   pray "amkisko/agent-discovery", path: "packages/agent-discovery"
   pray "amkisko/derivation-audit", path: "packages/derivation-audit"
-  pray "amkisko/contract-correspondence", path: "packages/contract-correspondence"
+  pray "amkisko/contract-audit", path: "packages/contract-audit"
   pray "amkisko/agent-run-supervision", path: "packages/agent-run-supervision"
   pray "amkisko/security-audit", path: "packages/security-audit"
   pray "amkisko/pressure-benchmarking", path: "packages/pressure-benchmarking"

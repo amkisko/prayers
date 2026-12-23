@@ -5,7 +5,7 @@ description: >-
   Use when asked to review a computer-algebra derivation, a paper
   proposition, or a solver-backed proof. Do not use for ordinary prose
   claims, a whole-tree engineering audit, a contest paper workflow,
-  or checking whether product code implements a stated contract.
+  or checking whether a formalization or code matches a written contract.
 ---
 
 # Derivation audit
@@ -53,7 +53,7 @@ Write durable findings under `docs/issues` per `docs-conventions`. Outcomes foll
 ## Routing
 
 - `claims-audit` for documentary facts, quotations, and freeze of prose quantities.
-- `contract-correspondence` when the question is whether code implements the stated contract.
+- `contract-audit` when the question is whether the proved statement captures the written requirement or the implementation satisfies it.
 - `engineering-audit` when the surrounding product claim is a green test gate.
 - `rfc-process` when an RFC states a theorem; reuse these statuses only when that RFC asks.
 

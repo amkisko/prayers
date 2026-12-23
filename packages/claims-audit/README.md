@@ -12,4 +12,4 @@ Exports:
 - `amkisko/writing-prose` covers voice and quality constructs.
 - `amkisko/engineering-audit` covers code and pipeline behavior.
 - `amkisko/derivation-audit` covers symbolic derivation when asked by name.
-- `amkisko/contract-correspondence` checks a mathematical or numeric contract against its implementation.
+- `amkisko/contract-audit` checks written software contracts against formal specifications, code and tests.

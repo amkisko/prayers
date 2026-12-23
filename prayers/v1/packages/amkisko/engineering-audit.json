@@ -1830,6 +1830,67 @@
         "character_count": 88381,
         "token_count": 512
       }
+    },
+    {
+      "version": "2.23.3",
+      "artifact": "v1/artifacts/amkisko/engineering-audit/2.23.3/amkisko-engineering-audit-2.23.3.praypkg",
+      "artifact_hash": "sha256:46f397a8a49c665371d94b8f939f30391381ad9c32bb1dbc0b2748235c36b0a4",
+      "tree_hash": "sha256:63d511e64cc55c601722fb94f03a4056c8545aa47e3e4d9a715ef312c5da2ba1",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798031206,
+      "signature": "sha256:2c0b0caf5b1a06e9c906f52fac1c357064d0e21e636b95d83ea5acab08150797",
+      "derived_metadata": {
+        "summary": "Engineering audit for application reliability, pipeline risks, and product behavior - Engineering audit with pipeline checks and application reliability, product, and security modes",
+        "topics": [
+          "engineering",
+          "audit",
+          "application",
+          "reliability",
+          "pipeline"
+        ],
+        "categories": [
+          "automation",
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              39,
+              25,
+              27,
+              41,
+              20,
+              25,
+              40,
+              26,
+              29,
+              32,
+              37,
+              31,
+              36,
+              40,
+              34,
+              30
+            ]
+          }
+        ],
+        "file_count": 23,
+        "character_count": 88419,
+        "token_count": 512
+      }
     }
   ]
 }

@@ -143,7 +143,7 @@ Skip any mode that does not apply and state that reason. Procedure in the named 
 - Learned systems (`learned-systems.md`): run when generative model, retrieval corpus, or tool-calling agent
 - Lineage (`lineage.md`): run when named object, contract field, or reported number; skip when no data path and no published contract
 
-Use `contract-correspondence` when available to match a stated mathematical or numeric law to code. Continue with lineage for the reported number.
+Use `contract-audit` when available to compare a written behavioral or numerical rule with a formal model, proof or implementation. Continue with lineage for reported numbers.
 
 CVE reachability and package lag: `dependency-audit`. Place after refusal: boundary mode above and `keep-the-work`.
 

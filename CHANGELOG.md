@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.49.0 (2026-12-23)
+
+- Use `contract-audit` 1.0.0 to check whether a formal specification captures a written requirement, whether the code satisfies it and what the tests or proofs establish. Check for omitted cases and unintended restrictions alongside mathematical and numerical errors.
+- Replace `amkisko/contract-correspondence` with `amkisko/contract-audit` in the `.agents/skills` tree of your `Prayfile`. Update any local package path to point to `packages/contract-audit`, then run `pray install`. Use `$contract-audit` for direct requests. The previous archive remains in the catalog.
+- Route written contract reviews to `contract-audit` from `claims-audit` 1.2.4, `derivation-audit` 1.1.3, `engineering-audit` 2.23.3 and `change-review` 1.1.3.
+
 ## 1.48.0 (2026-12-23)
 
 - Use `contract-correspondence` 1.0.0 to trace a mathematical, numeric or formal contract to the code that computes the published result. See what the registered checks establish and which cases remain unverified.
